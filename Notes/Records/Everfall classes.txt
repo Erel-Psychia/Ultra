@@ -1,0 +1,156 @@
+Everfall classes.
+
+Shooter. Attacks from range: shoots their target, leaps away and empowers their strikes. Heavy damage from afar.
+Starting stats: 728 health, 100 aura, 4 aura regeneration per second, speed 4.16, 50 damage per hit.
+Basic attack: Crow bow, ranged. 50 damage, one hit every 1 seconds, range 18 m.
+First ability, Raven arrow: Shoots the nearest enemy in front of you, up to 18 m away, dealing 90 damage. Costs 10 aura, cooldown 2.8 s.
+Second ability, Shadow leap: Leaps 7 m in the direction of movement, or where you are facing if you are standing still. Increases your speed by 20% for 1.5 s. Costs 15 aura, cooldown 6.3 s.
+Third ability, Feather net: Deals 70 damage to enemies within 5 m. Slows them by 40% for 3 s. Costs 16 aura, cooldown 8.4 s.
+Fourth ability, Raven eye: Your basic attacks deal 41% more damage for 6 s. Costs 18 aura, cooldown 10.5 s.
+Ultimate, Feather storm: Deals 375 damage to enemies within 8 m. It also grants 25% more speed for 4 s. Ultimate: costs 6 Energy, cooldown 63 s. From level 6.
+First passive ability, Light step, from level 2: +4% speed.
+Second passive ability, Marksmanship, from level 5: +14% basic attack damage.
+Third passive ability, Cool head, from level 8: 15% shorter cooldowns.
+Building expertise: their towers deal 25% more damage.
+Secondary potion: Fury potion. Your basic attacks deal 15% more damage for 6 seconds. Cooldown: 22 s.
+
+Healer. Heals and protects the party: reduces the damage their allies take and covers them with shields.
+Starting stats: 618 health, 120 aura, 4.5 aura regeneration per second, speed 4.24, 55 damage per hit.
+Basic attack: Root staff, melee. 55 damage, one hit every 1 seconds, range 5 m.
+First ability, Healing sprout: Heals allies within 8 m, you included, for 62 health. Costs 14 aura, cooldown 3.5 s.
+Second ability, Protective bark: Allies within 8 m, you included, take 35% less damage for 5 s. Costs 18 aura, cooldown 9.1 s.
+Third ability, Leaf wind: Allies within 8 m, you included, gain a shield worth 11% of their maximum health for 6 s. Costs 16 aura, cooldown 9.8 s.
+Fourth ability, Thorns: Deals 100 damage to enemies within 6 m. Slows them by 30% for 2 s. Costs 14 aura, cooldown 4.9 s.
+Ultimate, Bloom: Heals allies within 12 m, you included, for 225 health. Ultimate: costs 6 Energy, cooldown 59.5 s. From level 6.
+First passive ability, Sap, from level 2: +2.5 health per second.
+Second passive ability, Calm mind, from level 5: +1.5 aura per second.
+Third passive ability, Deep root, from level 8: +10% maximum health.
+Building expertise: their fountains heal 40% more.
+Secondary potion: Aura potion. Restores 40% of your aura. Cooldown: 18 s. Tertiary potion: Renewal potion. You recover 30% of your health little by little, over 8 seconds. Cooldown: 20 s.
+
+Protector. Holds the front line: stuns enemies, charges at them and reduces the damage the party takes.
+Starting stats: 650 health, 80 aura, 3.5 aura regeneration per second, speed 4, 57.5 damage per hit.
+Basic attack: Anvil hammer, melee. 57.5 damage, one hit every 1.25 seconds, range 4.5 m.
+First ability, Anvil strike: Stuns enemies within 5 m for 1.5 s and deals 65 damage. Costs 14 aura, cooldown 6.1 s.
+Second ability, Shield wall: Allies within 7 m, you included, take 26% less damage for 4.5 s. Costs 18 aura, cooldown 9.8 s.
+Third ability, Charge: Leaps 7 m in the direction of movement, or where you are facing if you are standing still. On landing, stuns nearby enemies for 0.8 s and deals 75 damage; also reduces the damage you take by 25% for 2 s. Costs 14 aura, cooldown 6 s.
+Fourth ability, Tremor: Deals 75 damage to enemies within 6 m. Slows them by 35% for 3 s. Costs 15 aura, cooldown 5.6 s.
+Ultimate, Living bastion: Allies within 10 m, you included, take 40% less damage for 5 s. It also grants a shield of 15% of maximum health for 5 s. Ultimate: costs 6 Energy, cooldown 70 s. From level 6.
+First passive ability, Stone skin, from level 2: +6% maximum health.
+Second passive ability, Stamina, from level 5: 6% less damage taken.
+Third passive ability, Wallbreaker, from level 8: +15% damage to the Core.
+Building expertise: their structures have 30% more health.
+Secondary potion: Iron potion. You take 20% less damage for 6 seconds. Cooldown: 22 s.
+
+Conjurer. Casts magic: damages several enemies at once, heals from the damage they deal and stuns them.
+Starting stats: 715 health, 130 aura, 4.5 aura regeneration per second, speed 3.92, 45 damage per hit.
+Basic attack: Night wand, ranged. 45 damage, one hit every 1 seconds, range 15 m.
+First ability, Night gust: Deals 125 damage to enemies within 6 m. Costs 12 aura, cooldown 2.8 s.
+Second ability, Wind step: Leaps 8 m in the direction of movement, or where you are facing if you are standing still. Bursts where you stood: 75 damage to nearby enemies, slowing them 35% for 2 s; a shield also surrounds you. Costs 16 aura, cooldown 7 s.
+Third ability, Night's kiss: Deals 65 damage to enemies within 6 m and heals you for 50% of the damage dealt. Against creatures, 125%. Costs 18 aura, cooldown 8.4 s.
+Fourth ability, Mist shackle: Stuns enemies within 6 m for 2 s and deals 45 damage. Costs 20 aura, cooldown 10.5 s.
+Ultimate, Tempest: Deals 288 damage to enemies within 10 m. It also slows them by 30% for 3 s. Ultimate: costs 6 Energy, cooldown 63 s. From level 6.
+First passive ability, Aura spring, from level 2: +2 aura per second.
+Second passive ability, Arcane, from level 5: +7% basic attack damage.
+Third passive ability, Focus, from level 8: 12% shorter cooldowns.
+Building expertise: their towers reach 30% farther.
+Secondary potion: Aura potion. Restores 40% of your aura. Cooldown: 18 s.
+
+Controller. Controls the fight: stuns enemies from afar, slows them and speeds up their party.
+Starting stats: 637 health, 110 aura, 4 aura regeneration per second, speed 4, 35 damage per hit.
+Basic attack: Tide harpoon, ranged. 35 damage, one hit every 1 seconds, range 14 m.
+First ability, Cold wave: Deals 32 damage to enemies within 7 m. Slows them by 50% for 3 s. Costs 12 aura, cooldown 4.2 s.
+Second ability, Salt tide: Stuns enemies within 5 m for 1.8 s and deals 28 damage. Costs 18 aura, cooldown 10.5 s.
+Third ability, Tailwind: Allies within 7 m, you included, run 30% faster for 4 s. Costs 14 aura, cooldown 9.1 s.
+Fourth ability, Harpoon: Shoots the nearest enemy in front of you, up to 16 m away, dealing 68 damage. Costs 10 aura, cooldown 2.8 s.
+Ultimate, Tidal quake: Stuns enemies within 10 m for 3.5 s and deals 90 damage. Ultimate: costs 6 Energy, cooldown 70 s. From level 6.
+First passive ability, Sea legs, from level 2: +6% speed.
+Second passive ability, Steady deck, from level 5: 4% less damage taken.
+Third passive ability, Monster hunter, from level 8: +20% damage to creatures.
+Building expertise: their banners are 40% stronger.
+Secondary potion: Clarity potion. Removes stun, slow, silence and root, and protects you from them for 2 seconds. It can be drunk even while stunned. Cooldown: 25 s. Tertiary potion: Warding potion. For 8 seconds, the next enemy spell aimed at you fails. Cooldown: 25 s.
+
+Destroyer. Deals huge melee damage: empowers their strikes, heals from the damage they deal and devastates anyone nearby.
+Starting stats: 897 health, 90 aura, 3.5 aura regeneration per second, speed 4.28, 70 damage per hit.
+Basic attack: Ember gauntlets, melee. 70 damage, one hit every 1.1 seconds, range 5 m.
+First ability, Ember burst: Deals 132 damage to enemies within 6 m. Costs 14 aura, cooldown 2.8 s.
+Second ability, Burning fury: Your basic attacks deal 41% more damage for 6 s. Costs 18 aura, cooldown 10.5 s.
+Third ability, Ash drain: Deals 55 damage to enemies within 5 m and heals you for 40% of the damage dealt. Against creatures, 100%. Costs 18 aura, cooldown 8.4 s.
+Fourth ability, Comet leap: Leaps 6 m in the direction of movement, or where you are facing if you are standing still. Tramples enemies along the path: 70 damage and slows them 30% for 2 s. Costs 15 aura, cooldown 6.3 s.
+Ultimate, Eruption: Deals 325 damage to enemies within 9 m. It also grants 20% more basic attack damage for 6 s. Ultimate: costs 6 Energy, cooldown 63 s. From level 6.
+First passive ability, Corebreaker, from level 2: +25% damage to the Core.
+Second passive ability, Living flame, from level 5: +10% basic attack damage.
+Third passive ability, Fire thirst, from level 8: heal 9% of your basic attack damage (22% against creatures).
+Building expertise: their towers fire 25% faster.
+Secondary potion: Renewal potion. You recover 30% of your health little by little, over 8 seconds. Cooldown: 20 s.
+
+Scout. Attacks from very far away, moves very fast and leaps out of danger.
+Starting stats: 780 health, 90 aura, 4 aura regeneration per second, speed 4.4, 47.5 damage per hit.
+Basic attack: Moon crossbow, ranged. 47.5 damage, one hit every 0.9 seconds, range 19 m.
+First ability, Moon dart: Shoots the nearest enemy in front of you, up to 22 m away, dealing 88 damage. Costs 8 aura, cooldown 1.8 s.
+Second ability, Roll: Leaps 8 m in the direction of movement, or where you are facing if you are standing still. Frees you from slows and roots, and for 3 s your basic attacks deal 30% more damage. Costs 12 aura, cooldown 5.6 s.
+Third ability, Long stride: Allies within 6 m, you included, run 35% faster for 4 s. Costs 14 aura, cooldown 8.4 s.
+Fourth ability, Sure shot: Shoots the nearest enemy in front of you, up to 24 m away, dealing 135 damage. Costs 18 aura, cooldown 6.3 s.
+Ultimate, Moonspear: Shoots the nearest enemy in front of you, up to 26 m away, dealing 350 damage. Ultimate: costs 6 Energy, cooldown 63 s. From level 6.
+First passive ability, Deer feet, from level 2: +8% speed.
+Second passive ability, Tracker, from level 5: +8% basic attack damage.
+Third passive ability, Quick eye, from level 8: 8% shorter cooldowns.
+Building expertise: building and upgrading costs them 25% less.
+Secondary potion: Swiftness potion. You run 25% faster for 6 seconds. Cooldown: 20 s.
+
+Support. Backs up the party: heals, raises shields, reduces the damage their allies take and steals life from enemies.
+Starting stats: 598 health, 115 aura, 4.5 aura regeneration per second, speed 4.08, 27.5 damage per hit.
+Basic attack: Shadow daggers, ranged. 27.5 damage, one hit every 1 seconds, range 10 m.
+First ability, Pale light: Heals allies within 7 m, you included, for 35 health. Costs 12 aura, cooldown 3.5 s.
+Second ability, Swift veil: Allies within 8 m, you included, gain a shield worth 11% of their maximum health for 5 s. Costs 14 aura, cooldown 8.4 s.
+Third ability, Guarding shadow: Allies within 8 m, you included, take 30% less damage for 5 s. Costs 16 aura, cooldown 8.4 s.
+Fourth ability, Shadow sip: Deals 55 damage to enemies within 6 m and heals you for 50% of the damage dealt. Against creatures, 125%. Costs 16 aura, cooldown 6.3 s.
+Ultimate, Silver night: Heals allies within 14 m, you included, for 200 health. It also grants 20% more speed for 5 s. Ultimate: costs 6 Energy, cooldown 59.5 s. From level 6.
+First passive ability, Lunar calm, from level 2: +2 health per second.
+Second passive ability, Silent step, from level 5: +6% speed.
+Third passive ability, Bond, from level 8: heal 6% of your basic attack damage (15% against creatures).
+Building expertise: their fountains reach 40% farther.
+Secondary potion: Barrier potion. Gives you a shield worth 18% of your maximum health for 6 seconds. Cooldown: 22 s. Tertiary potion: Aura potion. Restores 40% of your aura. Cooldown: 18 s.
+
+Warden. Defends the party: deflects blows, taunts enemies into attacking them and pulls them in.
+Starting stats: 637 health, 85 aura, 3.5 aura regeneration per second, speed 4.4, 62.5 damage per hit.
+Basic attack: Iron mace, melee. 62.5 damage, one hit every 1.05 seconds, range 4.5 m.
+First ability, Iron Parry: Deflects the next hit you take within 2 s: you take no damage and the attacker takes 55 damage. They are also stunned for 0.6 s. Costs 12 aura, cooldown 10 s.
+Second ability, Challenge: Taunts enemies within 7 m for 3.5 s: they deal 35% less damage to anyone but you, and nearby creatures attack you. Costs 16 aura, cooldown 10.5 s.
+Third ability, Chain Pull: Pulls enemies within 8 m towards you and deals 38 damage. Slows them by 30% for 2 s. Costs 16 aura, cooldown 12 s.
+Fourth ability, Iron Quake: Deals 38 damage to enemies within 5 m. Slows them by 30% for 2 s. Costs 14 aura, cooldown 5.6 s.
+Ultimate, Iron Bastion: Deflects the next hit you take within 3.5 s: you take no damage and the attacker takes 100 damage. They are also stunned for 1 s. Also protects allies within 9 m. Ultimate: costs 6 Energy, cooldown 63 s. From level 6.
+First passive ability, Iron Skin, from level 2: 4% less damage taken.
+Second passive ability, Endurance, from level 5: +5% maximum health.
+Third passive ability, Discipline, from level 8: 10% shorter cooldowns.
+Building expertise: their repairs restore 50% more health for the same materials.
+Secondary potion: Warding potion. For 8 seconds, the next enemy spell aimed at you fails. Cooldown: 25 s.
+
+Harrier. Harasses enemies: marks them to take more damage, roots them, silences them and turns back time to escape.
+Starting stats: 663 health, 115 aura, 4.5 aura regeneration per second, speed 4.24, 47.5 damage per hit.
+Basic attack: Silk needles, ranged. 47.5 damage, one hit every 0.95 seconds, range 18 m.
+First ability, Silk Mark: Shoots the nearest enemy in front of you, up to 17 m away, dealing 60 damage and marking them: they take 15% more damage from everyone for 4 s. Costs 10 aura, cooldown 4.9 s.
+Second ability, Silk Snare: Roots enemies within 6 m for 1.5 s and deals 45 damage. They cannot move, leap or rewind, but can still attack and cast abilities. Costs 16 aura, cooldown 9.8 s.
+Third ability, Rewind: Returns you to where you were 3 s ago and recovers 50% of the health you lost since then. Costs 14 aura, cooldown 11.9 s.
+Fourth ability, Hush: Silences enemies within 6 m for 1.6 s and deals 40 damage. They cannot use abilities. Costs 18 aura, cooldown 12.6 s.
+Ultimate, Silk Web: Roots enemies within 10 m for 3 s and deals 225 damage. They cannot move, leap or rewind, but can still attack and cast abilities. It also marks them: they take 15% more damage for 5 s. Ultimate: costs 6 Energy, cooldown 66.5 s. From level 6.
+First passive ability, Light Feet, from level 2: +7% speed.
+Second passive ability, Quick Thread, from level 5: 10% shorter cooldowns.
+Third passive ability, Prick, from level 8: +8% basic attack damage.
+Building expertise: their towers slow targets by 25%.
+Secondary potion: Swiftness potion. You run 25% faster for 6 seconds. Cooldown: 20 s.
+
+Summoner. Fights with up to four creatures, calling them, empowering them and giving them orders. You attack from behind with a staff; your animal companions protect, wound, control or heal depending on which you choose.
+Starting stats: 682 health, 130 aura, 5 aura regeneration per second, speed 4, 30 damage per hit.
+Basic attack: Night wand, ranged. 30 damage, one hit every 1 seconds, range 14 m.
+First ability, Call: Calls a creature. Costs 16 aura, cooldown 3.5 s.
+Second ability, Instinct: The creature chosen with Alt and the arrows uses its special. Costs 12 aura, cooldown 2.8 s. Each creature uses its own and has its own cooldown.
+Third ability, Bond: Empowers the creature chosen in your Summoning Table for 8 s. Costs 18 aura, cooldown 7.7 s. Heals it and shields it, and it hits harder and faster.
+Fourth ability, Spirit Lash: Deals 75 damage to an enemy within 16 m and your creatures pounce on it. Costs 14 aura, cooldown 4.9 s. Each creature's first hit is stronger.
+Ultimate, The Great Call: Brings back your last four summoned creatures, heals them fully and they hit 30% harder for 12 s. Ultimate: costs 6 Energy, cooldown 66.5 s. From level 6.
+First passive ability, Firm Tie, from level 2: +15% health for your creatures.
+Second passive ability, Living Bond, from level 5: you can call a fallen creature again 20% sooner.
+Third passive ability, Full Pack, from level 8: +10% damage from your creatures with four at once.
+Building expertise: their structures recover 1% health per second while nobody is hitting them.
+Secondary potion: Aura potion. Restores 40% of your aura. Cooldown: 18 s.
+

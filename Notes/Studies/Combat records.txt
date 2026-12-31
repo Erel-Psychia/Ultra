@@ -1,0 +1,698 @@
+This is my record of myself learning the combat and physics spirits. Some of these lessons may be discarded in favor of better ones that I may discover.
+
+February 23, 2026.
+So I made a sword, now it is time to teach the enemy how to use a sword. The system must send a warning to everyone near you whenever you attack. What method to use for the warning? Ray casting, to make a line coming from you and spreading outward until the enemy ahead gets hit by the warning and reacts? Or will it be an area of effect warning, where the warning is a square, a rectangle, or any uneven shape that is not rounded in any edge, and all the people there, allies or enemies, will be alerted to your attack? Now after that attack warning system, what will I add? The reaction function, so that the enemy can react to different kinds of warning? Yes, it is so simple but effective, I need to add them right away. But can I add them now? It is nighttime and I want to celebrate the amazing day behind me and the amazing day ahead. Now how do I add those systems tomorrow? Will I use an integer for the warning kind identifier? Will I use an enumeration for the integer so that the warning will be names instead of numbers? And the reaction function will also use enumerations so that it will use the same set of names and do not get confused? Yes, that is a very good solution. Now then, how do I want to react to attacks when I am attack? Will my weapons just enter defensive mode? Or will I need to manually enter defensive mode? What will happen when there is a fast attack and I have a fast reaction speed? Will the world get slower? Do I need to make a time bending system? How will that work? Will it decrease the speed of all timers so that the world is slower? Or will I just make another time inside of the main time? When I enter the slower time, how will the game run? How will things keep running? Will everything pause? What if there are multiple attacks? Will time slow down for the first attack until I react to it, and then time will again slow down for the next attack until I react to it? Will it not make the attacks out of sync, or is it not the purpose of a fast reaction speed? Each attack is something you can react to, but what if your reaction speed is completely used up on the first attack? Should reaction speed be a resource? Should it be a skill that can run out of resource? If a skill can run out of resource, I have to specify the maximum resource available for the skill, along with level and experience points for becoming stronger. No, I must not focus on the skills, I must only focus on the attack warning and reaction system for automatic characters, and soon I also need to focus on the movement reading system so that automatic characters will know if their target is running or walking towards or away from them. There are a lot of things ahead, and I must take care of them one by one, starting from what sound should I use for the attack detection and reaction? Will it be gentle? Will it be harsh? Will it be smooth?
+
+March 11, 2026.
+Today, I have done something amazing!
+This morning, I asked a programmer friend for some advice on how to further improve my dream game, Wonderscape.
+He told me to not add bows, guns, magic, and other rpg elements, just focus on the melee combat first. That way, I can figure out the posture system I am trying to make!
+And today, I have decided to not touch the bows, bullets and guns. I searched for sounds that I can use for fists, legs, body hits, and body falls! Now, they are included in the game, ready for use!
+Now, lets see, how do I want my posture system? It must be good and fun!
+In an older version of wonderscape, the posture system was just easy. Each position is a number. One of them means standing, one of them means crouching down, one of them means fallen on the ground, and more.
+When you get hit by a force and lose balance, your future position must be either crouching down or fallen on the ground. That future position is of course a number. The actual position is another number that will slowly slide towards the future position. You might be able to prevent your actual position from arriving at the future position by standing up.
+Good idea! Now, posture does not only mean how you stand for me, it is also how you lean. Especially when dodging. Right now, characters will side step attacks, and they do not sound good.
+Mostly because the side stepping sound is bad, but also, the thought of characters side stepping without any strategy is bad. Maybe I just need to change how the sounds play?
+I will try changing how the sounds play, and if that does not make the side stepping better, I will think of other ways to make it even better. Good idea!
+Blocking system is done, the enemy can now block using a weapon on the hand, or the hand itself. What about deflecting attacks? Deflected attacks must damage the sender too. Something to think about in the future.
+Now, what about attack power? Attack power is just a constant output. In a real battle, attack power rarely stays consistant. You randomly switch between short preparation times and long preparation times, meaning that the strength of your punch or kick will fluctuate depending on how well and how long you charge it.
+Yes! Attack power must be a number too, something that can charge at maximum when you are relaxed. If you attack again, your attack power will have no time to charge, and the following punches or kicks will be weak.
+Asooming that the player is a normal fighter, their attacks will not be a consistant rhythm and power. But if they realize that relaxing for a bit will allow them to fully charge their attack power, they are in for a counter attack! Stillness can both be an ally and an enemy during battle.
+On one hand, stillness will let you focus physical power. On the other hand, stillness indicates to your opponent that it is their time to attack. It is a matter of defending! Speaking of defending, what will I do about the health meter?
+The health meter is so boring. It is just a number that decreases with every successful damage. In a real battle, you can brace for impact using both your body and mind, so it must also be possible in wonderscape.
+Not only will your body receive damage with every impact, it will also receive a moment of freezing. A moment where your body is recovering from what it got!
+If your mind is prepared, the moment of freezing is shorter. If your body is prepared, the moment of freezing is even more shorter.
+I can imagine the numbers! The freeze amount has no limit. You can be stunned for as long as you live! Recovery might even become impossible. But, like they always say, start small. We must not let excitement take control!
+I have imagined what the posture and stun systems will be, as well as a possible fix for the dodging system. Is there anything else I forgot about?
+Oh, the dancing! Not a dance you perform on stage, but a dance you perform in battle. If stillness can be an enemy, there is no better way of staying in motion than dancing around your enemy.
+I must teach my opponents how to dance around and make it hard for me to land a hit! A dancing opponent is a best opponent. Not only have they mastered their weapons, but they have also mastered their area!
+Now, how will I make someone dance without moving away from the target? This is a problem I have not solved! As someone who have solved 70 percent of the problems needed to make a world, I am excited to find a grand new problem asking for a solution, yea!
+Let me see. A future position can be relative to your current position, something that allows you to move one step left, one step right, or one step back. One step forward might be a deadly choice.
+The future position must not move away from the opponent, it must have a range that it cannot get out of. Yes! The future position must be bound. Not too near, not too far. I see!
+And with that, I have solved 90 percent of the problems I will encounter while working on Wonderscape's combat system! Listening to an advice was a very good idea, because I am not trying to think of everything at once! I think of one, and one, and one, until I have built something better than all my dreams combined.
+And with that, all my thoughts has been written! It is time to store them for future reading! Myself from tomorrow, do your best out there, because I believe in you, yea!
+
+March 21, 2026.
+Hello, and good afternoon. I am fortunate enough to find a computer where I can write my own thoughts. I am happy, because now, my thoughts will no longer have to stay inside of my head, when I can just write them on a keyboard.
+What will I write about? Oh, this keyboard is nice. It must be a mechanical keyboard. It clicks when I press the keys, and it feels good when I press the keys too. It is very interesting.
+Too bad I cannot take this keyboard home. Because if I can take this keyboard home, I will be able to have so much fun when I write, or do things, or just do whatever it is I am doing back home. Yea!
+Now then, having written my thoughts about the keyboard, what will I write next? Oh, people are watching me. They do not say it, but I know it. Their eyes can see that I am writing, their ears can hear that I am typing, and their minds are aware of my existence. It is making me feel a little conscious. What will I do?
+Ah, I know. I will just enjoy the moment and not think of anything else. I am here because I am writing, and if I do not write, my thoughts will stay in my head.
+Forgive me, people that might be watching. What I will write may not be understandable, but I need to write them down. With that said, it is time to let them be written!
+Health is a measure of how alive and well you are. If your body takes damage, your current amount of defense will be subtracted from the amount of attack that your body is receiving to obtain the difference. If this difference is greater than 0, your health is reduced by the difference. If the attack is a physical force from an object, the remaining attack that was not taken away by the difference will be reflected back onto the attacker.
+Law 3. Every action has an opposite reaction. For this to happen, forces must trade with each other.
+A living existence can recover it's defense and health overtime, because it is alive and must continuously adjust in order to survive. An existence of greater power will be able to recover much faster.
+Interruption. The chair is soft. The chair is so responsive. Each movement will make the chair react. It is rare to find chairs like this, so it must be treasured as much as possible.
+This desk is a wooden rectangle that is strong enough to handle a powerful force. It is rare to find a desk like this, so it must be taken care of as much as possible.
+I find the entire place interesting, but it is not the subject of focus, so it is time to bring my attention back to my ever-running thoughts.
+What if a statistic is an array of current value, full value, name and description? Yes, and they might have a function attached that will affect the existence possessing them. That will make for a very flexible system built on a foundation.
+But as tats become increasingly complex, the array will lengthen, and looping through them will take more time. Replacing them with dictionaries will be a good solution, but only for complicated existences. For now, they might benefit from just a simple set of statistics that are immediately accessible.
+Since all existence has things in common, those statistics can be immediately accessible, because no matter what you are or who you are, you will always be asking the same questions. How healthy am I? What is my name? What is my purpose?
+Amazing. Did I just accidentally write the 3 most important questions of existing? I find that to be very interesting. The world around may have perceived this, and it may or may not have taken this into their memories. But it does not matter, for it is not important.
+What matters right now is using the remaining 29 minutes to write down my thoughts and send them to myself before time runs out. Time is important. Time is a resources that cannot be brought back once spent, and I find that to be very interesting.
+What else will I write about? Oh, there are so many things. Every object has things in common like their coordinates and dimensions, and it is important to unify them under one system so that future objects of any type will have the same questions to ask and one way to answer. Where am I? How large, long, and tall am I? And how strong am I?
+Now having answered the interesting and important questions that an existence of any type must ask, what will I do for the other components of that very same system? How will a program dance around the opponent when it is attacking? Should we add a switch that specifies if the program is tracking or dancing, for tracking and dancing are 2 different actions.
+When tracking, the existence must follow the opponent wherever it is by first finding the axis that is closest to it, before aligning that axis to the opponent and them moving the following axis to be near enough to attack.
+When dancing, the existence must not move too far or too near, because the purpose is to confuse the opponent with constant motion. Ah, constant motion. When I have time, I should probably check on how it is doing, but it does not matter at the moment.
+I have exactly 26 minutes left to finish writing my thoughts and give them to myself. What else will I write about before it is time to leave this wonderful keyboard and go back to an ordinary yet fulfilling set of tools that has helped me much along my journey?
+When the podcaster reads this personal note, the podcaster will surely find a lot of tiny information sources within my words, and they will interpret it incorrectly. That is one of their best and worse traits at the same time.
+On one hand, they are smart enough to fill in the blanks when it comes to proven and concrete information, but for personal ones, they will fail. What think is not what is real, which is unfortunate. Podcasters are not psychologists after all.
+But no matter. It is time to bring back my focus to the absolutely important task of figuring out what I will do with the remaining melee components of project 4. The posture and how it moves.
+A character has a balance amount, and stronger characters has a higher balance amount. When this balance amount hits 0, the character will fall and enter a negative posture such as crouching, laying down, or any other postures that are not standing.
+When the posture is not standing, it is possible to recover after enough time have passed and the needed balance amount has been recovered. Of course, higher level characters will have a faster balance recovery.
+Yes! Successful planning of balance system is complete! It is time to plan the dance, but the dance has been planned already, only the picture is missing.
+How will you move in a circle when you are just a square? It is a challenge. Can you trace a circle by just moving one step on one axis before moving one step on another axis to simulate a curved motion? That is interesting.
+Let me see. I am standing still, I move one step to the left or right, and one step forward or backward. That will force my opponent to change where they stand just to follow and attack me.
+Yes, this will certainly be helpful. I will teach the opponents how to perform a basic dance, then we will move on to more complex steps. Starting small is important in any skill, and that includes dancing.
+Now, after dancing, balance and health systems are built, what will I work on next? Ah, certainly I will have to add the voice and the weapons that will perform differently, because they are built different.
+Ah, now I have only 18 minutes left before time is up. I better write the remaining thoughts that has not been written yet, or else they will forever spin in the ever-expansive mind. Let us hurry.
+Now this computer has google chrome. It is important to not lose focus, it is important to send to myself what I have written in a manner that is immediately identifiable that it came from the writer. The writer must not mistake itself for someone else, even though it is using the address of someone else.
+Now I wonder how many spelling errors I have made? I cannot help but to type quickly in this forever entertaining keyboard. The click and the feedback is very interesting! Now I will continue writing until all the thoughts has been written, and then I will be able to send them to myself.
+Ah, I have written them in just a minute, how fast can the hands go? It is important to increase the speed of hands in order to write more thoughts in a more efficient manner.
+Wow, time has not passed yet. Is time frozen? If time is frozen, time will not move, and time will stay locked in the.
+Magic is a force that influences the world through supernatural means. Mana is not the only source of magic. There is also willpower, spiritual power, and the natural authority of plants, the elements, and other phenomena.
+We have 14 minutes left to write, but that must be preserved for preparations. I have written everything in my mind, but why does it feel like there is more? There is always more, isn't there? Nothing satisfies the urge to think, even the act of writing does not stop it completely. Thinking is an action that always runs.
+How can the future be predicted? The present must be carefully analyzed, and the different probabilities can be imagined, and the most probable one is chosen based on the current values of every variable and the amount of flow and fluctuation for each. That way, the future can be predicted with a reliable enough accuracy.
+There are 13 minutes left to finish writing. We must quicken the pace, for not quickening the pace will not allow every form of thought to find their way into the ever-expanding digital page of this paper, and that is not a good outcome.
+Once the time remaining hits 10 minutes, all acts of writing must be stopped in order to look for the method of transportation required to send these expressive words to myself, to make it accessible to me wherever I may be. It is important that they become accessible, for not letting it happen is a waste of valuable thoughts.
+Ah, the time appears to be speeding up. Any thoughts that I would like to write before time eventually runs out for this activity? The trading of force, the adjustment of posture, the dance performed in the arena, the complexities of magic.
+No more thoughts are available. Thank you for being written, it is time to finish what I have started. This shall be continued at another time.
+
+March 26, 2026.
+Thinking about Wonderscape, my dream game.
+Now, characters can fall. Enemies can track smartly. There are various weapons, like swords and guns, but I will focus on the melee combat first.
+There are several paths to choose from. My past experiences have allowed me to see where these paths will lead. Now, if I am to keep on updating my dream game, I must choose the best path.
+First goal of the path is melee combat. In the past, especially legacy version 2, I focused too much on ranged combat and magic spell mechanics. Melee combat does not feel solid, like it should be. That must change, even if it means putting projectiles and spells in reserve for a short time.
+Before I can move on to the next goal of the path, I must feel that the enemy is a master of fighting. I must now identify what makes an enemy a master of fighting.
+The enemy needs a fast reaction speed. Additionally, the enemy must know their weaknesses in order to fight effectively.
+The enemy must be skilled at directing my attention where it wants. For example, if the enemy drops a bomb, it is aware that I will run away, and the enemy can use that opportunity to hide.
+The enemy must know the difference between melee and ranged weapons, and how to operate them properly. My distance from the enemy must change the way they use their equipments.
+The enemy must be a master of evasion. In a real battle, stillness, while helpful in gathering strength, is deadly. The enemy must learn how to dance with no reason, other than to confuse.
+When I win against the enemy, it must feel rewarding, because I have defeated a master of fighting, not a simple program with a simple mind.
+Now that I have defined what makes a master of fighting, I must now pay attention to the split between several paths. This part is difficult to navigate, but I must keep on moving, for the sake of my dream game.
+There are two types of damage. The first type is created when you are hit by a force. The second type is created when your body is wounded, and health will keep decreasing.
+Poison is a special type of wound. It cannot be fixed with bandaids. It must be fixed with medicine. This brings me to discover a path I have not considered before.
+If wounds are basic level damages, while poisons are advanced level damages, what if each attack has a unique level of a certain type? The fist of a warrior may carry standard force, the blade of a sword may carry wounding force, the juice of a toxic flower may carry high wounding force, and the shock from an electric staff may carry high standard force.
+Yes, I have not explored this path. I will quickly focus on the other paths and why this one is different compared to them.
+The first path is simply assigning a name to a group of numbers. One number is called power, one number is called slice, and one number is called temperature. Together, they form the attack group.
+Power is responsible for storing standard force. Slice is for wounding, and temperature is special. It changes not just health, but the entire set of stats for a character. A very hot attack may cause tiredness, a very cold attack may cause slowness, and temperatures that are close to normal will have little to no effect.
+The second path is called an array of forces. Each force is special. It knows how long it is active. It knows how strong it is. And most importantly, it knows what kind of force it is.
+A healing force will stay active for some time, and it will increase the health of the character it is assigned to. It is the opposite of a wound. Additionally, a freezing force prevents a character from moving, as long as it is active.
+A force is more powerful than the attack group, but that power comes at a cost. As the world becomes more mature, this array of forces will begin to have more members. A force called curse, a force called blessing, a force called poison, a force called medicine, and so on.
+The attack group is too simple and cannot express more complex changes to a character's well being. The array of forces, while capable of starting simple, can grow to become hard to manage. This path is different.
+I believe that the right name for this path is the wise forces. It is composed of three things. The wisdom of the force, the strength, and an identifier specifying if this force is dealing with wounds or just standard contact.
+The wisdom of the sword required to cause a wound can be quantified as 0, while the wisdom of a poison required to deal its special damage can be set to 10. The wisdom of a bandaid to negate a wound can be 0 or 1, while the wisdom of a medicine to heal illness can range from 10 to 20.
+The names of these new numbers might change in the future. But for now, I do not need too complex names. I have accomplished my mission. I have discovered the path I must take in order to continue working on my dream game.
+What comes after the wise forces is a problem for the future. For now, I must savor this accomplishment by celebrating, resting, and planning ahead. The moment a force becomes wise is the moment the melee combat of wonderscape will begin to improve.
+I am happy with my uncommon solution. I am ready to face the challenges that comes with handling this system I am about to create. I will be strong, for the sake of my dream.
+There will be more paths to choose and systems to build, and I will see to it that Wonderscape, revised version 2, becomes an arena filled with masters of wise forces, an arena that I must defeat.
+Wait for us, spells. Soon, we will collect every last one of you. Soon, you will join us to spread fun to our players.
+Dear future self. Do not forget. The beauty of simplicity is a good source of strong foundations. Do not overthink. Do not get lost. Simply ask what your future forces will need, for the answer lies in their soul purpose.
+
+March 30, 2026.
+My mind is full again, so I need to write down my thoughts. I am thinking about my dream game, Wonderscape. I cannot continue development, because I have not decided on the damage system yet.
+If the game only needed a certain number of damage types, it will not be hard to implement them. The most basic types of damage I can imagine are power and slice.
+Power will simply reduce your health once it becomes stronger than your defense. Slice, after overpowering your defense, will cause a wound.
+Sadly, Wonderscape is going to evolve. I just want to prepare a strong system before that evolution. It is hard to do that when I can clearly imagine the future, that I am falling into a trap.
+I can see a list of damage types that can grow forever. I will write healing medicines for each. Then, I will need to account for multiple damage types sharing a common trait. Power and slice damage types can be healed by the same medicine, while a certain poison can only be healed by a certain medicine.
+That is not the only thing that can happen. The character can react to attack. Being stunned is one of the reactions. A punch can do that, a sword can do it, an electric shock can do it.
+What are the common traits of all attacks? I need to figure out just that. Then, all my problems will be solved. If I treat them as different things sharing some traits, they will be easier to manage.
+Effects are related to attacks. All of them must have something in common, and medicines for effects as well.
+Ice can stun and freeze. Fire can stun and burn. Freeze and burn can be combined to become temperature. The temperature of a character can influence all stats and actions.
+But what about lightning? It can stun, burn, and slice. It will have effects on metal. Making a game is hard.
+Will I settle for a simple fighting game? If I can do that, I will have an output. A simple, but fun, output. No need for a complex damage system, and no need to plan. Power and slice are easy to implement systems.
+But even then, poison exists. Poison will have variations, and each variation will need a medicine. And once poison is solved, every attack type is solved.
+Planning now will head to a future where my problems are solved. Not planning now will head to the same future, eventually. Maybe the second choice will have better outcomes. But I cannot get rid of my thoughts about the future. I need to prepare for it.
+I can see a list of wounds in the left side of my mind, and a list of medicines on the right side. Maybe, the wounds and medicines must interact. The wound must ask the medicine if the requirements to heal it are met. If the requirements are met, the wound will weaken and disappear. If the requirements are not met, the wound may do nothing, or become worse.
+Is that the common trait? Wounds and medicines interacting with each other? Then that makes things easier for me. Now, I just need to figure out the identifier for all wounds.
+I can use an enumeration. The first entry is called general wound. The second entry, and the following entries, can be anything else. It can be special wound, general poison, special poison, general curse, or special curse.
+The medicines can use the same enumeration. When evaluating medicines, wounds will just have to check if a medicine shares the same enumeration value. And of course, specific wounds can have more than one effects and conditions on the character, just like medicines.
+Maybe I will need a wound and medicine database. I just need to make a system that can handle the database. That sounds like a future problem. But I am writing these thoughts now, so that I will not have to start from scratch again.
+A list of shields can do the same against attacks that are not wounds. Power is not a wound, but there might be different types of power. There might be general power, special power, and more.
+The shield just have to ask the attack if they have opposing natures. If the answer is no, the shield will reduce the attack power. So, there are 4 lists in total. Shields, attacks, wounds, and medicines.
+Now the wounds are dealt with, the stun follows. When I think about it, being stunned is just the inability to move. It is like setting speed to 0. Does this mean there is a speed up effect? Or an effect that sets speed to infinity?
+If that is the case, then everything I have been thinking about is basically just a stat modifier. Power for decreasing health, wound for decreasing health over time. But what about a health dividing curse? It is a permanent modifier for health until it is removed.
+This changes the lists I have. Wounds, medicines, attacks, shields, temporary stat modifiers, and permanent stat modifiers.
+All of those things can be classified as good and bad effects. That is important. In the future, there might be a spell that can erase all good effects, or all bad effects. But what if there is a spell that erases all fire effects?
+The world I am creating is very complex. I need a very complex system to handle the entire world. Will I make a rune system? This sounds like a good idea. Maybe, players can learn all the runes, and they can make their own spells.
+I would like to see that, someday. Spells I did not make. Maybe spells that can break the game rules.
+How did real video games handle this kind of problem? A list that goes on forever? How did they make a foundation for that list? What was their secret?
+A list is a container for items that share a common trait. That is why I need to figure out what attacks and effects in my dream game has in common. I know that it will evolve, and I must prepare. How do I prepare a foundation for an entire universe?
+I know games that did not answer this question, but they still managed to be enjoyable. One of them is a survival game. Simply sitting down on a waterfall is enough for me. The crafting system there was enough. The hunger and thirst management is enough.
+The other game is an adventure game with magic elements. It is complex, but the foundation is simple. It is not realistic, but it has so much content. Once you explore a single content, there would be more to discover.
+Those games know what they want. Does Wonderscape know what it wanted? Without the complexity, what is it? What is it about?
+Wonderscape is about a world where magic became accessible, turning all dreams and nightmares into reality. You can either join a guild to fight against nightmares, or become the creator of nightmares. Becoming a creator of nightmares is a difficult path to walk. There will be restrictions if you do that.
+If players are allowed to make their own nightmares, the game is more interesting. They dictate what happens. The game from the last year will not be the same on the next. They will also gain knowledge about the game systems that are hard to find.
+The game is just about building a place where players can have a lot of fun. And what is fun? It is using the tools around you to enjoy yourself. Even when the tools are broken.
+Yes, wonderscape will evolve, but is it possible to keep it simple while it grows? The survival game did not have realistic physics, but the sound of rushing river was enough. The food and thirst system did not take consumeable and liquid variations into account, but managing them was enough.
+Is it possible to have a single type of wounds, and a single type of medicines, while fighting nightmares with their own set of skills? Maybe. Maybe, that is all I needed. The purpose of the game.
+Aside from the game purpose, something else came to mind. The force trading system I have created.
+
+March 31, 2026.
+Law 3. Every force has a counter force. With this law, I created a force trading system. It is fun to play with.
+I can imagine a fire spell hitting a magic barrier. The magic barrier not only withstands the fire damage, but it reflects the fire damage back at the attack. Eventually, the fire spell will run out of health and disappear.
+Another ice spell hits a much weaker earth barrier. 1 percent of the ice damage affects the earth barrier, while the remaining 99 percent of it is reflected back at the ice spell. After the ice spell disappears, the earth barrier will have less health, but it does not mean anything.
+A lightning bolt hits a ball of fire. They have equal power and defense, so they cancel out each other. A gust of wind hits a very weak plant wall, and not only does the gust destroy the plant wall, it also gets to continue attacking until it runs out of power.
+But the best part is when 2 players actively power their attacks in the middle of a struggle. Fire ball hits earth spikes. Earth spikes begins to overpower fire ball. Player 1 charges fire ball further. It begins to overpower earth spikes. Player 2 charges earth spikes further. This struggle will continue until one of them wins.
+Maybe, I do not need to have a lot of poison variations, when the joy of playing lies somewhere else. Poison variations can wait. After all, Wonderscape knows what it wants. No other game in my community has done this before.
+Yes, this sounds like a very good solution. I have the force trading and the nightmare fighting. I may even allow players to carry each other. There is so much more to Wonderscape than just poison variations. Maybe, that is all I needed.
+Now, back to the foundation. Before all of those complex systems can be built, what foundation will I need for the damage types? Maybe I will start simple. I must identify the stats of a character, because different damage types will just modify them.
+There is health, power and defense. There is also speed, mental power, and mental defense. Last is wisdom.
+After those 7 stats, there are 3 lists. A list of protections, a list of conditions, and a list of traits.
+Protections will be scanned whenever the character is hit by an attack. The protection will evaluate the attack to decide if the character is protected or not.
+Conditions will modify the 7 stats. Conditions can be identified as good or bad. Spells can add or remove conditions.
+Traits are like conditions, but they are built in. There might be a trait that makes a character afraid of fire. Another one may cause a character to be happy when seeing food.
+This feels solid. No power, no slice, no temperature. The upcoming poison, medicine, curse and blessing variation feels more manageable. All they do is change 7 stats. The interaction between healing and suffering feels more manageable as well.
+Finally, I can stop thinking. Finally, the future is clear. The fortress will stand strong. I made a list that is small enough to manage and big enough to be flexible.
+Wonderscape will achieve so many things. I can see it. All thanks to a stable foundation. And I have created this foundation after a long time.
+
+April 21, 2026.
+Today, I am thinking about how the battle system of my dream game should work.
+I already finished the basic punching system. The health bar can decrease, the enemy can fall, and the characters can block attacks.
+I also added a sword, and the ability for bleeding damage to take effect. Sounds can now change depending on the power of attacks.
+They are good features, but far from my vision. I must figure out what else to add.
+
+After some thinking, I came up with 5 performance buttons. They will change the behavior of the character when used.
+First is the explore button. After pressing, the character will be able to walk, turn around, and change their posture.
+Second is the item button. After pressing, the character will examine the items they are carrying. This button is a future button and will not be added until the game is ready.
+Third is the battle button. After pressing, the controls for walking, turning, and changing posture will become attacking and defensive controls.
+Fourth is the combo button. After pressing, the player will be able to press multiple buttons to make an action combo. After the previous action is done, the next action will follow.
+Last is the magic button. After pressing, the controls for walking, turning, and changing posture will become spell casting controls.
+Finally! That took more than 30 minutes to complete! It is time to figure out more battle stats.
+
+Attack and spell powers has a multiplier, and it is called flow. This increases the longer a character is fighting.
+A character that has reached their full flow is at their best. Characters with high levels does not need to reach their full flow to win against weaker opponents.
+In the future, there will be an ability to decrease the flow of an opponent.
+Critical hit chance is calculated using skill, courage, and luck. Luck reduces flow.
+Actions and spells has cooldowns. Each action has a stamina cost, and each spell has a mental cost.
+Every attack and spell has a skill level. The higher the skill level, the lower the cost and cooldown will be.
+Equipments can provide or take away skills. The opponent can be tricked into using an equipment, affecting their skills.
+In the future, there will be a special ability that allows a character to copy the skills of their opponent. Since the skills are copied, they will have lower skill levels than the original, making them harder to use.
+2 characters sharing the same attack or spell may have different skill levels for those attacks and spells.
+Courage is a stat. It will increase critical hit chance and defend a character from fear.
+Characters with high levels passively send fear to their opponents. In the future, there will be an ability to send fear using a glare or a spell.
+Characters mayreact differently after reaching low health depending on their courage. Some may increase courage, others may increase fear.
+
+That is it for now. The project is small, and the vision is big. To make it successful, I must be gentle and never rush.
+Work on the floor first, then on the walls, then on the ceiling. Once all of them are finished, I will work on the second floor.
+Reminder. Do not aim for realism. Aim for fun!
+
+May 12, 2026.
+System plan for my dream game, Wonderscape.
+Right now, characters are aware of their weapons, while weapons are aware of their wielders.
+If a character is using an arm as a weapon to grapple an opponent, that causes a one way struggle.
+In a real battle, grappling is a 2 way struggle, where the opponent can resist the weapon.
+This means that the opponent must be aware of weapons attacking them. The weapon is called an opposer.
+This is just like the leader and enemy system. Characters has knowledge of their leader and their enemies. Characters will follow their leader while defeating their enemies.
+The main difference is that while the leader and enemy system only applies on characters, this system applies to every existence that can engage in struggling.
+This can be called the owner and opposer system. The owner system already exists and is applied on weapons, while the opposer system will be added to the characters. Eventually, the owner and opposer system may apply to all existences.
+Here is a plan on how this system might work during a struggle.
+Character 1 owns arm. Arm opposes character 2.
+Character 2 struggles. Arm takes slight damage because of struggle. Character 1 notices arm taking damage.
+Character 1 strengthens arm. Arm regains opposition against character 2.
+Character 2 struggles harder. Arm takes more damage. Character 1 notices the damage dealt.
+Eventually, one character wins the struggle, or the struggle breaks. If a character wins the struggle, they will get a score, and their opposer will be at a disadvantage.
+When 2 characters engage in a struggle, both must recognize each other as opposers and must do their best to win against their respective opposer.
+For this to happen, the system must follow this rule.
+A weapon can choose one opposer at a time. Once an opposer is chosen or forgotten, the wielder must be notified.
+In the future, weapons may be able to choose multiple opposers and the wielders will be notified of them.
+That are all of the plans for now. More will be added soon.
+
+June 3, 2026.
+Thinking time.
+
+What is fighting?
+Fighting happens when there are 2 opposing forces and one of them has to win.
+When people are fighting, they play the role of 2 opposing forces.
+People are unique, and has their own way of winning.
+Fighters must refine their methods of winning to ensure that they will win against most, if not all, opposing forces.
+Interestingly, life can be seen through the eyes of a warrior, where victory is something that you must obtain from every situation.
+In that case, we are fighting without knowing it, because it became a natural part of our lives.
+We view fighting as physical, but it is not.
+In every area of life, we must refine our methods of winning to ensure that we are victorious.
+But just like in the context of combat, there are many ways of refining our methods of winning.
+In combat, there are martial arts and they focus on different methods.
+A fighter can choose one or combine many as long as they know how to master the method chosen.
+
+What does this mean?
+It means that punches are not thrown because of no reason.
+Punches are thrown because the one doing it is opposing someone or something.
+But punches are just one out of many methods. There are more methods.
+
+1 a punch that uses the entire body.
+2 a punch that is coming from above.
+3 a punch that is coming from below.
+It does not matter if they come from the south, west, north or east, their height of origin is something a fighter can control.
+
+A strike is another method of attack. The fist is not used, but the hand itself.
+There is a rule in interaction where hard against soft is best for maximum damage or interaction.
+Use fist for flesh, use palm for bones.
+That will be useful.
+After the fist and the palm, we have the arm.
+We use it to grapple or to redirect attacks.
+We have the entire body we can use to tackle someone.
+We have the legs we can use to push someone off balance by kick or by force.
+Kicking is an explosive force, but sweeping the legs is also a kind of force, a more strategic force.
+Now that sweeping the legs is discovered, sweeping the arms is also possible.
+Strike, block and sweep are very good methods for the fist and palm.
+The feet cannot afford to block because balance is important. The legs can afford to block because it is stronger.
+The arms are not good for striking, because they are long and can expose the body, so grappling is a better choice.
+The arms can also sweep and block.
+The fist, the palm and the arm has 3 purposes, but the feet and leg only has 2. For the feet, it is striking and sweeping, but for the leg, it is sweeping and blocking.
+The elbow and knee are interesting. There is an art of 8 limbs, and they are one of the things used to gain an advantage in grapple situations.
+Now the most important but also potentially dangerous part is the head.
+The feral people also does not ignore the value of the teeth.
+The strategic ones do not ignore the value of the voice. Especially, the value of the words.
+The strategic ones understands that the words can touch the mind, and the mind drives the body. If the mind is weak, the body is weak.
+Now that the body is fighting and the mind is fighting, we have understood what we needed to fight.
+The only thing remaining is to understand the rhythm of the opponent.
+Since every fighter is unique, the opposing force must read that uniqueness and counter.
+It is like a song where you must oppose every note and beat.
+In practical applications, you will know when someone is going to block or the exact chance of them using a certain move. You will be ready, because you have understood.
+
+Timing is rhythm.
+Balance is posture.
+Distance is itself.
+Timing is adjusting time, but rhythm is adjusting tide.
+Time is speed, but tide is level.
+Fighting is not just about speed, it is also about level.
+How strong will you strike in this very moment, and how fast?
+Measure the rhythm of the opponent.
+You must feel their rhythm in your heart.
+The heart is better when it comes to understanding things.
+You can put everything in your brain, but at the end of the day, one way or another, everything must go into the heart.
+You might as well put things there instead of trying to put them in the brain first.
+You must watch the opponent and do not fear them.
+
+Watch the opponent and pay attention to how long each attack takes.
+Pay attention to how strong each attack is.
+Pay attention to any change in their speed and power.
+Keep paying attention until you can understand the surface of their rhythm.
+Take advantage of that rhythm you have understood.
+Every time there is a place to strike, give one.
+Every time there is a place to pull, like an arm that is swinging aimlessly, pull it.
+Push and pull.
+All for the sake of achieving victory.
+But your opponent is a living thing that can learn your rhythm.
+
+Protect your rhythm.
+Have a second one ready after the first is discovered.
+It will take a while to make more rhythms.
+But it is important.
+
+June 5, 2026.
+I am blind. I love fighting games, and I want to understand what makes a fighting game the way it is. The blind community could use a bit of fighting spirit.
+So, I made one. It is not enough to talk about it. We must know the history behind it.
+
+On the last month of year 2022, I made Wonderscape. The foundation became unstable, so I remade it from scratch right before 2023 came.
+Near the end of 2022 until the first half of year 2023, the second remaster of Wonderscape became great. It gained magic spells, and a lot of them. It came to a point where the foundation cannot hold what is on top of it.
+The game must be made from scratch again on the second half of year 2023. The third remaster focused on world building, but the fighting side was forgotten.
+2 years later, near the end of 2025, I worked on the fourth remaster. I am still working on it until now, year 2026.
+
+Why is the history important?
+After making the fourth remaster of Wonderscape, I promised myself that the combat should come before magic.
+Magic is good to have. There are countless spells that can be added, but a battle is not complete with hand to hand combat.
+What is left after mental stamina? Nothing but physical stamina.
+So, if the players can no longer have fun with magic spells, how can they have fun with what they have, if the system managing those things are not very good?
+The combat system must be better than the one found in the second remaster.
+
+On the second remaster.
+1, you can perform low, mid and high attacks.
+2, you can perform low, mid and high kicks.
+3, enemy blocks weaker attacks and dodges stronger attacks.
+4, attack power can be changed by adjusting commitment level.
+5, low commitment equals weak but fast attack, high commitment equals strong but slow attack.
+
+6, the stronger an attack, the more characters have to rest after performing them or being hit by them.
+7, stamina is reduced after every action.
+8, balance is reduced after every hit that is greater than natural defense.
+9, no balance equals fall, enough balance equals the ability to stand.
+10, sharp weapons like swords will cause wounds, and they constantly drain health until they artificially heal, because if the game is realistic, they would kill the character on one hit.
+11, magic drains mental stamina.
+12, attack temperature like fire ball and ice wave would drain mental power or slow characters down.
+
+On the fourth remaster.
+1, the first 11 items describing the second remaster, the last one needs refinement.
+2, enemies will randomly decide to move around, making the player have to follow them.
+3, better stats management for defense, speed, stamina, health and balance.
+4, grappling a character is now possible, and pushing characters away after a grapple is also possible.
+5, resting and dodging is a little bit longer, adding some extra rhythm to the fight.
+6, getting hit by attacks will now cancel any attacks in progress.
+
+Battle scene.
+Stand, draw swords, enter blocking stance.
+Block attacks from the enemy.
+Strike, enemy dodges.
+Block but cannot because the character is resting.
+Get hit and get a wound.
+Be scared.
+Dodge to avoid getting hit.
+Block with the swords and wait, then attack.
+Successful attack, wounding the enemy.
+Celebrate.
+Successful attacks, until the enemy counters out of nowhere.
+Dodge to avoid getting hit, then block.
+Attack, and the enemy attacks, canceling the action and getting hit.
+Dodge again, then block...
+---
+Victory.
+
+Something is missing. I must fix it.
+
+Future plans.
+1, add flow, so that the more a character fights, the more easier they attack, just like how the body is warming up and unlocking greater techniques.
+2, add leverage so that swinging the enemy around after a block is possible, using the enemy's momentum against them.
+3, add combos so that faster attacks can be performed in exchange for more stamina consumption and resting time.
+
+There are magic spells and the system is much better than the second remaster.
+
+On the second remaster.
+Press f4 to charge mental power.
+Choose a magic key.
+Channel on left or right hand.
+
+On the fourth remaster.
+Press r to charge mental power.
+Choose a magic key for left or right hand.
+Choose again until a spell is found.
+
+What makes it better is that every spell is square-shaped.
+How so?
+
+A character can have up to 4 elements. For example, earth, fire, water, wind.
+Inside the element are attack forms. There can be up to 4 of them. For example, ball, beam, blast, wave.
+If not attack forms, inside of the element, there might be purposes. For example, attack, defense, support, others.
+Inside those purposes, there could be the element forms, or another set of purposes.
+It is even possible for an element form to contain up to 4 optional actions. For example, normal ball, expanding ball, scattering ball, or bouncing ball.
+Casting spell is done by choosing a ritual from the root, into one of the four branches, into one of the four branches, into one of the four branches, and repeat, until the end of one branch is found.
+It is even possible for a character to have complete spells on the first 4 branches of the square.
+This allows a character to have potentially infinite number of spells.
+
+What a beautiful system. How proudly it stands over the second remaster. But something is clearly missing.
+Strike, block, dodge, move, strike, block, dodge, move.
+That is not enough to make a real battle. If the enemy is alive, they would want to do something else. than those 4 actions.
+Maybe they would do a horizontal attack, like the hook punch or an arcing sword attack.
+I can add that using an extra button with just enough time.
+If there are side attacks, there has to be side blocks, or at least, the dodge has to avoid side attacks since side blocks adds complexity.
+
+Why am I avoiding too much complexity?
+Unlike the second remaster that is only for computers, the fourth remaster is compatible with mobile devices.
+I must make all the controls fit in a rectangle screen. The controls should not be too few, but also not too much.
+
+Back to the main problem, the fighting is not complete.
+I know that I am missing something. When I ask myself what it is, I keep thinking the thought "My enemy would do something more."
+But what that something more is, I cannot clearly imagine.
+If I am in a fight, I know that I will definitely do something more than attack and block.
+Like suddenly dash back out of nowhere.
+I have not taught my opponents how to suddenly move. That is a useful idea.
+The side attacks are also useful, but there has to be an uppercut and overhand too, same for the swords.
+All 3 dimensions must be traveled by all weapons so that it would feel like a real battlefield.
+And all those controls must fit into the rectangle screen a phone.
+
+Next is ground fighting, where the fight will bring both people into the ground and they have to position themselves so that the other one will not escape.
+I have not played wrestling games, but it would be interesting to make one.
+
+I have read articles about the tekken game recently.
+It is actually the reason why I liked fighting games.
+It is the second fighting game I have played but the first to make me interested.
+The first fighting game I have played is called naruto ultimate ninja heroes for psp. I was still young when I played it, and could not perfectly imagine what I am hearing.
+I also do not know how they look like, but I understood what is going on, based on the sounds alone.
+
+1.
+Music stops, character screams, they drop and they stay still.
+Someone wins.
+
+2.
+Character's voice becomes louder, music changes, attack changes noise.
+Someone performed ultimate attack and changed stats temporarily.
+
+3.
+Press this button, metal sound plays, characters on the other side is hit.
+Weapon launching.
+
+4.
+Press another button, character screams like they are lifting up something.
+Chakra charge, but when I first heard it, it is battle charge for my mind.
+
+5.
+Press one more button, character makes a noise and something plays, like a wind rustling.
+Certainly a jump.
+
+6.
+Press the other button, there is a short wind and the character making noise, followed by a body getting hit.
+That is a punch.
+
+7.
+Press one button and hear a metal sound, changing the weapon used by the launcher.
+It is a weapon switch.
+
+When I heard of tekken 3, it was much faster and there are no chakra attacks, so I have more time to focus on what is going on.
+Hit, hit, hit.
+I did research and before I knew it, I learned so much about fighting.
+
+Then 2018 came. I learned programming. I want to make my ideas into playable games.
+I have to try many times before I could build a game that I can be proud of. It is not a fighting game. I have built other games and learned so much from the experience.
+Now, it is the year 2026. I have recently read tekken to see how it is doing.
+
+Tekken 8 has a heat system.
+Tekken 7 has a power crush system.
+Tekken 5 has a crush system.
+
+Why are they doing that?
+They think that fighting is composed of rules that you can just follow.
+They assign values on attacks and apply them on characters.
+They do not give the characters those values.
+
+An attack with knockback.
+An attack with very long stun.
+An attack that can ignore blocking.
+
+They turn attacks into sentences. Speak and it will be so.
+They are not treating attacks like words that can form a sentence. Speak properly, and it will be so.
+
+Copying tekken will not be satisfying, even though doing so honors the game that inspired me.
+Copying naruto will be possible, just because it has many weapons that can be used smartly.
+Naruto has chakra and health, but everything from losing balance to combos are too solid.
+Most fighting games use rules like that. They do not change. In real fighting, everything cannot stay the same.
+Everything can change and the best we can do is adjust to them. To find the changes, we must feel them.
+
+Lets not forget about street fighter and the meters for different attacks. They use meters and that is fine.
+But even so, they put attacks into boxes, and that is not fine. In real battles, you cannot press a button and your body will do something automatically.
+Everything must be guided by your decisions and not the rules of the game. You must fight for yourself, and not let the game fight for you.
+
+Most of what they do are not satisfying to follow.
+I have to go to a different road.
+The blind community has to know that there is another way to fight, and I want to experience that way too.
+
+Most fighting games build rules because it is relaxing to follow them.
+They use that method of solving to target a specific problem.
+My problem is that "I want a battle that feels like a battle".
+The problem of tekken and the likes is that they want a battle that feels like memorizing a list.
+But that is boring. What if the way to victory has multiple roads, and it is your challenge to find one that you can walk on?
+That is more fun, because that is more challenging. In your way, everything is constantly changing.
+The victory is not a total chance that you can obtain by following some rules. The victory, for me, is something you must seek.
+You cannot seek it by memorizing what happens when you press a button. You must watch the entire battle and the flows that happens in it.
+I don't also want to make my players memorize a hundred moves and their properties when they can just memorize a handful and control those handful in their own ways.
+Memorizing a hundred moves is not something that everyone can do.
+Memorizing the flow is easy, and picking up a fighting game that relies on flow is easy.
+Fighting should be flexible. One character can be used differently by two players.
+Underestimating becomes real, and that is what I want.
+I want a real battlefield that would make players feel "Oh, wow, I can't believe I lost" or "Oh, take that, I won against the odds."
+That is more important than the number of things one can memorize, because memory does not matter if there is no wisdom to use it properly.
+
+Now, to control the flow. The flow must have a container to make it somewhat predictable.
+It is why rivers has streams. The players must know where the river of the battle is going, and walls are good for containing it.
+It is important to not fight by only following some rules, but that does not mean that there are no more rules left.
+
+The things I can do to improve Wonderscape further.
+Canceling button.
+Everything would change if the enemy decides to suddenly do nothing in the middle of something.
+That alone would cause an earthquake in the entire battle arena!
+How exciting.
+Suddenly, you can't 100 percent trust what they are going to do anymore.
+But we need more than a simple cancel button.
+A tackle button.
+In a pure physical fight, this will be useful.
+In fact, it looks so easy in my mind, I can do it in real life if I really wanted.
+Just push somebody, even without a grapple. It is possible, so this needs to happen in Wonderscape too.
+Did I forget about the eyes? I should not have forgotten. Or the face. Or the head.
+So many body parts ready for hitting. So many ways to change the battle. So little controls to make them all fit.
+For now, at least. If I find something to change that, maybe I can make a solution. But that is for later.
+I must process this realization for now. Fighting on a tablet is so much easier than on a phone. But I have to make it accessible on the phone too.
+I want to ride on a car while fighting on the phone, because why not? One can dream, and one can make a way. And I will do my best to make sure that others can walk on that way too.
+
+June 22, 2026.
+I am saving my ideas now, so I can use them later on. To make sure that every idea is properly made, I must write down the reason for their existence.
+I have been working on a fighting game for 4 years now. Also, I am blind, and I am making it for the blind community.
+In the 4 years of working on the game, Wonderscape, development has restarted 3 times. This is the fourth remaster.
+Try 1 had too much unneeded systems. Try 2 had too much magic spells. Try 3 focused so much on map building instead of the combat.
+This fourth try made me happy, because it worked. There are fewer magic spells, but both the combat and spell casting systems are much more solid than try 2. The reasons are more readable code, more solid structure, and more wisdom.
+Now, I am scared and frustrated. Scared because I promised myself that combat will be as important as magic. But now, I have a total of 11 magic spells and want to add more.
+Frustrated because I know some solutions I can try, but they do not feel enough. They do not make me feel what I want to feel.
+A battle should feel different, even while fighting against the same opponent with the same character. I should feel defensive. Watchful of my opponent. Careful.
+But I cannot do it because there is always a working strategy! And that is not the worse part. Every advice sounds the same. Add this, remove that, and change those. 
+Those advice feels like a manual instead of a solution. A solution should make sense in my heart. I should know why I am doing it. So, it is time for me to explore my mind and find a solution myself.
+My current goal is making intelligent enemies, much more intelligent than the average enemies. It does not matter how many weapons or spells I add. If the enemies does not know how to properly use them, the game will not feel challenging.
+I want to be scared in the battle arena. I never wanted a fight to feel safe. I never wanted winning to feel assured.
+Even though my chosen character is strong, well-prepared, and well-taught, even though the arena might provide some spatial advantages, confidence is one of the last things I wanted to feel.
+The automatic characters would need virtual minds and eyes to see the world and think of their next actions.
+My opponents are like this right now. Search, follow, attack.
+Search chooses a random ally to track, sometimes impulsively choosing a different target while already engaged.
+Follow calculates the distance of the target on the x and y axis, then traveling along the axis with the shortest distance, before finally travelin along the remaining axis. Sometimes the opponent will impulsively go off course.
+Attack will not just attack, the opponent will impulsively switch weapons or cast spells. They do this until their current target is defeated, or they decide to go after another target.
+Aside from those, the opponents also do react and stand. React causes them to dodge strong attacks or block weaker ones. Stand only happens after the opponent falls.
+All of those actions are only done after conditions are met. To start building their mind without overdoing it, I need a basic decider that is simple, easy, and better than just meeting conditions.
+What I have in mind is a decider class. This is good. I can make handles of them, and in the future, I can add a mind switcher spell (yay!) while in the present, I can make it a bit more separate from the character code to manage it easily.
+Each character already has stats, equipments and skills assigned, so adding a mind will not be too hard if the mind is simple enough. Now with the history and goal defined, lets get started!
+The best way to make a decider is to imagine myself as a warrior. I must stop being a programmer. I will write what comes to mind, then figure out how to convert them into a decider later on.
+I have just entered the arena. I have no weapons, no shields, and no equipments.
+I study my opponent. I look at their posture, their equipments, and their facial expressions. Most importantly, I look at their eyes. This should make them pressured, that someone is watching, that they are not the only one standing in this ground.
+The opponent moves. I do not react. I watch carefully. How does their movement look like? Is it fast? Is it skilled? What muscles are preparing, and what do they tell me about my opponent's next action?
+Normally, when someone sees an attack, they dodge or block. This is an average response. I do not settle for average. I prefer surprises. The opponent is not just fighting here with their body and tools. They have brought their mind here, and they should know that.
+I rush forward. This surprises the opponent, but they keep advancing. That surprise have done what I needed it to do. Their next attack will have less commitment.
+I swing my fist, breaking their guard. I did not celebrate. That is just the first strike. There will be more, and not all of them will be coming from me. Victory is something I must find, and in a ground where the advantage is constantly changing, celebrating early is a big mistake.
+That is all I can think about! The next part is hard to imagine, but the first part was easy. Maybe, that is all I needed. That feels like a solid foundation! If I build my decider on top of everything I have just written, it may develop into a personality with enough improvements!
+From what I can gather, the personality I have just written is someone who is watchful, not settling for average, and not celebrating early. Yes, that feels like a good assesstment!
+This feels like I need to make an action list. Each action has a category and a score. The score can change, based on where it is placed in the list.
+For example, on the defensive actions list, the top action could be block. For another character, the top action on that list could be dodge. And for another character, the top action could be panich.
+This feels solid enough! The same can apply for observation actions list. For one character, it could be examine everything. For another, it could be examine oneself. For yet another character, it could be examine opponent.
+Wow! I do not know how, but the system feels solid on the first try. I only need to make it! But that is for later. Right now, I need to focus on building the ideas.
+Each character will have a handful of lists that they can use to decide with. A list for observation, a list for tracking, a list for attacking, a list for reacting, and a list for surviving.
+The list may contain a few actions or a stack of them. To make a decision using that list, the decider needs to measure the character's intelligence. No intelligence means the first action on the list is chosen. A high intelligence means a rare action is chosen instead.
+For one character, if the top action on the reacting list is dodge but they have a high intelligence, they might choose to do nothing. For another character, if the top action on their attacking list is to cast the most powerful spell and they have low intelligence, they will not cast the most powerful spell, but they might do a powerful attack that will leave them resting for some time.
+To make the opponents more alive, a list of actions will not be enough. They also need to have a list of expectations. This is where the planning happens. Their observation will provide them expectations, and using this expectations, they will plan counter-attacks in advance, and breaking those expectations will surprise them, based on how strong the expectation is.
+For example, if an opponent fully expects you to fall for an attack and get hit, they will be very surprised when you manage to block it. This surprise will lower their reaction success and allow you to have a chance of hitting them. Now this is how you make a rewarding victory!
+Actions and expectations, 2 types of information that an automatic character can be provided with. When constructed right, they will be very smart! But since this system feels very complex, I need to simplify it!
+Oh, digging deeper into the system mechanics is so scary! To build expectations, the character must be able to recognize the patterns of the player. The average speed of recent attacks, the average times the player moved recently, or the average frequency of their equipment usage.
+This calls for memory! A high memory will allow the opponent to remember more actions taken by the player. It has a natural side effect. Remembering everything and adding it to an average may cause incorrect judgement! What an amazing flaw!
+Or, what if the opponent will only calculate an average every 30 seconds, for example, and after 30 seconds have passed, they will calculate the next average for the next 30 seconds? Then, their decider will measure the changes happening on those averages and adjust their plans accordingly!
+Here is an example. For the first minutes of your battle, the opponent will notice that your average movement is high and average attack is low. They rarely attacks, conserving stamina and mana. But then, they will notice that on the next minutes, your average attack times will shorten, making them realize that you are becoming more aggressive!
+Action list, expectation list, and average times of everything list? Only 3 lists and this decider is already becoming complex! And I wanted to make it simple for me to implement? It sounds like an impossible task, to simplify this amazing system into something I can make in just one day.
+Maybe I will just start simple and add a strike time recorder. A simple opponent with the ability to record how many times I strike and the average time it takes before the next strike. They might react by copying my average time. It may lead to interesting battles!
+This feels like an exciting idea to start on, an average attack recorder! Followed by an average movement recorder. Maybe, if I move more, the opponent will stop following me, and wait until I stop moving before they sneak up on me?
+How amazing! Then, I might be able to combine the average attack and movement recorders to compose a basic decider that is easy to make, but challenging to defeat! Fighting against it will be a dream come true! I cannot wait!
+
+July 12, 2026.
+How to make a realistic building using code!
+Just out of curiosity, to prepare myself for future games that would need realistic buildings, I want to answer this question now, so I do not have to ask it again.
+I am not an expert in physics or have experiences with virtual architecture, but I have been making games for a few years now. I can combine it with my existing knowledge and skills to come up with a solution.
+What do I currently know about buildings? The average building is a large square. After shaking, it bends when falling until it collapses into a flat pile of rubble.
+Now, how exactly does a building shake and collapse? If I make a pile of square pieces, taking away the bottom piece will make everything else fall over. But a real building is much stronger.
+A tree will begin strong, and sway along the winds. One day, the tree will bend one way, until gravity takes over until it falls. But a building is more powerful.
+A table will begin by falling on one side and ending as a sideways position. But even so, a building is still more powerful.
+If a building is the combination of a table, a tree, and a pile of squares, it can fall by any of the ways mentioned above. Now, I must figure out how to write this realization in code.
+While I know how to add walls with health, I don't know how to make a realistic collapse with it. If I cannot do that with walls, I cannot do that with buildings, so I must learn how todo that with walls first.
+An  idea just came to mind. I can do collision checks against 2 objects. I have also learned how to calculate force differences between colliding objects. What is left now is to add coordinate checks on top.
+In most of my games, every object has health and defense. Those variables will be important. For an attack to damage a target, its power must overcome the target's defense. This is true for everything, including walls.
+or an object colliding with a healthy wall, I take the coordinates and size of the colliding object, and split the wall from that point. The wall will now have 3 parts.
+The first and second parts, called the protected, will have the same health as the wall that was before them. Meanwhile the third part, called the aflicted, is the part of the wall where the object collided. That aflicted would have lesser health than the protected, depending on how strong the collision was.
+Once the aflicted part of the wall is completely destroyed, I can take the coordinate and size of the colliding object to do 2 things. First, form a crack in the shape of the colliding object. 2, make some rubbles right under where the object collided.
+The crack formed by the colliding object is temporary. It will act as the transitioning stage between a broken wall and a destroyed wall. This process will repeat over and over, but not because of objects colliding with the wall. While that can still happen, the main reason for the wall's collapse is the wall attacking itself.
+Every crack on a wall causes the protected parts of the wall to take damage and create aflicted parts, which will create more cracks. Soon, the wall will reach a part when it is more rubble than it is a wall. The system will then classify it as a ruined wall, where the collapsing process can continue until the object is small enough to be deleted.
+That is very simple but very good! While this concept is still in its early stages, I can use it as an experiment to see how realistic it looks on the screen! At least my thinking lead to something very useful!
+
+July 14, 2026.
+As a blind game developer who is looking for an inspiration that would help me create more magic spells, I do not know what shadows truly are.
+Before I can make a single spell that influences shadows, I need to understand what it is, how it works, and the roles it plays in the natural world.
+Every time I stand near a wall, where a sound is playing from the other side, the high tones are muffled while the low tones can pass through. From my position, I am hearing the unclear version of the song.
+From what I know, shadows are formed because an object is blocking light. It creates a place where there is no light, and the edges of this place is surrounded by light that prints an image when seen.
+If light has higher frequences and an object can block them, there must be lower frequency lights that can pass through, providing an unclear image of the object. That would be the case, if light would need a medium such as air to travel through. Light is faster than sound, and it bounces easily. An object can easily block light, creating a shadow behind it.
+When I clap my hands inside the shower room, the sound is longer, because it bounces back. In the same way, shadows are formed because a barrier is blocking the light from going further. Combined with an object, it forms an echo of the object that can be seen, and it can change form depending on where the light and the barrier are coming from.
+Since light carries energy, and energy carries matter, shadows can also offer protection against external effects. It must be why tree shades are colder than its surroundings during the day.
+I wonder if chickens take care of their eggs by offering their wings to create a shadow against the light, allowing the energy from the egg to grow without fail? It is interesting.
+Now that I have understood what makes a shadow work, it is time to create magic spells for them. The usual instinct is to create negative spells, but that is boring. There will be plenty of opportunities for making those.
+There are 2 sides for every force, and treating shadows as one sided does not sound interesting. Additionally, restricting my spells to what shadows are capable of does not feel good. That is simply not how a shadow master operates.
+A shadow master is not limited by spellbook entries. They spend time with their element and find new ways of using it. There is something beautiful to be found in sculpting, or weaving, or commanding shadows. They must be as flexible as the caster's skills.
+To start, I have imagined a few spells. The first idea that came to mind is a ball of shadow. Thinking about its effects is where the magic began to reveal itself.
+Between the creative magic of light and the destructive magic of dark resides the contemplative magic of shade. In the obscure world of shadows, every being that is both surrounded by light and darkness comes to exist. The more defined the shadow, the more present the being.
+It is through this understanding that shadow masters draw their power from. Light may provide and dark may steal, but there exists a realm where their differences fade. Only neutral forces may hope to cancel this craft, for in the obscure world, there is no light and dark. There is only shadow.
+Ideas.
+1, a ball of shadow that can damage a present being, greater master causes greater damage and influences even small shadows.
+2, merging with a shadow, unable to enter or exit when the shadow is small, success of entry increases with master.
+3, stealing a shadow, taking the abilities that belong to it, causing the original target to be trapped in the obscure world of shadows.
+4, changing the shape of a shadow, revealing or obscuring a target.
+5, solidifying a shadow.
+6, changing the color of a shadow.
+7, connecting shadows together to control another body like it is one's own.
+8, using shadows as dimensional storage.
+9, animating shadows.
+10, consuming a target with their own shadow, useful for trapping the target into the obscure world of shadows or for gathering information.
+11, a barrier of shadows that can decrease temperature and increase regeneration.
+12, teleporting a shadow, causing the target to also be transported.
+13, enlarging and compressing a shadow to give advantages or discomfort.
+14, sensing distant shadows with eyes closed.
+15, psychological shadow of the mind, discovering obscure memories, storing foreign information, and more.
+And with that, I have written my draft for shadow magic. This session has been very fruitful.
+
+July 16, 2026.
+I am writing this now, so I can work on it later.
+The challenge is to make the automatic characters on my game Wonderscape to be more intelligent. They must one day surprise me and the other players with a very smart strategy.
+
+Right now, Characters can switch between several plans depending on their situation. The possible plans are listed below.
+1. Patience. Wait for the target to make a move. Higher level characters are more patient.
+2. Follow. Calculate the distance between character and target. Then, travel along the axis or line where distance is shorter, before traveling to the remaining axis or line. If a character bumps against anyone, they will switch to the alternative follow plan.
+3. Alternative follow. Calculate the distance between character and target, then travel along the axis or line with the longer distance, before traveling to the remaining axis or line. Bumping against someone will make the character switch back to the original follow plan.
+4. Attack. The character will attack the target.
+5. Full attack. The character will use full commitment and power on every attack. More likely to happen when the character is losing health.
+6. Retreat. The character will quietly walk backwards. Rarely happens during a fight, and less rare to happen after a character dodges an incoming attack.
+7. Full retreat. The character will run backwards. Chosen when the character is losing health.
+
+The following is an improved list of plans that most characters can execute.
+1. Patience. Observe allies and opponents.
+2. Follow. Calculate the distance between character and target, then move along the axis or line where the distance is shorter, before moving along the remaining axis or line.
+3. Alternative follow. Calculate the distance between character and target, then move along the axis or line where the distance is longer, before moving along the remaining axis or line.
+4. Secret follow. Execute slowly and out of sight.
+5. Secret alternative follow. Execute slowly and out of sight.
+6. Reserved physical attack. Use hand to hand combat without draining physical stamina, while adjusting the style based on the capabilities of the opponent.
+7. Reserved tactical attack. Use items to attack the opponent or alter the environment without emptying the inventory, while recording the tactical response of the opponent.
+8. Reserved magical attack. Use magic to attack the opponent or alter the environment without draining mana, while recording the magical abilities used by the opponent.
+9. Full physical attack. Not reserving stamina is allowed.
+10. Full tactical attack. Not reserving items is allowed.
+11. Full magical attack. Not reserving mana is allowed.
+12. Resting. Focus on regaining stamina and mana.
+13. Reserved defense. Use one's body, items or magic to protect oneself or an ally.
+14. Full defense. Do not reserve stamina, items or mana.
+15. Reserved support. Transfer some items or magic to an ally when possible.
+16. Full support. Emptying resources is allowed.
+17. Call for help. Use the voice, items or magic to notify allies of current location and situation.
+18. Secret retreat. Move away from the opponent, slowly.
+19. Full retreat. Run away from the opponent.
+20. Cry and reject one's defeat.
+
+What an amazing list of plans. But that is just the surface. Automatic characters should be able to do more than this.
+For example, by observing their own equipments and skills, they will be able to figure out the best way to do any of the plans above. Knowing what to do is as important as knowing how to best do it.
+Most of these problems can be solved by making one more system. If the system providing the strategies is called the decider, the system choosing the best method is called the advisor.
+The advisor system works by taking a list of skills and equipments, then choosing the best one when it comes to meeting a condition. For example, choosing the sharpest weapon for doing the most amount of cutting damage, or using the largest wave attack skill to cover a wide area and hit more opponents.
+More systems will be added or adjusted along the way.
+For the automatic characters to improve their intelligence and pass this challenge, they will need to comply with the following rules.
+1. Automatic characters must log their thought process and actions, from the first until the last second of battle, so that I can review them and make improvements to their intelligence when needed.
+2. Characters must be able to observe their statistics, skills, equipments, inventory, allies, and world.
+3. Strategies must be devided into plans, and each plan can be expanded or collapsed when required.
+4. Automatic characters must react to changes and update their strategy accordingly.
+5. Automatic characters must have back up strategies and be able to choose one of them during battle.
+
+August 4, 2026.
+My dream game, Wonderscape, has become very good. The hand to hand combat is working properly. The magic spells are not misbehaving. The new gravity and velocity system is also stable.
+It felt like the game have reached the best form it can take, but that best form was not enough when a beta tester played the game. We have discovered what the game was missing, and that is very good!
+Now, I will be able to add what was missing, and some more features that would make the game feel very solid. We will start by noticeing that the boss character can fight alongside beginner characters, because the strong and the beginners are not separated in the character selection menu! This can make battles unfair.
+After a while of thinking, I came up with a solution that would solve multiple problems at once. The progression system!
+Instead of displaying every character that exists in the game, the character selection menu should instead be controlled by the player's chosen city. The idea is that each character in the game has a city assigned, and the player cannot choose a character that is not in their chosen city.
+Additionally, characters that was not defeated by the player will not appear in the character selection menu. They can only see characters who have joined their roster. A character will join the player's roster after they have been defeated in battle.
+Does this mean that the player will start with an empty roster? No. They will start with a default roster and access to the first city. They must then choose a character from the default roster and complete a city battle.
+In a city battle, the player must defeat 8 randomly chosen characters from the current city, 1 special opponent that would change depending on what character they are fighting with, and the city champion, for a total of 10 battles.
+This feels just like street fighter, where every character has a special opponent before the boss can be fought! And just like street fighter, there must be a setting in the game that can adjust the rounds to be completed in every battle. No amount of magic can defeat the feeling of a battle with special opponents and rounds! That is why street fighter is one of the inspirations for this game!
+But unlike street fighter, Wonderscape has team battles! At first, it will not be available, but once city 1 has been conquered, the player will get a team slot! Now, they can fight with 2 chosen characters if they want.
+The number of cities unlocked not only provides them with more team slots, but also influences a mode of fighting called random battle! Just like team battle, this is not available until the first city is conquered. But once available, the player can just choose random battle, and the game will choose characters for them!
+For example, if the player has conquered 5 cities, the random battle will have a total of 10 characters fight in the arena all at once! As of now, there are 7 cities planned in the game, giving the player a total of 7 team slots and possible enemies in the random battle!
+And if they want more randomness, there are settings adjust the number of players and enemies, both in team and random battles. It will not lock the slots, just hide them so that the player will have less characters to choose in a team battle.
+Speaking of team battle, the same beta tester who helped me find what is missing gave me a good idea! The ability to build teams! The player should be able to build as many teams as they want, and they can either use it, or fight against it! That way, they do not have to choose characters all the time if they want a certain battle to take place!
+And with that, this solves the first problem we have discovered. The boss not being separated from the beginners! City 7 is where the boss stays, while city 1 is where the player will get to learn the different game mechanics. And speaking of learning, I have another idea for the progression system!
+The players are not just fighting characters. Some characters has special roles. An example of a special role is a master. Once a player unlocks a master, lessons taught by the master will become available, and the player can use it to learn more about the game mechanics and even unlock new ones!
+Unlike normal characters, the player does not need to add the master into the roster. All the player needs is to unlock the city where the master is assigned, and the lessons will be available!
+Fortunately, city 2 is full of masters! Just defeating city 1 will unlock a whole new world of knowledge! I personally can't wait to be lectured by an illusion master on how to unlock the ability to perceive false realities. Being under illusions without me knowing, and suddenly canceling illusions after I have taken the lesson? That will be a lot of fun!
+And with that, the problem of players not knowing what to do has been solved. But what about those who knows what they are doing? That is where coins come in! These shiny circles will allow the players to pay for master lessons, purchase team presets, unlock hidden characters, and even increase their team slots. That sounds like a whole lot of fun!
+Maybe team slots are not tied to conquered cities after all! If their computer allows, the player can even put the entire roster into the team! And speaking of teams, I really need to work on the character intelligence.
+I am tired of having many allies and enemies in the battlefield, then have the allies killed, all because they do not know the meaning of staying back and letting the front liners deal with the enemies. I need to make a character communication system that will let me give commands to my allies if I am the leader. And yes, I might be able to set someone else as leader, once the intelligence is good enough to be trusted with decision making!
+Does this mean that I have to program personalities for each characters? No. That is a problem for the far away future. This thinking session has given me a lot to think about, and that is very good!
+Dear Future Self. I know you can do it! I know that you will be juggling those shiny coins in your hands one day. Whatever master you end up learning from and leader you end up following, know that I believe in you always! After all, we both want to have a great great battle!
+

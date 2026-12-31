@@ -1,0 +1,47 @@
+July 16, 2026.
+I am writing this now, so I can work on it later.
+The challenge is to make the automatic characters on my game Wonderscape to be more intelligent. They must one day surprise me and the other players with a very smart strategy.
+
+Right now, Characters can switch between several plans depending on their situation. The possible plans are listed below.
+1. Patience. Wait for the target to make a move. Higher level characters are more patient.
+2. Follow. Calculate the distance between character and target. Then, travel along the axis or line where distance is shorter, before traveling to the remaining axis or line. If a character bumps against anyone, they will switch to the alternative follow plan.
+3. Alternative follow. Calculate the distance between character and target, then travel along the axis or line with the longer distance, before traveling to the remaining axis or line. Bumping against someone will make the character switch back to the original follow plan.
+4. Attack. The character will attack the target.
+5. Full attack. The character will use full commitment and power on every attack. More likely to happen when the character is losing health.
+6. Retreat. The character will quietly walk backwards. Rarely happens during a fight, and less rare to happen after a character dodges an incoming attack.
+7. Full retreat. The character will run backwards. Chosen when the character is losing health.
+
+The following is an improved list of plans that most characters can execute.
+1. Patience. Observe allies and opponents.
+2. Follow. Calculate the distance between character and target, then move along the axis or line where the distance is shorter, before moving along the remaining axis or line.
+3. Alternative follow. Calculate the distance between character and target, then move along the axis or line where the distance is longer, before moving along the remaining axis or line.
+4. Secret follow. Execute slowly and out of sight.
+5. Secret alternative follow. Execute slowly and out of sight.
+6. Reserved physical attack. Use hand to hand combat without draining physical stamina, while adjusting the style based on the capabilities of the opponent.
+7. Reserved tactical attack. Use items to attack the opponent or alter the environment without emptying the inventory, while recording the tactical response of the opponent.
+8. Reserved magical attack. Use magic to attack the opponent or alter the environment without draining mana, while recording the magical abilities used by the opponent.
+9. Full physical attack. Not reserving stamina is allowed.
+10. Full tactical attack. Not reserving items is allowed.
+11. Full magical attack. Not reserving mana is allowed.
+12. Resting. Focus on regaining stamina and mana.
+13. Reserved defense. Use one's body, items or magic to protect oneself or an ally.
+14. Full defense. Do not reserve stamina, items or mana.
+15. Reserved support. Transfer some items or magic to an ally when possible.
+16. Full support. Emptying resources is allowed.
+17. Call for help. Use the voice, items or magic to notify allies of current location and situation.
+18. Secret retreat. Move away from the opponent, slowly.
+19. Full retreat. Run away from the opponent.
+20. Cry and reject one's defeat.
+
+What an amazing list of plans. But that is just the surface. Automatic characters should be able to do more than this.
+For example, by observing their own equipments and skills, they will be able to figure out the best way to do any of the plans above. Knowing what to do is as important as knowing how to best do it.
+Most of these problems can be solved by making one more system. If the system providing the strategies is called the decider, the system choosing the best method is called the advisor.
+The advisor system works by taking a list of skills and equipments, then choosing the best one when it comes to meeting a condition. For example, choosing the sharpest weapon for doing the most amount of cutting damage, or using the largest wave attack skill to cover a wide area and hit more opponents.
+More systems will be added or adjusted along the way.
+For the automatic characters to improve their intelligence and pass this challenge, they will need to comply with the following rules.
+1. Automatic characters must log their thought process and actions, from the first until the last second of battle, so that I can review them and make improvements to their intelligence when needed.
+2. Characters must be able to observe their statistics, skills, equipments, inventory, allies, and world.
+3. Strategies must be devided into plans, and each plan can be expanded or collapsed when required.
+4. Automatic characters must react to changes and update their strategy accordingly.
+5. Automatic characters must have back up strategies and be able to choose one of them during battle.
+

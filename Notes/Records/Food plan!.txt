@@ -1,0 +1,16 @@
+Pizza, 5. Price 20 coins per purchase. Reduces hunger by 50.
+A crispy golden crust topped with tomato sauce, melted mozzarella cheese, pepperoni and beef.
+Hamburger, 5. Price 20 coins per purchase. Reduces hunger by 35.
+A toasted bun with a delicious beef patty, tangy pickles, fresh tomato, onion, and a little bit spicy sauce
+French fries box, 5. Price 30 coins per purchase.
+A small box with the ltw logo on it with carefully folded fries inside
+Bag of popcorn, 5. Price 15 coins per purchase.
+A small paper bag filled with salty popcorn.
+Hamburger combo box, 5. Price 45 per purchase.
+This box is formed by two folded sheets of sturdy paper. The front features a printed image of a fisherman, which is presumably the logo for the goods manufactured in the small fishing village. It contains a hamburger, french fries and a cup of sprite inside
+French fries, 20 per box. Reduces hunger by 15.
+A piece of french fries sprinkled with salt. So unhealthy, but so delicious!
+Popcorn. 30 per bag. Reduces hunger by 10.
+A great, addictive snack, usually consumed during longer periods of entertainment.
+Cup of sprite. Reduces thirst by 15.
+A bright light green cup with white  straw and silver lid filled with sprite

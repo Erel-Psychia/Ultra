@@ -1,0 +1,16 @@
+Rules of the common game.
+This common game is not a game, but a game ground where any game that I wish to make one day can grow from.
+In this common game, a character has 5 statistics that describe how well they can perform their skills and other actions. The following are the 5 stats.
+Power. It measures how much force the character can make while using average attacks.
+2. Defense. This determines how much force the character can handle.
+3. 3. Speed. It is not just how fast they can move, but how fast they can adapt to situations and conditions.
+4. 4. Mana. It is the amount of magical power that a character has.
+5. 5. Experience. It is how well the character can use all 4 stats, and more importantly, how well they can manage their magical power.
+Those are the stats for general capability, but there are tasks that a character may have an easier or time performing. This introduces talents and trials.
+Talents and trials can make a task easier or harder by reducing the stats whenever the task of the said talent or trial is being used. For example, if a strong character is not good with swords, the trial of sword fighting will decrease power, speed and experience.
+But if a weak character is good at sword fighting, the power may not increase, but speed and experience may increase, causing more chances of hitting the target.
+Skills are members of a skill family. Learning one member of a skill family may unlock relative members of the same skill family. For example, mastering an axe may unlock the ability to throw the axe, which may unlock the ability to throw a knife, which may unlock animal cutting.
+Actions performed using general stats or skills can influence the world. It may then influence areas, objects, or characters. The influence can be instant, ending as soon as it begins, or it may last for a time. The duration of the influence will depend on the power used for the action.
+For example, a storm-creation spell may destroy houses and attack characters with wind gusts until the said spell runs out of magical power. A fire from a flint and knife combined may last longer if there are more woods around it.
+Everything from how a character's starting stats are generated, to how they increase with training, to how skills are improved, to how they can influence the environment are handled by the force management system.
+Since every character, object, and area can have statistics, it will lead to interesting results. A flame spell can strike an ice spell and disappear if the ice spell is more powerful. A window can shatter after a rock is thrown, if the rock is heavy enough.

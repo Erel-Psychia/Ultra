@@ -1,0 +1,30 @@
+I am facing a big programming problem that feels difficult to solve. I have heard that writing down the problem will make it smaller and easier, so I will do that.
+
+My game assets are packaged in the executable program itself. While not yet compiled, all game assets are in one large package.
+My translation system is required to load every language so that one of them can be chosen later. Every language is listed in a database file.
+This means that the real names and number of languages can differ from the names and number that the file can provide. I need to make another asset package that only contains the languages.
+If I am making an asset package for one game, that will be simple. But I have multiple games that share the same foundation, and that same foundation uses text that can be translated as well.
+I will need 2 language definitions, one for the game foundation and one for the game itself. The separate asset package must somehow collect languages from the game foundation and languages from the game itself.
+Thankfully, my asset package updater can already handle collecting assets from different locations and packaging them in one archive. This should solve the first problem, but I feel like there are more problems remaining.
+
+Next step, use the file list function of the asset package manager. Filter out game foundation language definitions to only list in game languages that will be chosen by the player.
+Thankfully, the translation system can already handle including a second language to go along with the first, so that when the first translation does not have a definition for something, the second language can handle it. Since the first translation is just for the game, the second translation should be for the game foundation.
+That is another problem solved, but I feel like there are more problems remaining. I cannot stop thinking until every part of the problem has an equivalent solution.
+
+What are the steps I will need to take? For a well-made system, the steps are the following.
+1. Load the asset package containing the language definitions.
+2. Record the name of every in game language definition by getting rid of ones beginning with the symbol _, since they are language definitions for the game foundation.
+3. When the system asks to load a language, consult the asset package containing the language definitions, and load the included language if one is specified.
+Suddenly, the problems are fixed, but it still does not feel complete. I may not be satisfied until I can verify that the solution is working.
+
+My jumpy mind went to another problem. I have a bop-it game that uses the computer voice, and to avoid delays, the voice will be asked to save its speech into memory in advance, then the memory of the speech will be played later.
+This has the advantage of allowing the game to increase or decrease the pitch of the voice. It is done, not by adjusting the pitch parameter of the generated speech, but the pitch parameter of the sound player responsible for the voice.
+It has the side effect of changing the speed of the voice, making the player get surprised when the pitch changes become more challenging. That is something I want to keep.
+I built that speech saving system 5 months ago. Now, having built my translation system, I wanted to revisit the speech saving system to check on it.
+One type of translation I have is an expression. You specify one key, and the resulting words can choose one item from a list, so you can have a key called surprise and the result can be any expression of surprise.
+This means that the speech saving system can be asked to say one word, and if there are multiple ways of saying that word, one of them will be chosen.
+Revisiting the speech saving system is not the main reason why my mind jumped to it. Since I have gained confidence in making multiple asset packages for one game, I wanted to try and make an asset package for the speech.
+Generating speech and saving it in memory takes a while, especially if the synthesizer takes a long time to generate the speech. It would be better if the speech can be stored in an asset package and be loaded when needed, instead of be generated all at once every time the game starts.
+I started with a translation problem and somehow moved to a speech saving problem, only because the systems behind them are similar enough. Thinking about one of them made me think of the other.
+Now, how will I solve both of them at once? Maybe I will solve them later, because my mind is full right now.
+

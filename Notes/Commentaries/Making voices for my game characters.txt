@@ -1,0 +1,39 @@
+Making voices for my game characters.
+Specifications.
+There must be 10 items for each sound to make the voice realistic.
+The sounds are the following.
+Attack sounds.
+1. Easy attacks. The stamina consumption of these attacks are lower than the character's defense.
+2. Desperate easy attacks. An easy attack performed with less than 50 percent of full health or stamina.
+3. Sacrificial easy attacks. An easy attack performed with less than 25 percent of full health or stamina.
+4. Medium attacks. The stamina consumption of these attacks are multiplied for greater power.
+5. Desperate medium attacks. A medium attack performed with less than 50 percent of full health or stamina.
+6. Sacrificial medium attacks. A medium attack performed with less than 25 percent of full health or stamina.
+7. Hard attacks. The stamina consumption of these attacks are higher than the character's defense.
+8. Desperate hard attacks. A hard attack performed with less than 50 percent of full health or stamina.
+9. Sacrificial hard attacks. A hard attack performed with less than 25 percent of full health or stamina.
+10. Commitment. The act of increasing the character's commitment for using strong attacks.
+Defense sounds.
+1. Easy defenses. A character getting hit by an attack that is weaker than their defense.
+2. Desperate easy defenses. An easy defense performed with less than 50 percent of full health or stamina.
+3. Sacrificial easy defenses. An easy defense performed with less than 25 percent of full health or stamina.
+4. Medium defenses. A character getting hit by an attack that is stronger than their defense.
+5. Desperate medium defenses. A medium defense performed with less than 50 percent of full health or stamina.
+6. Sacrificial medium defenses. A medium defense performed with less than 25 percent of full health or stamina.
+7. Hard defenses. A character getting hit by an attack that consumes all their defense and more.
+8. Desperate hard defenses. A hard defense performed with less than 50 percent of full health or stamina.
+9. Sacrificial hard defenses. A hard defense performed with less than 25 percent of full health or stamina.
+10. Critical. An attack that inflicts a wound that is greater than a character's defense or cuts off a limb.
+Reaction sounds.
+1. Reacting to noticed attacks.
+2. Reacting to noticed pain.
+3. Struggling to escape from a grapple.
+4. Reacting to noticed attacks with less than 50 percent of full health or stamina.
+5. Reacting to noticed pain with less than 50 percent of full health or stamina.
+6. Struggling to escape from a grapple with less than 50 percent of full health or stamina.
+7. Reacting to noticed attacks with less than 25 percent of full health or stamina.
+8. Reacting to noticed pain with less than 25 percent of full health or stamina.
+9. Struggling to escape from a grapple with less than 25 percent of full health or stamina.
+10. Death.
+
+More will be added soon.

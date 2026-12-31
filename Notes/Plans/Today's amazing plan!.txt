@@ -1,0 +1,37 @@
+November 5, 2026.
+Erel.
+Wow! I can't believe it's november! The fourth try for rebuilding my fighting game Wonderscape started on november last year!
+This is the only try that lasted for a year and did not fail! The second try lasted for 16 months, but something went wrong with it, so it does not count!
+This fourth try has a stronger foundation and more amazing features! It does not have everything that the second try does, but I will get there, and easily too, thanks to my strong foundation!
+To celebrate the strong foundation of the fourth try, I will be writing my ideas before they get lost! Yay!
+
+1. Inventory!
+Every character in the game has a list of stats now, so it will not be hard to add an item table as well! The second try did not have as much individual stats as the fourth try does!
+The item table will contain 2 elements per column. The item identifier, and the quantity for it.
+
+2. Intelligence!
+Once I train my skills with the inventory table, it will also not be very hard to add a personality table! Once that is done, automatic behaviors can now rely on the personality table instead of being randomly decided!
+The table will contain the personality index and the amount of it. For example, aggressiveness will increase the chances of attacking, and a value of 0 will result in a very patient character.
+
+3. Story!
+I am tired of not making my city system! Since the number of times you defeated a character is counted, it will not be that hard to make it so that you cannot play characters that are outside of your city reach and you have not defeated.
+The first city is automatically unlocked, so your city reach will include the characters from the first city! This idea is already so much better than the broken story system back in the second try!
+
+4. Cash!
+Since an inventory is being planned, an item store should be planned too! I can make it so every good thing happening in a battle will increase the obtained cash after a victory.
+Now, players will have a reason to fight better, to enjoy the game better! Even defeat might offer a consolation cash, because it is still a battle that the player faught!
+
+5. Character cash value!
+This is similar to experience points in an average rpg. Every character should have a cash value that the player will receive, even when the enemy scores an easy victory against the player.
+As a consequence, if a player defeats an entire team of enemies, the cash value of all characters will be added together! Another consequence is defeating a character with false pride and weak powers, and the system will validate your victory by giving you a low cash!
+
+6. Item cash value!
+Every item in the store requires this amount of cash to purchase a single unit. According to my experience with system stress testing, I realized that incrimentally increasing the item price as you buy more is a good way to avoid purchasing on large bulks!
+But maybe, in the future, discounts are possible! Defeating a certain enemy may offer a discount if the enemy provides a store token for a certain item category!
+
+7. Fix the annoying dodge and patience of the enemies!
+Enemies dodge easily, so I must reduce the chance of them doing this. Fights will not be fun if they constantly evade attacks and not fight back!
+That also includes dodging magical spells and defending against many different attacks. Those are future problems!
+
+All the plans has been written, so it is time to cook some eggs and throw myself a solo party! Wuhuw!
+

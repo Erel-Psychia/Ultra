@@ -1,0 +1,20 @@
+May 12, 2026.
+System plan for my dream game, Wonderscape.
+Right now, characters are aware of their weapons, while weapons are aware of their wielders.
+If a character is using an arm as a weapon to grapple an opponent, that causes a one way struggle.
+In a real battle, grappling is a 2 way struggle, where the opponent can resist the weapon.
+This means that the opponent must be aware of weapons attacking them. The weapon is called an opposer.
+This is just like the leader and enemy system. Characters has knowledge of their leader and their enemies. Characters will follow their leader while defeating their enemies.
+The main difference is that while the leader and enemy system only applies on characters, this system applies to every existence that can engage in struggling.
+This can be called the owner and opposer system. The owner system already exists and is applied on weapons, while the opposer system will be added to the characters. Eventually, the owner and opposer system may apply to all existences.
+Here is a plan on how this system might work during a struggle.
+Character 1 owns arm. Arm opposes character 2.
+Character 2 struggles. Arm takes slight damage because of struggle. Character 1 notices arm taking damage.
+Character 1 strengthens arm. Arm regains opposition against character 2.
+Character 2 struggles harder. Arm takes more damage. Character 1 notices the damage dealt.
+Eventually, one character wins the struggle, or the struggle breaks. If a character wins the struggle, they will get a score, and their opposer will be at a disadvantage.
+When 2 characters engage in a struggle, both must recognize each other as opposers and must do their best to win against their respective opposer.
+For this to happen, the system must follow this rule.
+A weapon can choose one opposer at a time. Once an opposer is chosen or forgotten, the wielder must be notified.
+In the future, weapons may be able to choose multiple opposers and the wielders will be notified of them.
+That are all of the plans for now. More will be added soon.

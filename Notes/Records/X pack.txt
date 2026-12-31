@@ -1,0 +1,72 @@
+Plans for X Pack.
+
+Symbols.
+Function or object parameter: ()
+String boundery: ""
+Note: Backslash, apostrophe and space is considered as a character.
+Function and class boundery: {}
+Array creation: []
+Comment: /
+Multiline comment: //
+Addition operator: +
+Substraction operator: -
+Multiplication operator: *
+Division operator: /
+Modulous operator: %
+Assigning operator: $
+Increase operator: ++
+Decrease operator: --
+Square operator: **
+Conditional operator: =
+Lesser operator: <
+Greater operator: >
+And operator: &
+Or operator: |
+Include sign: #
+Special character in strings: `
+
+Structures.
+Including structure: #path\\program.xpc
+Variable assigning structure: type name=value
+Function calling structure: type name=function(parameters)
+
+Keywords.
+Breaking out of a loop: brk
+Case in a switch statement: c
+Creating a class: cls
+Stating that a variable is constant: con
+Continue a loop: cont
+The start of a do while loop: do
+The else if condition: elif
+The else condition: else
+The start of a for loop: for
+The if condition: if
+The main function: main
+The return function: ret
+The start of a switch statement: swc
+The start of a while loop or the closing part of a do while loop: whl
+
+Data types.
+Signed integers: in1, in2, in4, in8, in16, in32, in64
+Unsigned integers: un1, un2, un4, un8, un16, un32, un64
+Decimal numbers: ft, db
+Boollean: bl
+Character: chr
+String: str
+
+Special characters.
+Line feed: l
+
+Functions.
+Display a dialog box with the specified title, prompt, and icon that will influence buttons: dlg(str title, str message, in32 type)
+Display a window with a specified title: win(str title)
+Add a control to a window with the specified type: ctl(in32 type, str text)
+Pause the program for a specified amount of time: slp(ft time)
+
+Example code.
+main()
+{
+win("Hello, everyone! This program is written on x pack!`lThis program is still in development, but it will be updated occasionally and will be turned into a good engine for making audio games.`lThank you for taking interest on x pack!")
+slp(10000)
+dlg("Hello", "This is a standard dialog")
+}

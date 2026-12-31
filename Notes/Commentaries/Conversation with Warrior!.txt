@@ -1,0 +1,162 @@
+This document was supposed to be just about the first entry, but something good happened and I was inspired to make it longer.
+
+April 29, 2026.
+I was just sitting down behind the laptop today, writing my thoughts, and this happened.
+Do not think like a developer. Think like a warrior. Stand in the battle arena, clench your fist, and stare at your opponent. What do you need to do? What attacks do you need to make, and why? Right now, I am doing just that.
+I can feel the ceramic tiles under my feet. I can feel the wind blowing past me, rustling my clothes and making me aware of my nervousness. I grip the sword on my right hand, ignoring the solidity of metal against my palm. I do not know if I will be victorious, but I stand here for a reason. I stand here to hone my strength.
+My opponent is staring at me. We made eye contact. I can see the determination in his eyes. Just like me, he has a purpose for coming here. To hone his strength and protect his family from danger, or to claim the prise given to the victorious.
+Whatever purpose brought him here, I can respect. But that is not a reason to hold back. To hone my strength, I need to use it, and trust in my opponents to do the same. If they are strong, they will challenge me. If they are not, they will encounter me. But I will be learning from them all the same.
+I stand with a straight posture, unafraid of what is about to come. I have faced worse than cuts and bruises. I can survive this. I will do what I can.
+After what felt like an eternity, my opponent swung his sword at my direction. I raised my weapon with practiced ease. Our blades clashed, accompanied by the sound of metal ringing. His strike was powerful, but manageable.
+As the fight continued, arms swinging and blades striking against sword and air, I finally understood what I need to do. I need to study his movements, his rhythms. This fight is a conversation, and I must have the final word. No one may counter the last syllable, the last strike.
+The moment I understood his rhythm, I struck him when the time was right, bringing his defenses down whenever the opportunity presents itself. My opponent is strong, worthy of an award. He may not win the price of the victorious, but I gave him my own prise. An experience that he will carry, no matter where he may be. He may forget me, the one standing before him, but not the wisdom that comes from lost.
+At this moment, the life of a programmer felt distant, like a home that is too far to reach. I am a warrior, wielder of the sword. Armor is an all too familiar outfit, and the smithy is an all too familiar place.
+Listen to me, programmer. If you want to teach your people good control over their strength, you need to give them new muscles. Ones that are dedicated to regulating their posture, their commitment to their attacks, their intent. You simply have to tell them when to use all their strength in an attack, and when to conserve energy for another strike.
+Then, you need to tell them how to dodge. Fighting is not always about winning. It is often about surviving to see another sunrise. You cannot do that while suffering from a wound and confined in a hospital. That is where dodging comes in.
+What else to teach you? You have already familiarized yourself with grappling, the art of restraining someone to keep them from fighting back. You simply need to add the bones in the human body. An easy task for you.
+You have done your job, programmer. Your people can strike, use swords, grapple, dodge, and eventually, control their power. Is it not enough for you? Do you have to remain restless? You have already learned what you needed to learn. Put those lessons to good use.
+Stop worrying about the future of your people. They will be just fine, programmer. Give them gear, send them to the battlefield, and watch as they master their potential in ways that will defy your expectations. Trust me. The fighting spirit shows itself in many ways, and once tested, it will become a weapon in itself, a catalist for growth, a third sword.
+Do you not see? You have the fundamentals of battle in sight. Teach them to your people. Continue teaching until there is nothing left. Only then will you realize if there are truly more things to learn about.
+I will take my leave. You will be just fine. I have given you what I can. The future of your people depends on you, programmer. Do not back down. Not when you have come so far from that very young novice. Not when the peak of the mountain is getting closer.
+Be at peace, programmer. Once I return, I am sure that you will treat me to a wonderful sight of your people doing spectacular techniques. It will be a sight to behold, and I will be watching alongside you.
+Remember. You already have the answer. You had it all along.
+
+May 19, 2026.
+Hello, Sir! Something amazing happened yesterday, but it became even more amazing today!
+Yesterday, I tought my opponents in the game how to move around the player. It was so amazing! But there are some problems that made it not very amazing. I fixed what I could!
+First, the weapons are consuming stamina, even though attacks are not successful. I just added a switch that tells the game if an attack is successful or not. If the attack is successful, consume the stamina cost from the wielder!
+A successful attack does not need to hit someone. A miss is still a successful attack. An unsuccessful attack just meant that the cooldown was not reached when you press the attack button, so you still need to be careful when you attack! Isn't that amazing?
+Second, sounds are spinning in the wrong direction when the player is rotating! I fixed it faster using AI. It told me the problem, and before I could read the solution it gave me, the solution came in my mind and I used it instead!
+There are still problems left. The biggest one for me is that grappling is a force. Even though I am far away, the grappling force still holds the enemy, and that is just not logical.
+Maybe, I can make it possible for the grappler to pull the captive while they walk. So, I can drag people? That will be fun!
+The other problem is that tracking the enemy became harder with their constant movement. I want to track them with my eyes closed! I need to add sounds that would tell me if I am far or near. Plus, there are powers that would allow me to track them with my eyes closed!
+Adding that idea right now will save me plenty of work in the future. Speaking of work, I added magic in the game! It is not complete yet, just a weapon that shoots energy balls.
+Energy balls are supposed to be an energy art. It would require mental stamina to use, and I have not added that stat yet! Oh, thinking about it is giving me a headache.
+But I will get there! I just need to ensure that I have tought my opponents everything they need. It's just like what you said. Send them out to the battlefield and watch them grow!
+You have no idea how much growth I have watched for these last few weeks! I added one of your suggestions! Characters can now change their attack commitment level. Weak attacks are fast, strong attacks are slow.
+Attacks will even force them to rest now! Plus, getting a wound will force them to not do anything as well! Fighting now has a rhythm, and I can't believe I'm getting caught up in it! It feels amazing!
+Wait! Did I forget to mention the french fries sword? I made a request of my beta tester come true! I added a french fries sword into the game, and it sounds really powerful!
+Oh! Before I forget, I finally made the game compatible with android! I played it in the phone! That is the best experience ever! I wish that you knew how it feels like to swipe on the screen and hear an attack!
+I feel so happy! I never imagined that I will get to this point, but here I am! Oh, and do you know why I am especially happy? I think you should know that already, but I want to talk about it anyway.
+This is the fourth remaster of Wonderscape! Oh, do you know that the name of the game is too magical? But then again, I am preparing to add magic! Wonderscape is fine!
+So, as I was saying, this is the fourth remaster. I spent 4 years trying to make it into a good game! The second remaster was the happy child who does whatever it wants.
+The first remaster was the baby, trying to copy the parent. The third remaster was the lost teenager. And the fourth remaster was... You!
+Well, every time I play the game, somehow I think of you! The warrior who understands the battle. I can't be you in real life, but I must push your spirit into the game. You are the one who can make the foundation of combat solid!
+Did you know that the second remaster is not compatible with android? It is just like the first and third remasters. So, you have to understand that playing the fourth remaster on my phone is one of my best experiences this month! You must simply know how it feels!
+And now that my opponents are dancing, I cannot be possibly even more happy! All the 4 years of struggle have payed off! But before I can ever move towards the struggles of magic, I need to not make the same mistake that I have with the second remaster.
+I need a solid combat and a solid intelligence for all characters. The combat must feel special first before I can add special magic! I just cannot allow myself to fall into that same trap again.
+I think I have said enough. Where is he, anyway? Surely he can't ignore me when I needed his advice! If I am him right now, where would he be?
+I would probably at the smithy again. Yes, at the smithy. There is always something to do in that place. Looking at swords, measuring how long they are, and asking the blacksmith about different weapons and their purposes.
+I can hear the metals rattling every time I touch a heavy equipment stored in the weaponry or armory rack. The blacksmith have created a wonderful place, full of gear. They are empty on their own, but once wielded, the fighting spirit will shine without fail.
+I am not wearing anything special today. Just ordinary boots and clothing. Today is not for battle. It is for resting. That too is important.
+I passed by a mirror and stared at myself. The programmer is gentle. I am not. He would always smile about a victory. I would either smirk, or do nothing.
+The programmer would always sit down with his legs crossed, elbows bent, or head looking down. A comfortable position. My posture is different. I stand straight, and my head is raised. I am proud.
+A smirk formed on my lips. I am not afraid of challenges. I am the Warrior. I am willing to face whatever comes my way. And I can say the same about him. I can say the same about you.
+Hello. It has been a while. I'm glad to hear that you're doing well today. Very well, in fact.
+Why can I hear a sword swinging? Ah. Those are your memories. I can see the happiness written all over your face.
+Very good. You have mastered the fundamentals of combat. You just didn't want to admit it, because you're being weighed down by your past mistakes. They remind me of battle scars.
+I examine myself in the mirror. I don't see any battle scars, but I can feel them in my mind. I can still remember the moment where I realized that victory is a reward that is hard to earn. I can still remember the moment where I realized that pure strength can fail in the face of wise planning.
+You have the scars, programmer, but you don't have the courage yet. The courage to own them with pride and honor.
+I'm going to be direct. I know you can handle it. After all, you have set your heart to always face the challenges ahead, even if it means receiving a lecture from a distant mentor.
+Now, then. Why don't you give me one important reason to keep thinking about the past? It is history! Something to learn from, not something to be imprisoned in.
+What does a warrior do after getting a wound from an attack that he couldn't guard against? Does he lower his head and give up? Does he keep doing nothing while his opponent forms another plan of attack? Is that something I would do?
+Never! I have never done that, and I will never do that. In the battlefield, victory is something you cannot obtain unless you chase after it with all your might. You cannot chase it blindly, yes. You cannot utilize your strengths properly if you do not know your weaknesses. But you must also never stop just because you did not succeed at the first try.
+Here is what opponents and problems has in common, programmer. They will run out of power if you work against them long enough. Do not forget that. Write them down, if you have to.
+Right now, programmer, your foundation is stable. Don't waste more of your time on it. That is not what you need to do right now. What you need to do is decorate.
+What do I mean by this, you ask? Out of all the features you have added recently, you have not mentioned voices for your opponents, not even once. They don't just silently swing their weapons or silently take a hit, do they? Give them a voice, and trust me, you will stop fighting dead bodies. You will start fighting living people.
+Work on the music as well. When you open the game, the music is calm. Would it still be that way after you suffer damage? Make it change over time. Make it tell you what is happening.
+Since you want a stable foundation for your combat, here is something you can do. You don't even have to do this, but it will put more emphasis on what you do without your magic.
+Ask these questions. How many times did you dodge an attack successfully? How many times did you hit an opponent successfully? How many hits did you suffer, and how many misses did you manage to perform in battle?
+How many times have you fallen on the ground, only to stand back up again? How many times did the opponent fall and rise? And more importantly, who ultimately won the fight in the end?
+They should be easy for you, programmer. You can solve all these problems and more in just a single day, if you really tried. But that's not going to be enough for you. You would always look for what is missing.
+How about teaching your opponent how to switch weapons? They don't have to possess a single weapon, or 2 weapons. It depends on the person. They just need to learn how to choose one. Ranged if you are far, melee if you are near.
+What else? Well, there is one last trick I can share with you. Have you heard of surprises? Yes, that thing you encounter every day. You should bring it into the battlefield.
+Give them control over the world. Give them words that can affect you. And someday, programmer, I am going to see your opponent throw dust in your eyes. And to that I will say, fantastic.
+That is all you needed to build right now. An inventory system, and some tweeks to the intelligence of your opponents. You may not even have to worry about expanding on your magic yet.
+Give them a bag. Every last one. Fill it with healing and recovery potions if you want. Add some weapons and a few surprises.
+Follow that past, programmer, and you may even forget that magic existed. I am sure you will. The surprises will keep you occupied until you realize that magic comes from surprises, not from mana.
+Do you see? Even warriors can perform magic. They don't need spells or robes. They don't need potions or enchantations. They just need a healthy dose of surprise.
+Do you have surprises? No? Then you better find them. That is what you should be thinking about, not the fact that you have failed in making your second remaster. Surprise the problem, and it will back away.
+The day you add magic into a game full of surprises will be the day a battle arena stops being ordinary. It will be a spectacle. And as I said before, I will be watching alongside you. I can only hope that my eyes will not be blinded by the numerous surprises you have in store.
+That is all I can tell you for now, programmer. We will meet again soon. And I want at least one person to have a bag with at least one item by the time I return.
+I have said this to you before, and I will say it again. You already know the answers. You know them all along.
+
+June 19, 2026.
+Hi, sir! Where should I begin? Lets start by looking at myself. That is important.
+No matter how hard I tried, I could not help it. I fell into the same trap! I have added a total of 9 magic spells on the game!
+They are the following. Plant rope, energy ball, fire ball, fire wave, true fire, lightning bolt, water blast, air blade, and air gust. It was just so fun to throw elements around!
+But now? I have just finished fixing the opponents and the allies. Yes! Opponents and allies! I have forgotten to say that the arena can now hold up to 20 characters!
+The allies and enemies system is now solid enough it can handle teams! Listening to the chaos of many people fighting was just so much fun! But sir, that is where the good news ends...
+The people went crazy! They are dodging so fast, they are attacking so fast, and when they have magic, they use it sooner than they should be able to! I did my best to slow them down and limit their magic usage, but I am not sure if anything have changed.
+Yes, the people are slower, but the battlefield is different now. I have moved past the excitement of watching enemies move and dodge. Right now, it is just an ordinary thing! But a real battle should never feel ordinary.
+A real battle should never run out of excitement! There should be a surprise, even from the same character. There should be a change between the next and previous fight! There has to be a change.
+I refuse to believe that the game will remain this way forever! I refuse to settle for just simple! Attack, block, dodge, and move? No one says that a fight should be this simple! I refuse to believe that my people will fight like this for the rest of their lives!
+I will do what I must do, if it means teaching them what a battle means. I will make a mind for them! I will make intelligence from scratch, if I have to. I will give them eyes so they do not bump against obstacles! I will give them knowledge of what is going on in the world, so that they will be able to make strategies accordingly!
+But that is just the programmer speaking. The programmer is not the warrior. Where is the warrior now?
+...
+It is a beautiful day. Watching the young programmer from a far mountain, feeling the cold blow of the wind and listening to the trees swaying. What a natural place to be in. After all that fighting and learning the true meaning of strength, nothing can reset the mind like a visit back to earth.
+What an interesting development, programmer. You have done so much since last time. But you seem to be in a disadvantage right now. All because you have believed without a doubt that magic should be followed where it leads.
+Now, you cannot imagine your game without those spells. But that is what you must do. Return to the earth, and watch how it interacts with the world. What does the earth do? Does it call for attention like a ball of fire? Does it spread to others like a blast of water?
+From where I am standing, though the wind may cause them to sway, the trees would always stay rooted on the ground. That is what you need. Focus, balance, and determination. You have the last part, at least.
+This is the moment where I stop being here, programmer. You are becoming the warrior. We are becoming one. You just needed me to say it, so that you can fully acknowledge it.
+The moment you said that you will do what you must do is the moment you took ownership of your fighting spirit. You do not have a weapon yet, but a true warrior only needs his body, not a sword or a shield.
+Right now, you are unequipped. Not having the skill to give intelligence, not using a proper mindset that would help you, and definitely not feeling all the motivation you will need. But you have the willingness, and all of the things I have mentioned earlier will be useless without it.
+Armor lose meaning when worn by an untrained body. Weapons lose meaning when wielded by unwilling hands. But you, programmer, have the eyes of someone who have seen victory, and the soul of someone who aims to achieve it.
+And now, I have nothing left to say. Unlike you, of course. The fighting spirit is awakening, and it is stronger than what I have. After all, I have completed my quests, and you have just started yours.
+...
+Started? Started? No, this is not the beginning. Nothing have started yet, nothing! No movement is happening, because what do I even have to move forward with?
+I have nothing I can use to do what I must do, but that doesn't matter. I will fight for the intelligence of my people! Even if the enemy is my own laziness, I will take it down without a second thought!
+This is a promise to myself, for the future of my people, for the future of my dreams. I will fight for your place on earth! I will be the warrior, the greatest warrior I can be. I am calling out to all the weapons, all the equipments, and all the knowledge that are willing to help!
+May everything that can listen hear my every word. My people will be smart! My battlefield will never run out of surprises! This game will be the best it can be, and nothing less! I will forge it until it becomes as hard as diamond!
+My hands are open, but soon, they will no longer be, because soon, they will hold a weapon that is rightfully mine. They will hold a shield that is rightfully for my people! My body is not weighed down right now, but it will not be for long.
+I will carry the heaviest armor possible if it means carving out a place for my people to exist in. No, not just for my people who wishes to battle. Yes, there is so much more to create!
+An entire world. I will create an entire world that people can visit in the digital space! I will see to it that this world becomes a reality one day. I will see to it that people can visit this world and enjoy it!
+But that shouting was so tiring. And incredible! Maybe I should rest for now. Maybe, fighting does not mean standing all day and waiting for an enemy.
+The earth can certainly agree with that. They do not photosynthesize when there is no sun! They wait patiently, patiently, patiently.
+Do I have equipments now? Let me see! Health on the body, goal on the mind, motivation on the heart, and wisdom on the soul. This feels right!
+Wisdom says that resting matters, so that is what I will do before I make my first move towards the intelligence of my people.
+
+July 31, 2026.
+So what now, sir? I have done everything I can! You would not believe what the past few months has done to the people! They did not grow particularly smarter or learn more hand to hand combat skills, but they did become a bigger group to manage, and that is fun too!
+Lets begin with my most prised news! Magic now has types and branches! Lets begin with branches first.
+Casting spells would need you to choose a direction, which means there has to be 4 main categories, and each will have categories or spells. I call it the spell page system!
+The best way to categorize spells is to put them in branches. Branches are the elements that the spell uses. Earth, fire, water and wind are examples of branches.
+Magic types defines what the magic is used for. They can be blessings, curses, or conditions. Conditions are not just status effects, they are active spells being used by the character. Why is that?
+When a character is defeated, all their status effects and active spells would disappear alongside them. That is why it is best to classify them under conditions! Blessings and curses are classified so that a spell that can remove blessings or curses knows where to look! Isn't that amazing?
+There are more characters, weapons, spells, magic branches, and types than before. But that is not where the good news ends! I have updated the character intelligence, and somehow, I managed to teach them patience without even knowing!
+They do not think like you yet, but by combining the right amount of randomness when making decisions, the right amount of awareness, and the right way of respecting their leader makes for an interesting battle! The leader will go after me first, and when the leader is dead, everyone with him follows and I will get surrounded! Who knew that people chasing me would be a good experience, especially when that happens after you have engaged in battle!
+
+In the past, people would go after me at the first second of battle, so I always knew to run away. But now, I am not sure when the leader will be defeated or how far the other opponents will be. All I know is that they will go after me and that I must be prepared!
+It is not the ideal battlefield yet, but this makes for an interesting experience! Not to mention that the number of people, weapons, and spells available enhances unpredictability! Did I forget to mention that there is now a cloning spell? Yes, there is!
+I have once fought with more than a hundred allies! They are understandably confused while hunting down their enemies, because all they can see is copies of themselves! There is even a spell for healing! No matter how sharp your sword is, someone with this spell active would always get back to full health!
+Next up is dynamic songs! Each character in the game are given 2 songs. One of them is for when they are healthy, and the other one is for when they are about to lose.
+The song will change based on who has the advantage on battle. You will recognize who has the advantage that way, and whether the character is healthy or not. If they are not healthy, expect more aggressiveness!
+Did I forget to mention that their intelligence makes them more desperate when they are about to lose? It is almost unnoticeable, just around 10 percent chance of more attacks, but the chance is there. And speaking of chances, they are also intelligent enough to choose retreat!
+Isn't that surprising? The best opponent is sometimes a retreating opponent! People expect a trade of punches and slashes. They sometimes forget that the people on the screen can make decisions, and one of those decisions is to run away! That is even more amazing!
+Oh! You can now make teams to fight with! You just need to choose a list of characters. Useful for strategy battles! I really need to add a way to lock and unlock characters behind progressions. I don't want all the characters to appear on my first battle.
+They are becoming more and more handful as time passes. I will need to make that progression system, not just because it is important to the game, but also because I need a way to manage them! I have to work on those city blocks and arrange everyone properly.
+So, that is it! More people, more magic, and more features. There are even poisonous spells, immoveable deadly shadows, lightning that will curse you with shock, and sonic screams! That last spell, you would not want to hear. Even I would not...
+All I want to say right now is that I am proud of the people and the game I have! Sure, it is not perfect. I still need to make the people smarter. I still have not worked on the inventory system that would give characters the most special surprises!
+Oh, but there really is a surprise right now. I was not going to say this, because it will ruin the surprise, but saying this would reveal just how little we have seen of the game! Yes, saying this will reveal how much more surprises are waiting for us! Have you ever heard of the adventure cannon?
+Ha ha ha! It is a cannon that would fire a random spell. You can fire up to 10 random spells and you have to reload the cannon afterwards. It is a magic device! I can't believe I made a magical device without even knowing it! All because I wanted to have fun with the weapon system!
+Now, with all that said, I don't know what I'm even doing. Am I being a warrior, or being a child? I don't want to be a child forever. But it's so much fun!
+I wonder if I can combine the child and warrior spirits? Maybe. Magic plus combat equals super! I just needed to get back in that zone where I can feel the warrior's wisdom.
+But after all of that adventure, are you even there? Are you still waiting? I have not seen you ever since our last conversation, and I have very good reasons to doubt that you are still here right now.
+I wonder if your time is over, because you have told me everything I needed to know? That is sad. I was hoping to spend more time with you, sir, because I feel that I cannot handle making these decisions without you? That sounds strange.
+You were just a part of myself that I have chosen to set aside just for this. But with you gone, what will I do? Can I even handle this by myself?
+How can I be a warrior now? I can't do that. I don't do warrior things. But I have to, right? I must do this for my people.
+What does my people need? Lets see. They need a proper posture. Do they have it? Not yet. They can block and dodge, but those are just illusions.
+Yes, that is correct. Blocking does not weaken their hands, while dodging does not change their positions. That needs to change soon! For the sake of my people, I will work on the gravity system so that they can fly and fall.
+Who knows, there might be telekinesis and gravity control in the future. A gravity system will support it and prevent everything from collapsing! Heh heh heh!
+So combining the warrior and the child spirits is not impossible after all. I just needed to be careful! My people's future is depending on me. I shall be their warrior. I shall take care of their childish and survival dreams!
+What else do they need now? Oh, communication! It does not matter how many allies you bring. If none of them can exchange information, numbers will not do anything but just croud the field. Yes!
+I need to work on the character communication system. This will support telepathic abilities! Oh, does that mean every plan of mine would not only support real systems, but also magical abilities as well? Something to look forward to!
+Next up, the surprise inventory system! Working on it will help support spatial magic. I cannot wait to contain an entire army inside a ring! Will it be fun? Certainly!
+We must not forget about the story progression system! Progression includes time. This means if I work on it properly, I will be able to finally complete one of my dream spells! Temporal restart!
+I have always wanted to make a spell that will reset the minds of the characters. Every decision they made will repeat itself. Is that impossible? Far from it!
+Fact: Randomness cannot be programmed. The computer will take a number that happens to be there, called a seed. Using this seed, the computer will make random decisions by performing calculations using that seed. Feed the same seed, get the same decisions!
+Ha, ha, ha! Temporal restart is completely possible! I just need to work on the entire thing properly. I cannot wait to make a time loop!
+But making a time loop would need a decision recorder. This too is helpful! If I can record the thoughts of the people, I can translate that into a log explaining exactly how they made their plans. I shall be their teacher, and they shall provide me their wisdom so I can improve it further! Heh, heh, heh!
+Is there anything else my people will need? They will need motivation! Nothing is more important than motivation. I am not the only one who needs it, the people will need it as well! They have to mean everything they do, which means I cannot only use code, that must be supported by character voices and sounds! They must tell us players that they meant every action.
+And last one. The most important thing ever. The support of others! Making this game alone is not a good decision. There has to be people believing in me, giving me suggestions, and looking for problems that I have not noticed. A child, a warrior, and a leader. That is what my people needs, and that is what I intend to give them. Ho, ho, ho!
+

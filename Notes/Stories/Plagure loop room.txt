@@ -1,0 +1,60 @@
+February 1, 2023.
+Plagure: Loop room.
+Summary.
+In this game, you will play as an adventurer named Foral, who has the ability to control magical energies. You are trapped inside a time loop, and everything you carry stays with you in every iteration. You need to find a way out, which is not an easy task. Foral just happened to enter a music room before the time loop began.
+This resulted in him being chased and attacked by people who got their performance ruined over and over. The only hiding place Foral can go to is an ever-changing room containing a magical treasure. Foral is able to take advantage of the time loop by gathering the energy from the treasure, whenever he manages to find it before the next iteration starts. His current goal is to gather enough magical energy to break the time loop and return home alive.
+
+Keyboard commands.
+While in menues.
+Up or down arrow. Move to previous or next item.
+Home or end. Move to the first or last item.
+Space. Hear the currently selected item.
+Enter or numpad enter. Choose the item.
+Escape. Exit the menu and choose a default option, if one is available.
+
+While listening to a message.
+Escape, enter, space or numpad enter. Exit the message.
+Arrow keys. Repeat the message.
+
+\While playing.
+Arrow keys. Walk. Doors will be opened automatically. Holding down a control key will make your character run.
+Space. Gather magical energy for a skill.
+M. Open equipments menu.
+S. Check stamina level.
+E. Check energy level.
+P. Open pockets menu.
+Number row. Use a skill. Each skill has a number, and entering that number within a certain time limit will activate the skill.
+Skill list.
+The following is a list of skills that can be used. Other skills can be unlocked after gathering a certain amount of magical energy.
+Skill name.
+Skill description.
+Effects of less or more energy.
+Skill stamina and energy recquirements.
+Energy detection.
+The user makes an invisible field of energy that will allow them to sense their surroundings.
+This will drain the user's energy over time with continuous use.
+Recquires a minimum of 1 stamina and 1 energy.
+Area scanning.
+The user searches a place for an object with their energy.
+The more energy is used, more hidden objects will be easier to find.
+Recquires a minimum of 2 stamina and 5 energy.
+Light burst.
+The user creates a breef flash of light that will blind and distract their opponents.
+The more energy is used, the more distracted the opponents will become.
+Recquires a minimum of 3 stamina and 5 energy.
+Light ball.
+The user creates a ball of light that will lower the energy of an opponent when it hits.
+The more energy is used, the more damage is inflicted.
+Recquires a minimum of 5 stamina and 10 energy.
+Light wave.
+The user creates a wave of light that repells everything it makes contact with.
+The more energy is used, the wider the wave will be, and heavier objects will be repelled easily.
+Recquires a minimum of 10 stamina and 20 energy.
+Light beam.
+The user creates a beam of energy that can cut through things and even walls.
+The more energy is used, the stronger the attack will become.
+Recquires a minimum of 15 stamina and 30 energy.
+Light speed.
+The user will use their magical energy to increase their speed.
+The more energy is used, the faster the user becomes.
+Recquires a minimum of 20 stamina and 40 energy.

@@ -1,0 +1,19 @@
+Plans for Hally.
+A game about a restaurant.
+Visualizing. A door with guards. Rows and columns of chairs and tables. Decorations on the walls. Speakers for music and announcements.
+Each table will have an ID. The ID is used for waiters to bring the right orders to the right table. Waiters can also notice the arrival of customers and personally take their orders.
+Menu. A list of currently available items to order, including combos and discounts.
+The restaurant can level up. Adding staff members, chairs, tables, IDs, building floors, and improving equipments.
+The goal is to start small. The soul of a restaurant is the kitchen. The main focus of the game is creating dishes, with other options that might be added.
+
+Plan outline.
+1. Place numbers on cups and containers. Perform mixing on the numbers to get the intended results.
+2. Acquire recipe knowledge and slowly transform the numbers into results.
+3. Acquire psychology knowledge and add emotions on the table. Hally does not make ordinary dishes. They infuse frustrations, hope, and more emotions into the dishes.
+4. Acquire restaurant knowledge and learn how a restaurant works. Integrate learned knowledge into the game.
+5. Continuous improvement. Before the new year, bake a cake in the phone while riding on a car.
+
+Already achieved.
+Created the menu with basic sounds.
+More will be added.
+

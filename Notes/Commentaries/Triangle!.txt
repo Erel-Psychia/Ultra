@@ -1,0 +1,18 @@
+October 28, 2026.
+Good morning! Let me write the story of how I came up with a very strange idea.
+While reading the documentation for a library called Jolt Physics, I realized that there are parts of the documentation that felt more complex than they need to be. Additionally, fully integrating it in my shared game system fellt like too much work.
+I contemplated the possibility of making a less-realistic but easy-to-use physics engine. I wondered what I should call it, since I already had a physics system, and the idea might solidify in the future one day.
+So, I gave it an easy name and filed it away for later experimentation. I named it Physica.
+I felt like the name was girlish, childish, and deceptively simple. But I have learned that sometimes, simple is all we need.
+Few months later, I found myself reading weather articles and thinking about a weather system for the shared game library. I then wondered what I should call it, if the idea ever solidifies.
+Several candidates came to me, such as Dynamica, Atmospherica, and even Cyklica. Eventually, I settled on the name Spherica.
+Spherica has several meanings. The atmosphere, the round nature of orbital cycles, the cyclical nature of water, and even the general shape of some celestial bodies.
+Then, one random moment, my mind jumped to my already-functional magic system and took delight on it. My mind then assigned it the name Mystica.
+The idea felt childish and simple, but fun. Suddenly, I feel like I have discovered an amazing triangle.
+One side revolves around the interactions of matter and energy, together with managing distances, collisions, gravity and time. The second is responsible for understanding the consequences of those interactions, like producing fog, rain, smoke, storms, thunder, earthquakes, and more.
+The last one deals with unknown forces and tries to balance it along with the rules of the world. Physica, Spherica, and Mystica.
+The reason why I cannot start treating these ideas seriously is that their names do not sound like systems. They sound like fairies who promised to protect the world I am about to create.
+How am I supposed to work on projects that I cannot bring myself to fully believe in? Every letter in their code would make me question it's place.
+I could always change the names to get rid of this effect, but where is the fun in that? The names are exactly the reason why thinking about them is exciting!
+I may not believe in the systems yet, but I do believe In the legend of Physica, Spherica, and Mystica. They are going to be an amazing triangle!
+I can't wait to see how the world will handle their existence someday! Ahahahahah!

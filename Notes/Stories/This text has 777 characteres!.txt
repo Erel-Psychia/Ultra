@@ -1,0 +1,12 @@
+Analyze record results and record results original. What are they? List every library they contain.
+Then compare the following libraries. List their advantages and disadvantages. What makes better than the other, not better than the other.
+<
+New window.nvgt and old bgt_dynamic_menu.nvgt.
+New audio.nvgt and old sound_pool.nvgt.
+New screen.nvgt and old touch.nvgt.
+New input.nvgt and old form.nvgt.
+New speech.nvgt (record results) and old speech.nvgt (record results original).
+New sound.nvgt and old music.nvgt.
+New stereo.nvgt and old rotation.nvgt.
+>
+Finally, evaluate if the newer libraries in record results have achieved their purpose, which is to make a system that is better than the original, or at least customized by the developers for their own needs.

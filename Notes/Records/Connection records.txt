@@ -1,0 +1,59 @@
+Initiating connection attempts to 185.141.133.31
+Kept information, 10313, erel underscore psychia, wonderland.
+Attempting communication. Team talk program unable to connect.
+Pinging. Command line unable to connect.
+Identifying location through python script. Complete.
+{"status":"success","country":"Iran","countryCode":"IR","region":"23","regionName":"Tehran","city":"Tehran","zip":"","lat":35.6824,"lon":51.4158,"timezone":"Asia/Tehran","isp":"Sefroyek Pardaz Engineering PJSC","org":"Sefroyek Pardaz Engineering Company","as":"AS48715 Sefroyek Pardaz Engineering PJSC","query":"185.141.133.31"}
+Searching for vpn.
+Found. Proton vpn.
+Account created.
+Vpn for windows downloaded.
+Installation of vpn for windows completed.
+Registration and configuration complete.
+Initiating blind search.
+Country Germany chosen.
+Attempting communication. Team talk program unable to connect.
+Country United States chosen.
+Attempting communication. Team talk program unable to connect.
+Country Turkey chosen.
+Attempting communication. Team talk program unable to connect.
+Blind search failed. Switching to smart search.
+Proton vpn proven ineffective. Beginning to uninstall.
+Program top speed uninstalled.
+Proton products detected alongside vpn for windows. Preparing to be uninstalled.
+Proton vpn installer deleted.
+Hola vpn installing.
+Unnecessary processed terminated.
+Proton vpn uninstalled.
+Proton drive uninstalled.
+Hola vpn installed.
+Proton products uninstalled.
+Account created.
+Initiating blind search.
+Country Hong Kong chosen.
+Attempting communication. Team talk program unable to connect.
+Country Germany chosen.
+Attempting communication. Team talk program unable to connect.
+Country United Kingdom chosen.
+Attempting communication. Team talk program unable to connect.
+Country United States chosen.
+Attempting communication. Team talk program unable to connect.
+Country Ireland chosen.
+Attempting communication. Team talk program unable to connect.
+Country Singapore chosen.
+Attempting communication. Team talk program unable to connect.
+Country Switzerland chosen.
+Attempting communication. Team talk program unable to connect.
+Country Japan chosen.
+Attempting communication. Team talk program unable to connect.
+Country India chosen.
+Attempting communication. Team talk program unable to connect.
+Country New Zealand chosen.
+Attempting communication. Team talk program unable to connect.
+Country Canada chosen.
+Attempting communication. Team talk program unable to connect.
+Blind search failed. Uninstalling hola vpn complete.
+Pinging. Command line unable to connect.
+Identifying location through python script. Complete.
+{"status":"success","country":"Iran","countryCode":"IR","region":"23","regionName":"Tehran","city":"Tehran","zip":"","lat":35.6824,"lon":51.4158,"timezone":"Asia/Tehran","isp":"Sefroyek Pardaz Engineering PJSC","org":"Sefroyek Pardaz Engineering Company","as":"AS48715 Sefroyek Pardaz Engineering PJSC","query":"185.141.133.31"}
+All attempts failed.

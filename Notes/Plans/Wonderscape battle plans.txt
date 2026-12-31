@@ -1,0 +1,11 @@
+December 10, 2026.
+Wonderscape battle plans.
+
+When the battle begins, a list of unlocked characters will be made. This list is called the master queue. Every character who will participate in the battle will have their signiture removed from the master queue.
+If story mode is chosen, characters from the current city will be added in the master queue along with the city champion. The first signiture to be taken away from the master queue belongs to the character chosen by the player. The game will then randomly choose a signiture for the duration of the story, avoiding the city champion's signiture until it is the only one left.
+If battle mode is chosen, there is only one match. The player is allowed to choose a character and opponent. Just like in story mode, the same character cannot fight against itself.
+A battle can have multiple rounds. The player must win or lose a certain number of times before the battle is completed. Time outs and draws will not be counted.
+Every defeated opponent will be included in the player's roster. When a city champion is defeated for the first time, the next city will be unlocked. Previous cities can be visitted again in story mode.
+Every city unlocked will grant additional permissions for the player. These include the ability to use weapons, magic, or teams. The number of team members will also depend on the number of cities unlocked.
+Permissions can be configured in the options menu. All unlocked permissions are enabled by default in story mode. They are only customized in battle mode.
+When multiple characters are chosen as allies, they will either fight one by one in story mode, or engage in battle together in battle mode. Multiple characters as opponents is only allowed in battle mode. Just like in story and single-character battles, the same character cannot have their signiture removed twice from the master queue.

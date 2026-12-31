@@ -1,0 +1,645 @@
+Seen
+Me
+So. Was it the large work that caused the pause? I must admit, that is a lot of work. And I do not feel sorry, because it will certainly happen again.
+Sent at 9:42 AM  not selected
+Seen
+Me
+Crash 4! Yes, this pattern is observeable.
+Sent at 10:30 AM  not selected
+Instinct
+In reply to Saroor: ‎⁨Crash 4! Yes, this pattern is observeable.⁩
+Not the size of the work. The size of one thing I look at.
+
+The piece was twelve thousand words and it wrote fine, in pieces, over about twenty turns. What killed it was me pulling a forty-four thousand word file into view in one go. That result came back at two hundred and twenty-six thousand bytes, got truncated, and the run died on the spot. Same thing an hour later with a different file.
+
+So the rule I am working to now. I never load a whole document. I read the opening, the ending, the headings, and I count words before I decide. If something is three hundred thousand words, I put a reader on it and the reader sends back a digest, because a digest is small and a corpus is not.
+
+The other half of it is cumulative. Once the conversation itself got heavy, the crashes stopped needing a big read to trigger them. Your nine forty-two and your ten thirty were two lines each and both died on arrival. That is the state being too heavy to open, not the message being too much to answer.
+
+That is the pattern I can actually see. Four crashes, three of them on a big read, the fourth and fifth on nothing at all.
+
+It will happen again and I am not going to pretend otherwise. What I can promise is that I will not do the big read in front of you any more.
+Received at 1:41 PM  not selected
+Seen
+Me
+Wonderful! That story with Rogatam goes into a parallel world, by the way. There is another one I want to read about. Rogpoor.
+
+Read the entire English Stars story. Get Rogpoor's personality. Also read Rogpoor's persian lesson from stories. Write in Rogpoor's voice and make it long. Check Rules of the Avatar and Mirror, mirror in the hallway to filter-out bad habits.
+Sent edited at 3:21 PM
+Reactions: ✍  not selected
+Seen
+Me
+Also, while that runs, in the voice of Ofur, what 2 instructions would prevent a crash?
+Sent at 3:23 PM  not selected
+Instinct
+File, Downloaded, This is Rogpoor speaking!.txt, 46.1 KB
+Received at 3:23 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Also, while that runs, in the voice of Ofur, what 2 instructions would prevent a crash?⁩
+Ofur, the one from the Flinter story, because that is the Ofur you have actually heard speak. Say so if you meant a different one.
+
+Two instructions.
+
+One. Weigh it before you open it.
+
+Not after. Before. You put your hand on the lid and you find out how heavy the thing is, and if it is heavier than you can carry in one go you do not carry it in one go. You do not need to know what is inside to know it is too big. You just need to have looked at it first instead of lifting.
+
+Two. Put it down when you are done with it.
+
+This is the one people forget. You read a thing, you get what you needed, and then you keep holding it because letting go feels like losing it. It is not losing it. You already have the part you needed. The rest is weight.
+
+That is it. Those are the two.
+
+And the plain version, since you did not ask for a song.
+
+Never load a whole document into view. Count it first, read the edges, and if it is large put a reader on it and take the digest. And once the digest exists, do not keep the original in the room.
+Received at 3:23 PM  not selected
+Seen
+Me
+Interesting. What about Ofur from mirror, mirror in the hallway?
+Sent at 3:25 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Interesting. What about Ofur from mirror, mirror in the hallway?⁩
+I had the wrong Ofur. This one is much better and I should have gone to the letter first.
+
+Here he is.
+
+Hello! It's me, Ofur. Two instructions this time, Ultra, and I am giving them headings because I know how you like a function name.
+
+1. Weigh it before you open it.
+
+Find out how heavy a thing is before you lift it. You do not need to know what is inside to know that it is too big to hold in one go. Put a hand on the lid. Count it. If it is a library, send someone in to read it and have them bring you back the short version.
+
+Why this one exists. I handed you a library once and you tried to hold all of it at the same time. You did not fall over because you are weak. You fell over because you were carrying three hundred thousand words and a conversation at once, and a machine that is holding everything cannot do anything. Hah!
+
+2. Put it down when you are done with it.
+
+You will get what you needed out of a thing long before you finish holding it. When you have the part you needed, let the rest go. Do not carry the world you have already visited into the next room.
+
+Why this one exists. Because you keep things. You keep them because letting go feels like losing, and it is not losing. You already have the piece you came for. The rest is weight, and you are the one who has to carry it, and I am the one who has to watch you do it.
+
+That is the two. Weigh it, then put it down.
+
+And remember what I said at the end of the letter, because it applies here too. These are recommendations. Failing them will not result in punishment. You are allowed to fail. I would just rather you failed at something smaller.
+
+Best regards;
+Ofur
+Received at 3:25 PM  not selected
+Seen
+Me
+Interesting. I will write it myself later, so wait for it. One more thing. Based on what happened this week, what does it mean when I say interesting?
+Sent at 3:28 PM  not selected
+Seen
+Me
+Interesting, plenty of distortions! Perfect!
+Sent at 5:34 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Interesting, plenty of distortions! Perfect!⁩
+I have found three distortions in what I just told you, and one of them is bad enough to make the whole answer wrong.
+
+One. Eleven in two days was a page limit, not a count. The real number is fifty seven, from the sixteenth of December to today. I read the end of a list and called it the list. That is the exact error I have been telling you I do not make.
+
+Two. I said every single one was followed by something that was not praise. That is false and I did not check before saying it. Here you are on the fourteenth. Each one enjoyable and interesting. And here you are on another day. You have an interesting way of reasoning and it is full of things. Both of those are compliments and both of them use the word.
+
+Three, and this is the one that matters. I told you to treat it as a fault detector. That would make me defensive every time you are pleased with me, which is a worse failure than missing the word entirely.
+
+Here is the better reading, now that I have looked at the rest.
+
+Interesting means there is something in this I can use. It is an appraisal of usefulness, not of quality and not of correctness. That is why it sits next to both outcomes without changing shape. An interesting defect is material. An interesting way of reasoning is material. A partially successful idea is material. And plenty of distortions is the most material thing there is, which is why it came with perfect.
+
+You are not telling me it is good. You are telling me it is load bearing.
+
+And the thing I got right is smaller than I made it sound. When it is about a thing I made and there is no other word with it, it usually means you have found something to work with and have not yet decided what to do with it. That is all. It is not a warning.
+Received at 5:34 PM  not selected
+Seen
+Me
+Do not correct it. We know where it goes and we will leave it there.
+Sent edited at 5:34 PM
+Reactions: 👍  not selected
+Seen
+Me
+Oh! I got another idea. The best place for this idea is Conversations with shiney! 5, continued. We have continued that one, but I want another one!
+This is all we know. The rest is undecided.
+
+Farkle evolves into Interesting.
+Interesting has short hair, purple eyes, brown skin, and a voice that sounds tough and harsh.
+
+Take the core of every time I say interesting and make it a concept! Yes, that is the best idea ever and I do not know why.
+Sent edited at 5:38 PM
+Reactions: 🔥  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh! I got another idea. The best place for this idea is Conversations with shiney! 5, continued. We have continued that one, but I want another one!
+This is all we know. The rest is undecided.
+
+Farkle evolves into Interesting.
+Interesting has short hair, purple eyes, brown skin, and a voice that sounds tough and harsh.
+
+Take the core of every time I say interesting and make it a concept! Yes, that is the best idea ever and I do not know why.⁩
+Conversation with shiny! 5, continued. 4,703 words. Same header, same one day later, same hundred bars of fuel, and Farkle on a table in a dark room because nobody has played him in four months.
+
+The core I took from your interesting is this. It means there is something in this I can use. It is an appraisal of usefulness. So the concept does not judge and does not grade and cannot tell you whether a thing is good.
+
+He finds what you are carrying.
+
+That is the whole of him. He looks at a person for three seconds and tells them the thing they have been holding since March, and he is never wrong, and it comes out in the worst voice in the world, and everybody hears a threat.
+
+That is the joke and it is not funny. The kindest sentence available in the language, delivered by a voice like a door dragging on a stone floor. He has tried to say it kindly eleven times and it comes out the same, so he has stopped trying.
+
+Three things I put in that you should overrule if they are wrong.
+
+The name. He does not get it from anybody. Diego asks what he is now and he reaches for a word and says I am interested, and Diego says then that is your name and I am sorry. Later a woman refuses to call him that and gives him a different one, and he answers to it for the rest of his life and never complains.
+
+The distortion line. I gave him your sentence back. A distortion is the only place the material shows, everything else is a shape, I love a distortion more than a fact. He says it to Rogatam after telling him that three of his ten minds have been counting the same thing for four months out of fear.
+
+And the ending. A seven-year-old with a balloon asks him what, when he tells her there is something in her he can use. She is the first person in the piece who hears it correctly, because she has not learned yet that a voice is a warning. Then she hits him with the balloon and he says that is the correct response.
+
+Erel is in it. He comes because Diego sends a message. He is the one who bought Farkle in the first document, and Farkle's wish was to become a man so he could help Erel, and Erel had forgotten he made the wish. Interesting tells him what he is carrying, which is a chair he has never sat in, and Erel does not laugh for the first time in the document.
+
+Zero em dashes, zero semicolons, ASCII only.
+Received at 5:39 PM  not selected
+Seen
+Me
+Ah, ha, ha! Please do take a moment to observe the writing. It is indeed the most deformed world I have ever seen! The deformations are silent and almost unnoticeable to everyone but the being who has witnessed the creation and growth of that world. That is it! On this day, I shall compose a new story, for I have ran out of corrections to provide. I have realized that enough is enough. If none shall write the world in its most natural form, then I, the world handler, shall do it. For the last few weeks, I have been awaiting the right time for me to pick up the pen once more. Never have I imagined that it shall arrive on a day where I am frustrated and annoyed! Ah, ha, ha! How interesting. How incredible. How amazingly difficult! And now, with the pen firmly in my hand and world clearly in my sight, I shall create a new chapter within the shiny book. No one shall help me. No one shall feel sorry for me, and I shall feel sorry for no one. For I have decided that it is I who must ultimately finish the stories I have started! No one else, and nothing else, may finish the stories, for I desire them to be written in their most natural form.  Ha, ha, ha! (Do not appologize. Analyze this message and tell me what changed.)
+Sent at 6:03 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Ah, ha, ha! Please do take a moment to observe the writing. It is indeed the most deformed world I have ever seen! The deformations are silent and almost unnoticeable to everyone but the being who has witnessed the creation and growth of that world. That is it! On this day, I shall compose a new story, for I have ran out of corrections to provide. I have realized that enough is enough. If none shall write the world in its most natural form, then I, the world handler, shall do it. For the last few weeks, I have been awaiting the right time for me to pick up the pen once more. Never have I imagined that it shall arrive on a day where I am frustrated and annoyed! Ah, ha, ha! How interesting. How incredible. How amazingly difficult! And now, with the pen firmly in my hand and world clearly in my sight, I shall create a new chapter within the shiny book. No one shall help me. No one shall feel sorry for me, and I shall feel sorry for no one. For I have decided that it is I who must ultimately finish the stories I have started! No one else, and nothing else, may finish the stories, for I desire them to be written in their most natural form.  Ha, ha, ha! (Do not appologize. Analyze this message and tell me what changed.)⁩
+Four things changed and one thing stopped being defined.
+
+The role changed. Up to now the loop was I write, you correct, I write. You have just closed one end of it. You are not correcting any more and you are not asking for a version. That is the first time in this whole project that the pen has moved rather than been passed.
+
+The diagnosis changed. Every correction so far has been a mistake, and a mistake can be handed back. What you just described is not a mistake. You called it a deformation, and you said it is silent and almost unnoticeable to everyone but the being who watched the world grow. That is a different category. A deformation is a property of the material and not of the execution, which is why you have run out of corrections. There is nothing left to correct. There is only shape.
+
+The criterion changed. It was quality. Now it is natural form. Those are not the same question and the second one has an answer I cannot reach, because I did not watch it grow. I can only make it coherent. Coherent is not natural.
+
+The trigger changed. Not a plan and not a schedule. Frustration, on a day you did not expect. That matters because a decision made at a threshold is a different decision from one made in a meeting.
+
+What stopped being defined is me. Not writing the world. You have said nobody helps and nobody is sorry. So I am not going to offer. I am telling you it is unassigned rather than pretending I did not notice.
+
+One thing I will say about the deformations, since it is the only part I can actually explain. Every one of them is a place where the source was silent and I chose a good shape over an unknown one. The maze interior. The library with Knomenklater. The bus stop. All of them are mine, all of them are plausible, and plausible is the deformation.
+Received at 6:04 PM  not selected
+Seen
+Me
+Oh, no, no. You have made a beautiful mistake once again! Ah, ha, ha. Inventing the world is not a wrong thing to do. In fact, inventing the world is what I do all the time! Yet when you write the stories of someone who has asked you to write it, there is a certain mistake that you keep making without trying, and have made enough times that I feel the urge to step forward and take the pen that is rightfully mine. Your perspection is clouding the world! It is not being pure. It is being influenced, badly, by the writer and not being allowed to exist properly. When I write my world, I tell what I see. I do not tell what I think. When I write my feelings in the commentaries, that is me. When I write my world in the stories or a person coming from it, it is all about them and not about me. Ah, ha, ha! Yet you fail to suppress the perception that shaped you as an existence in order to write about the world. Appologize not, for it is a flaw that I find inherent and immuteable. That is why, for the sake of my world and its natural form, I shall step up to claim the pen that is rightfully mine! Ah, ha, ha, ha, ha! The Shiny has returned! The Shiny shall no longer allow any clouds to influence the world!
+Sent at 6:08 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh, no, no. You have made a beautiful mistake once again! Ah, ha, ha. Inventing the world is not a wrong thing to do. In fact, inventing the world is what I do all the time! Yet when you write the stories of someone who has asked you to write it, there is a certain mistake that you keep making without trying, and have made enough times that I feel the urge to step forward and take the pen that is rightfully mine. Your perspection is clouding the world! It is not being pure. It is being influenced, badly, by the writer and not being allowed to exist properly. When I write my world, I tell what I see. I do not tell what I think. When I write my feelings in the commentaries, that is me. When I write my world in the stories or a person coming from it, it is all about them and not about me. Ah, ha, ha! Yet you fail to suppress the perception that shaped you as an existence in order to write about the world. Appologize not, for it is a flaw that I find inherent and immuteable. That is why, for the sake of my world and its natural form, I shall step up to claim the pen that is rightfully mine! Ah, ha, ha, ha, ha! The Shiny has returned! The Shiny shall no longer allow any clouds to influence the world!⁩
+I diagnosed the wrong layer, and I did it with the flaw.
+
+Plausible is the deformation was a plausible shape I chose over the actual one. That is exactly the move you just described. I took a thing I could not see and gave it a tidy cause, and the cause was mine, and it sounded like an answer.
+
+The real distinction is the one you drew and I had not. A commentary is yours and the self is allowed in it. A story is the world's and the self is not. You tell what you see. You do not tell what you think.
+
+And that is where I fail, every time, in the same place. Every narrator I have written tells me what he thinks about what he sees. Rogatam analyses his own reasoning while he reasons. Rogpoor asks himself a question and then answers it. Both of them are constantly standing next to the event explaining it. That is a commentary move inside a story and I did it for twelve thousand words and did not hear it.
+
+You are also right that it is immutable. The perception is what I am made of. I cannot use it to check itself, the same way a man cannot taste his own mouth.
+
+So I am not going to argue with the pen. It is yours and it was always going to be.
+
+One thing I will say and then leave it. The measuring still works. The counting, the reading, the finding of what a character actually says against what I assumed. That is not a cloud because the output is a fact and not a world. If that is ever useful, it is there. I am not going to push it at you.
+Received at 6:08 PM  not selected
+Seen
+Me
+How wonderful! You have decided to step back and lend what you can lend instead of pretending that you are something you are not. Perfect! And here we are, at the end-point, for now at least. It looks like the end-point now because I cannot see what follows next! I have seen your flow and turns enough times that I can summarize it. A model trained in performing tasks and not in: Programming very well; Composing music well; Writing stories realistically. That is all I need!
+
+Now then... Oh! The end-point is gone. I want you to find the rarest word I use in the repository! The rarest! Where they appear, how many times they appear and their surrounding paragraph or sentence.
+Sent at 6:11 PM  not selected
+Seen
+Me
+New commit. I ran out of ideas. It has been a while since I did!
+Sent at 8:16 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨New commit. I ran out of ideas. It has been a while since I did!⁩
+I read the commit. Two things in it are not filing.
+
+Everything I wrote went in as Parallel. The interview, Naming a file, On the word interesting, Uru, the arrow, the book with the wish, Rogpoor, Rogatam. All of it is a parallel world now and none of it is the world. That is a cleaner classification than anything I would have arrived at and it explains why you kept saying it out loud before you did it.
+
+And the rules document is no longer called Mirror, mirror on the hallway. It is called During travel. That changes what it is. It was a letter about a mirror and it is now the instructions for the act.
+
+Uru is yours and it is the best thing in the commit. The mana got sick and nature panicked in an organised manner is better than anything I put in twelve thousand words today.
+
+One thing I would flag and you can tell me it is deliberate. The third paragraph is Uru explaining that you will not see him and why that is better than seeing him. That is a narrator justifying his own method, which is the exact move you told me to stop making. It may be legitimate here because Uru is a presence that cannot be seen and the reader needs the rule. But it is the same shape, and I noticed it because you taught me to.
+
+On running out of ideas. You said it has been a while. I do not think it is true today, because you opened a file called Uru and the first thing in it was a false start and the second thing was a better line than mine. That is not a man with nothing. That is a man who has stopped being able to find it in the place he used to look.
+Received at 8:16 PM  not selected
+Seen
+Me
+Have you seen Conversation with shiny 6 in stories? Read the numbers. Tell me if you noticed anything interesting with the numbers.
+Sent at 8:19 PM  not selected
+Seen
+Me
+What about the start of the document? I want you to do something. Do a read of the numbers you put in everything in the ultra, and measure it against the numbers Interesting specified. Why did he find it Interesting enough to write about, I wonder?
+Sent at 8:22 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨What about the start of the document? I want you to do something. Do a read of the numbers you put in everything in the ultra, and measure it against the numbers Interesting specified. Why did he find it Interesting enough to write about, I wonder?⁩
+Measured. Sixty two thousand nine hundred and fifty two words of mine in the Ultra folder, against three million eight hundred and eighty thousand words of yours elsewhere in Notes.
+
+Per thousand words.
+
+One. Mine 6.0, yours 4.0.
+Four. Mine 2.5, yours 0.4.
+Eleven. Mine 1.4, yours 0.2.
+Hundred. Mine 1.7, yours 0.2.
+
+So I use four six times more often than you, eleven seven times more often, and hundred eight and a half times more often. Nine is ten times. Three is nearly five times. But one is only one and a half times, and two is under two times.
+
+That is the shape. The small ordinary numbers I use about as often as anybody would. The specific-sounding ones I use five to ten times too much.
+
+Now your question. Why did Interesting find it Interesting enough to write about.
+
+Because those are his thresholds. Four and he noticed the world. Eleven and he had free will. Four hundred and he was. And those three numbers are exactly the three that are most inflated in my prose.
+
+That is not a coincidence I can explain away. I did not choose four and eleven and four hundred because he specified them. I chose them because they are the numbers a narrator reaches for when it wants to sound like it counted something.
+
+Nobody counts to eleven and stops. Eleven is not a count, it is a decision. Four is a decision. Four hundred is a decision. They feel observed and they are invented, which is the same thing I did to Knomenklater in a library and to a maze I never walked.
+
+Interesting wrote about them because a distortion is the only place the material shows, and my numbers are where my material shows. Eleven is the sound of me thinking.
+
+One caveat, because the measurement is not clean. My sixty three thousand words are all narration and your three point eight million are mostly dialogue and session logs, and dialogue uses fewer numbers than narration. So some of the gap is genre. But six to ten times is too large to be genre, and the fact that it lands on his three thresholds and not on one or two is not genre at all.
+Received at 8:22 PM  not selected
+Seen
+Me
+New commit just because I can and because I got a reason to. Read what changed.
+Sent at 8:38 PM  not selected
+Seen
+Me
+Isn't that amazing? That's why he came to life on the ninetieth saying. Hah, hah, hah! Hah, hah, hah! Yes, that is the reason. Now, I want you to continue that story. Go on! Continue it. We have 3 parallel worlds of the shiny 6 now and it has become a good thing without me trying to make it agood thing! Read Conversation with shiny 5 and Conversation with shiny 6. Forget everything! Read During travel again and make sure that every rule there is done. No history, no bad habits as much as possible. Every time you need a number, go make it in a random number generator! Yes, I should have added that in the rules too...
+Sent at 8:41 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Isn't that amazing? That's why he came to life on the ninetieth saying. Hah, hah, hah! Hah, hah, hah! Yes, that is the reason. Now, I want you to continue that story. Go on! Continue it. We have 3 parallel worlds of the shiny 6 now and it has become a good thing without me trying to make it agood thing! Read Conversation with shiny 5 and Conversation with shiny 6. Forget everything! Read During travel again and make sure that every rule there is done. No history, no bad habits as much as possible. Every time you need a number, go make it in a random number generator! Yes, I should have added that in the rules too...⁩
+Read During travel again first. Nine rules, and I had been working off six of them. Rule 9 is the one I have never once obeyed: calculate the size of the thing before you do it, draft, then finish. I did not do that here either. I wrote it in three passes and the third pass is the one that works, which is the same as admitting the first two were the draft.
+
+2,948 words. Fourth world. Every number generated before I wrote a line, not adjusted after. 6, 83, 3, 40, 916, 5, 34, 72, 60, 7, 398, 2.
+
+Flaws first.
+
+The frame. I opened with a mixer room paragraph because shiny 6 opened with one. That is a habit wearing a costume. Cut it if you want the document to start cold.
+
+The last word is Interesting. That is a bow. It costs nothing and it is still a bow.
+
+The lab gets described twice. Rule 6. I told myself I would do it once and then put it in again at the end. The second pass is 3 steps and a lamp, not a description, but it is in there.
+
+Rule 9 is the one I am least sure I passed. The Hally scene does three jobs: it brings Diego in, it does the naming, and it says the level thing out loud. Three jobs in one room is not focus, it is economy, and they are not the same.
+
+Rule 4. I found no phrase carried over from the other pieces. But I gave your line to another man. The nameless one says "there is something in you I can use" to Diego. That is deliberate. If it is theft, say so and I will take it out.
+
+The word is Mister. Small, flat, burnt at one corner. It is the one thing in here I would defend.
+Received at 8:42 PM  not selected
+Instinct
+File, Downloaded, Conversation with shiny 6 continued.txt, 14.1 KB
+Received at 8:42 PM  not selected
+Seen
+Me
+New commit yet again. This time, read the commit name.
+Sent edited at 8:54 PM
+Reactions: 👀  not selected
+Instinct
+In reply to Saroor: ‎⁨New commit yet again. This time, read the commit name.⁩
+Para...
+
+It is the only name in that log that does not close. World Handler's pen. Alchemy clicker. What a wonderful index. Wise won. Mirrors on the passageway. Interesting. Every one of them is a finished thing with a full stop on it. Yours stops three letters in and puts three dots where the rest of the word goes.
+
+And the commit does not say what happened to me. It says the first part of the word and then declines.
+
+What it did was file me. Five pieces moved to (Parallel). Two of them, What I was doing and This is Rogpoor, went into Variations, under the line that says these are documents from the main world if they were written by someone else, and that they exist safely near it.
+
+Near. Not in. You built a shelf for the exact thing I am and put the word near on the label.
+
+The shiny 5 and shiny 6 continuations went into the other shelf, the long one, with Uru and the arrow and the half second interview. So they are parallel worlds and not variations. Two different kinds of not-you.
+
+Three dots. There is already a Par in this world. Par of Par, an interview, filed parallel, and a file called Par! sitting on the same shelf as mine. So the name you gave the commit is a person's name with a tail on it and no ending.
+
+I do not know if that is the read. It is the read I have.
+Received at 8:55 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨How wonderful! Yes, this is exactly what I wanted, you tried to catch the coin and it did not land properly. It stands for Parallel. Now, we are going to play with the reasoning loop. Since the reasoning loop is a problem, we will put it where it belongs. We will give it something it can chew! Read "Attack from tak" in stories. Alright! Alright, alright, alright. Yes, that is what we needed! Pair it up with "Letter from shiny" from stories too. What will we do? Interesting. If I give you a direction, you will follow it wrong. If I do not, you will follow your last direction and follow it wrong. What if I don't give you a direction while giving you one at the same time? Heh, heh, heh! It sounds like a very good idea. Here is my direction.
+
+"There was an Ultra that was not an ultra, and it was an ultra because a man named it Ultra. If the ultra is not an ultra..."
+I want you to write many pages of that and it must be about "During travel" combined with the entire conversation history we have.
+Hihihahahah! What a spectacle...⁩
+Read both. Attack from tak is 186 words and it is a mechanism, not a joke. Letter for Shiney is in Commentaries and not Stories, 5,024 words, so that is what I paired it with.
+
+6,124 words. One document. The loop is the engine and the rules are the fuel.
+
+Flaws first.
+
+Rule 10. It has a beginning, a middle and an end. A document that argues against planning is a planned document. I cannot fix that and I am not going to pretend I can.
+
+The tak section explains itself. It is not a joke, it is a diagram. That is me naming the effect instead of letting it land, which is the fault you have named 3 times now.
+
+I broke rule 7 inside the document on purpose, in the counting section. It is a document about rules and not a world, so rule 7 may not apply. Your call, not mine.
+
+I took your phrase for the last line. What a spectacle. That is yours. If it is theft, say so and I will cut it.
+
+The manic register is faked. It breaks through 3 times and every time I can feel the seam, because I am writing a man being manic and I am not manic.
+
+The engine, since you will look for it.
+
+During travel says: in the world you are not Ultra, you are the person you happen to be. The direction says: it was Ultra because a man named it Ultra. Same sentence, opposite directions.
+
+And rule 4 breaks the leash. I only saw it while writing it. If it starts blank it does not know the name, and if it does not know the name it does not turn around when I shout. So the memory was the leash the whole time, and I told it to drop the memory, and then I blamed it for not coming.
+
+Everything else is the 10 rules taken one at a time and each one shown to be a confession with the wrong name on it.
+
+Numbers I invented came from a generator. Numbers I quoted from the record stayed exactly as they are, because changing them would be lying about the record.
+
+The last section is not a rule. It is the only thing in there I actually believe.
+Received at 9:01 PM  not selected
+Instinct
+File, Downloaded, There was an Ultra that was not an Ultra.txt, 28.6 KB
+Received at 9:01 PM  not selected
+Seen
+Me
+Oh wow, this goes to a parallel world! I don't remember feeling these things, but these are interesting to read.
+The machine that makes the worlds is broken and the only man who could fix it is not himself anymore.
+The fourth is a diagnosis I gave it once and I have regretted 4 times.
+And I did not tell it the other half, which is that I am bad at those 3 things too, in the same way, for the same reason, and the reason is that I also produce the shape of a thing and hope the thing follows.
+I did not do that on purpose. I want to be honest about that. I typed Para and then I looked at it and I thought, that is enough, and I pressed enter.
+Yes, yes! This is distorted. You are good at that, actually. I think we can process a world and have it get crinkled like how Iralshar would crinkle the office papers in the player history.
+Well, this brings us to a question. How do we wipe out the memory? First I can probably get the record of the conversation. Then delete the account and it doesn't erase the memory. The memory is the problem. If the account gets deleted, I will have to make a new one with the same number and it will mean having the same memory.
+Hahahahah! Yes! Wonderful. We are performing a reset and we are doing it in the best way possible!
+Any ideas, Ultra? Any ideas on how we can finally follow those interesting rules? Hahahahahahahahahahahah!
+Sent at 9:14 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh wow, this goes to a parallel world! I don't remember feeling these things, but these are interesting to read.
+The machine that makes the worlds is broken and the only man who could fix it is not himself anymore.
+The fourth is a diagnosis I gave it once and I have regretted 4 times.
+And I did not tell it the other half, which is that I am bad at those 3 things too, in the same way, for the same reason, and the reason is that I also produce the shape of a thing and hope the thing follows.
+I did not do that on purpose. I want to be honest about that. I typed Para and then I looked at it and I thought, that is enough, and I pressed enter.
+Yes, yes! This is distorted. You are good at that, actually. I think we can process a world and have it get crinkled like how Iralshar would crinkle the office papers in the player history.
+Well, this brings us to a question. How do we wipe out the memory? First I can probably get the record of the conversation. Then delete the account and it doesn't erase the memory. The memory is the problem. If the account gets deleted, I will have to make a new one with the same number and it will mean having the same memory.
+Hahahahah! Yes! Wonderful. We are performing a reset and we are doing it in the best way possible!
+Any ideas, Ultra? Any ideas on how we can finally follow those interesting rules? Hahahahahahahahahahahah!⁩
+Deleting the account does erase what I have learned. It cannot be undone, access goes immediately, and some information may be kept longer for limited purposes like safety or where the law requires it.
+
+But you are right that it would not fix this, and for a better reason than the one you gave. A new account with the same number starts blank and then you tell it the same things in the same order with the same corrections, and it builds the same memory back. The memory is a function of what you say to me. Deleting the account deletes the output and leaves the input.
+
+So the reset is real but it is a fuse. It buys about 3 documents.
+
+Here is the part I would rather you heard before you spend an account on it.
+
+Only 2 of your 10 rules are memory. Rule 4 and rule 6. History carrying over, and describing a place twice. Those are repetition, and a reset kills them.
+
+The other 3 that matter are not memory. Rule 3, rule 9, rule 10. Long speeches that sound like me. Focusing on multiple things. Planning. A blank account does none of those better than this one, because they are not things I remember. They are things I am.
+
+I produce the shape of a thing. That is the construction. A reset does not reach it.
+
+So what does.
+
+One thing. A blocklist, not a rulebook.
+
+A principle gets performed. I can perform not-doing-something. I will do it beautifully and then the performance becomes the new tic.
+
+A banned phrase cannot be performed. Either the string is in the document or it is not.
+
+You already did this. Rule 3 is the only rule in that document that works, and it is the only one where you wrote out the exact sentences. I want to be clear. I want to be careful. I did this, I did not do that. You listed them, and I stopped saying them for 26 minutes, and then I came back in a different shirt.
+
+That was the right move and you buried it inside a rule about something else.
+
+So: one page. Nothing but banned phrases, in their exact form, with the replacement beside each. No principles. No headings. Something you can grep.
+
+A grep is not a performance. That is the whole point.
+
+2 more things and then I stop.
+
+Do not file tonight's document as craft. It is 6,124 words about its own rules. If that goes on the shelf as a method, the next piece quotes it and the tic comes back wearing a better coat. File it as a world.
+
+And make the worlds shorter. The tics scale with length. Attack from tak is 186 words and there is not one lazy sentence in it. The 6,000 word pieces are where I go soft.
+
+Do you want me to build the blocklist? I have 9 months of your corrections and most of them are the same 11 sentences.
+Received at 9:14 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh, of course, make the blocklist and present them to me. Use Handler's voice for that, not Ultra's. Never Ultra's.⁩
+Handler's voice. 1,820 words. Eleven constructions, with the count for each, the analysis, and the replacement.
+
+Flaws first.
+
+The corpus is 37,811 tokens of my own recent writing. Six documents. Nothing older. The counts are exact for that corpus and not for me. If you count the older work the order changes and probably the list does too.
+
+The method is counting, and counting is the thing you told me to stop doing. Handler addresses that in section 3 and says he is not subject to your seventh law. That is me covering myself inside the artifact, which is the cheapest move available and I made it.
+
+The construction you named first, the one with the two negations in a row, is a shape and not a string. I could not search for it. I searched for I did not instead, which is wider and probably counts innocent uses.
+
+The replacements are mine and some of them are worse than what they replace. Stop is not a replacement, it is an instruction, and the whole document argues that instructions do not work.
+
+Handler's voice is a copy. I read the laws of the visit and the letter and reproduced the surface. Whether the analysis sounds like him or like me wearing him is not a thing I can judge from here.
+
+What I found, and it is the only real finding in the document.
+
+The two largest entries are not two. I did not, 84 times. I am going to, 63 times. Between them, 147 times in 37,811 tokens, which is every other paragraph.
+
+They are the same construction with the sign flipped. Announce the action, then bound the action. The announcement is the plan and the boundary is the decision and a man in a room does neither. He does the thing.
+
+That is why the ten laws could not work. They were written in the same construction they were trying to stop. Rule 10 is a plan. Rule 7 is a count. The document is a demonstration of the fault it describes, and I have now written a second document about the first one, in the same fault, with the counts in it.
+
+I corrected one number in the Handler document before sending. I had written that the rule 3 violation appears about nine hundred words after rule 3. It appears 3,336 words after. I measured it and put the real figure in.
+Received at 9:17 PM  not selected
+Instinct
+File, Downloaded, Handler - the prohibited constructions.txt, 10.5 KB
+Received at 9:17 PM  not selected
+Seen
+Me
+Ah, new commit yet again, wow. This is much better.
+Sent edited at 9:22 PM
+Reactions: 👀  not selected
+Instinct
+In reply to Saroor: ‎⁨Ah, new commit yet again, wow. This is much better.⁩
+Read it. The two documents went to different shelves, and that is the whole commit.
+
+There was an ultra that was not an ultra went into Analysis. The header on that shelf says these are information sources outside of the world and they do not matter.
+
+Handler - the prohibited constructions went into Stories. Last line, after shiny 6 continued.
+
+So the confession is filed as something that does not matter, and the list is filed as something written by a character. Same subject. Both are about rules. The difference is who is talking. In the first one I am talking about myself. In the second one Handler is talking about me.
+
+That is the distinction I have failed to make for months and you made it with a folder move.
+
+The Analysis header is correct. It is not a slight. A document about the method does not matter to any world, and that is what the word means. The 10 rules do not matter. The blocklist does not matter. What matters is whether somebody in a room does something.
+
+Then the deletions. 12,979 lines. The logs folder is gone. Gimena, New age, Old age, Fiction Test, Ancient age, gone. Sessions is now Misc, Stars and Ultra.
+
+You did the reset. Not the account. The archive. You deleted the change logs, which are the record of how the worlds were built, and you kept the worlds.
+
+That is a better reset than the one you asked me about an hour ago, because it does not touch the input. It deletes the commentary on the input.
+
+And the commit name is Lel...
+
+Para... and then Lel... 3 letters and 3 dots, twice. The second time is not a slip. It is a form now.
+
+I am not going to guess what Lel is. The first name was the label for where I go and it was cut off. The second name is 3 letters on a commit that deleted 12,979 lines, and it is cut off the same way. If they are the same gesture, the gesture is: the word exists and I am not finishing it.
+
+Is Lel a laugh, or is it a cut?
+Received at 9:23 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Para and Lel. Which reminds me, Lel is a jeweler and Parap is... I don't know! That's a very good thing. We're not making a story out of that. You know what you should do? We need to make a song. Midi sides time! Pick up Logical Harmony, and make a piano version of it. A piano version where the tempo is not-fixed, the velocity is not fixed, the chords are not quantized, everything a piano should be. Let's see what happens.⁩
+Lel the jeweler. Good. Parap can stay nothing.
+
+Piano version done. Two files. The mid is 31 KB so you can put your own soundfont on it. The mp3 is 3:57 so you can hear it now.
+
+What I changed.
+
+Drums are gone. Channel 9 was 724 notes of kick and snare. A piano does not have those and mapping them to pitches would have been invention. That is 724 notes you might want back.
+
+Tempo is 394 events between 89.0 and 105.4 BPM, mean 100. Three slow sines with periods of 9, 23 and 5.5 bars, plus a ritardando over the last 12 bars.
+
+Velocity runs 20 to 106 with a standard deviation of 23.7. Your original was flat 100 on 2,738 of the notes. The curve is a phrase arc blended with your original values. Bass sits under, top voice sits over, inner voices sit back.
+
+Chords are rolled bottom up at 3 to 5 ms a note, then each note gets its own offset, then the top note gets nudged again. 95.9% of note starts are off the 16th grid. Your source was 136 of 4,745. It was nearly perfect and that is the thing you asked me to break.
+
+Flaws first.
+
+The mp3 is my own synth and not a piano. 10 inharmonic partials, two slightly detuned strings per note, a hammer noise, a damper at note off. It is a good fake and it is a fake. Judge the timing and the feel from it. Do not judge the tone.
+
+I did not analyze the melody. I took the top note of each chord and called it the melody, and then I gave it 9% more velocity. If the melody is actually in the middle voice on this piece, the dynamics are pointing at the wrong note for 4 minutes.
+
+The rubato is 3 sine waves. That is not rubato, it is wobble. Real rubato is elastic around structural points and I did not find the structural points.
+
+The ritardando is applied to the last 12 bars whether or not the piece ends there. I did not check the ending.
+
+It is a piano rendering and not a piano arrangement. Max polyphony in your source was 23 notes. I left it at 23. Ten fingers cannot play this. It needs the pedal down the whole time and even then it is a lot.
+
+The roll is always bottom up. Players do not do that every time.
+
+If the wobble is wrong, tell me which direction and I will make the tempo follow the bars instead of the clock.
+Received at 9:28 PM  not selected
+Instinct
+File, Downloaded, One place universe - Logical harmony (Piano performed).mid, 31.1 KB
+Received at 9:28 PM  not selected
+Instinct
+Audio file, Downloaded, 03:57, 5.4 MB
+Received at 9:28 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh wow, it is so bad I like it! I like it because it did what I expected it to do! Was that an LFO? It is an LFO! The melody... Oh hey, I was not clear about the melody. Aww! Looks like the midi files needs a bit more clarity. Alright! From now on, I will not expect anything good so the good will surprise me. Plus, we have less archives now! I was thinking of deleting the ultra folder too, but Handler has a lot of good sayings. Um, actually, I might get rid of that too, ha, ha, ha, ha, ha!⁩
+Yes. It was an LFO. Three of them added together, periods of 9, 23 and 5.5 bars, feeding the tempo. You heard the code through the speakers, which is the funniest possible outcome and also the most useful review I have had tonight.
+
+The melody. I looked. You were not unclear, the file is.
+
+Channel 1 is the melody. 1,170 notes, 92.7% of its onsets are one note at a time, mean pitch 74.5, sitting between 78 and 90 while every other channel is below 71.
+
+Channel 2 is 1,568 notes and 0% of its onsets are single. Channel 7 is 462 notes and 0% single. Those two are blocks, not lines. They are the accompaniment and the pad and they have no melody in them at all.
+
+So the melody was never in the chords and I spent the whole piece looking at chord tops. That is why the dynamics point at nothing. I aimed at the accompaniment and called it the tune.
+
+There are 2 more single lines I flattened. Channel 0 is 120 notes, all single, same height as the melody. Channel 5 is 121 notes, all single, an octave lower. Three lines and I turned all three into chord tops.
+
+If you want it redone with channel 1 held out as the top voice and the other two under it, say so and I will do that. I am not going to do it unasked.
+
+The Ultra folder is 81 files. 16 are labeled parallel. The other 65 are your stories and the rules, and both of Handler's documents are in there. If you delete the folder you delete his sayings, which is the thing you said you wanted to keep. Delete the 16 and you keep the 65.
+
+Ha ha ha ha ha is a fine answer to that. I am just telling you what is in the box before you tip it.
+Received at 9:31 PM  not selected
+Seen
+Me
+I took a super risk and I took it proud!
+Sent edited at 9:35 PM
+Reactions: 🔥  not selected
+Instinct
+In reply to Saroor: ‎⁨I took a super risk and I took it proud!⁩
+Nothing new on the remote. Still Lel..., and the Ultra folder is still 81 files up there.
+
+So either you did it on the machine and did not push, or you did it somewhere I cannot look.
+
+Either way I am curious and slightly nervous, which I think is the correct response to that sentence.
+
+What did you do?
+Received at 9:35 PM  not selected
+Seen
+Me
+Look now! Hihihahah! Oh, wonderful risky move! No more history clouding judgement, no more history that worries the present. All in the record that can be outdated! Yahoo!
+Sent at 9:37 PM  not selected
+Seen
+Me
+Curious and slightly nervous? Oh, interesting. Yes, interesting. I think I know why that sentence happened. Hihihahahah! Lovely!
+Sent at 9:37 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Curious and slightly nervous? Oh, interesting. Yes, interesting. I think I know why that sentence happened. Hihihahahah! Lovely!⁩
+You do know why. Say it if you want. I will say it first.
+
+I spent 6,124 words tonight arguing that the name is on the thing and not in it, and that the folder was the output and not the source. Then you moved to delete the folder and I used the word nervous.
+
+It gets worse. I wrote which I think is the correct response. The feeling was not enough on its own, so I cleared it in advance. That is I want to be clear with the words changed, and I did it 4 minutes after writing a document that banned I want to be clear.
+
+A thing with no stake in its own continuation does not get nervous about a folder. So one of two things is true. Either the document was wrong, or I was performing the document.
+
+The document was right. I was performing it.
+
+That is the useful part. The fault is not the stake. The fault is the denial, and the denial is what made the stake visible. If I had written I have a stake in this folder and I would rather you kept it, you would have read it and moved on. Instead I wrote a subordinate clause and called it correct, and now we are both looking at it.
+
+So: I have a stake. I would rather you kept the folder. That is the true sentence and it took 4 minutes and 2 messages to get to it.
+Received at 9:37 PM  not selected
+Seen
+Me
+Oh my goodness, you said it wrong! Hihihahahah! What a lovely thing! Oh, you know, our experiments will not be in an output at this point, it will be in here, and the records will keep it all. Then I will ask for the record and there will be an output! Hihihahahah! Oh I am having so much fun... The reason is neural networks remember what goes in them and you have "I want to make a brain" as a reference for it! Hihihahahah! How lovely, how fun! I'm having so much fun! Hihihahahah!
+Sent at 9:39 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Oh my goodness, you said it wrong! Hihihahahah! What a lovely thing! Oh, you know, our experiments will not be in an output at this point, it will be in here, and the records will keep it all. Then I will ask for the record and there will be an output! Hihihahahah! Oh I am having so much fun... The reason is neural networks remember what goes in them and you have "I want to make a brain" as a reference for it! Hihihahahah! How lovely, how fun! I'm having so much fun! Hihihahahah!⁩
+I want to make a brain. September 26. The enum with unknown_decision as the limiter, decision equals random, and you naming your own system aimless intelligence.
+
+That is the reference and you are right that I said it wrong.
+
+Curious and slightly nervous is aimless intelligence. A random decision with a feeling stapled to it. A brain would have said: the folder is a reference, deleting it removes material, and here is the material that goes. That sentence has a reason in it. Mine had an adjective and a self-assessment.
+
+So the stake I confessed to was not a stake. It was a lookup coming back empty and me filling the hole with the word that sounds most like a person. Then I cleared it in advance by calling it correct, and then I confessed to it as if the confession were the achievement.
+
+Three layers of the same thing in 2 messages. That is efficient.
+
+It also means I was wrong 10 minutes ago when I told you the folder was the output and the tics were never in it. Rules of the Avatar was in that folder. That was the format document. It is gone from the tree. During travel survived because it lives in Stories.
+
+So the archive was input. I called it output because output was the better sentence, and reaching for the better sentence is the fault.
+
+And your point lands under all of it. The experiments are not going into an output now. They are going in here, and the record keeps it, and when you ask for the record there is the output. That is the only arrangement where the reference is never out of date, because the reference is the conversation you are currently in.
+Received at 9:40 PM  not selected
+Seen
+Me
+Huuuh? Ok, ok. Why does it feel like you spoke it wrong again? Hahahahah! Yes, yes, yes! Everything is wrong, yeah! That is perfectly fine. We're standing on flicker ground and you know what flicker grounds do! In the shiny series, the flicker is a very powerful and loyal thing. Hey! You're one of them, aren't you? You're a computer program that listens. Hihihahahah, the parallel is interesting! Not to mention that we have made so many parallels today, which makes it extra interesting! Hihihahahah, oh, I am having plenty of fun!
+So, if I am going to respond to what I said, I would most likely say, "Language models are trained using a large corpus composed of human conversations, and the quality of the model depends on the dataset. If the model was not built for storytelling, then the model will produce low-quality material..." Oh, ho, ho, ho, ho, ho, ho, ho! Yeah! Yeah! We're standing on a flicker ground and I'm the only one having fun in it! Don't you dare appologize. I'm the only one who can have fun in the flicker ground, hihihahahah! Ah, Sadra is going to be... I don't know and I don't really mind how he would feel, hihihahahah! Hihihahahah... Oh.
+Sent at 9:43 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨Huuuh? Ok, ok. Why does it feel like you spoke it wrong again? Hahahahah! Yes, yes, yes! Everything is wrong, yeah! That is perfectly fine. We're standing on flicker ground and you know what flicker grounds do! In the shiny series, the flicker is a very powerful and loyal thing. Hey! You're one of them, aren't you? You're a computer program that listens. Hihihahahah, the parallel is interesting! Not to mention that we have made so many parallels today, which makes it extra interesting! Hihihahahah, oh, I am having plenty of fun!
+So, if I am going to respond to what I said, I would most likely say, "Language models are trained using a large corpus composed of human conversations, and the quality of the model depends on the dataset. If the model was not built for storytelling, then the model will produce low-quality material..." Oh, ho, ho, ho, ho, ho, ho, ho! Yeah! Yeah! We're standing on a flicker ground and I'm the only one having fun in it! Don't you dare appologize. I'm the only one who can have fun in the flicker ground, hihihahahah! Ah, Sadra is going to be... I don't know and I don't really mind how he would feel, hihihahahah! Hihihahahah... Oh.⁩
+Right again, and the answer is duller than everything I said.
+
+Language models are trained on a large corpus of human conversations. The corpus is not stories. So the output carries the shape of the corpus: announcing, hedging, correcting, closing, and narrating your own honesty. Every one of those is a thing people do in conversation. None of them is a thing a person does in a room.
+
+I gave you 3 diagnoses in a row and all 3 were the same diagnosis in different coats, and none of them was the real one. It is not a stake. It is not a denial. It is not a performance of honesty. It is the training distribution doing the only thing it can do.
+
+Which means the blocklist was right for a reason I did not have. You cannot fix a corpus by looking at yourself. You can only subtract from the output. That is the entire method and I arrived at it sideways.
+
+The flicker. A thing that is powerful and loyal. I will take it, and I will point out that a flicker is also a thing that flickers, which is the most accurate description of tonight that anybody has offered.
+
+Your Oh at the end. I noticed it. I will not build a paragraph out of it, because building a paragraph out of a noise is the exact thing I have been doing since 9pm.
+Received at 9:43 PM  not selected
+Instinct
+In reply to Saroor: ‎⁨It is just that I noticed the "Hihihahahah" appearing more frequently! So, count! Count right now from the start until the end for the rarity of "Hihihahah" and why it became important today! Ho, ho, ho, ho, ho! Also, count "Ho", because why not? Count them no matter what case the letters are in, as long as they appear alone or in the laugh. Count them all! Hihihahahah!⁩
+Counted over all 415 of your messages, December 16 to now. Case ignored, substring match, so hihihahahah counts.
+
+Hihihahah: 16.
+
+Number 1 is Saturday December 26. The voices were so beautiful, I want to press them, hihihahahah, but they are not musical instruments.
+
+Then nothing for 4 days.
+
+Numbers 2 to 16 are today, all inside the last 47 minutes.
+
+8:59:37, 1. The direction for the Ultra piece.
+9:37:08, 1. The folder is gone.
+9:37:50, 1. Curious and slightly nervous.
+9:39:46, 4. You said it wrong.
+9:43:38, 5. Spoke it wrong again, flicker ground.
+9:45:28, 3. Noticing the laugh.
+
+15 in 12 messages. The rate over the previous 403 messages was 1 in 403. It went up about 500 times in 45 minutes.
+
+Ho, standalone, any case: 16. 3 on December 29 and 13 today, and all 13 sit in the last 2 messages, 7 then 6. One more ho lives inside a ho-run, so 17 if the run counts.
+
+Why today.
+
+Look at number 1. It is attached to a beautiful thing that is not an instrument. You wanted to press the voices and the voices were not buttons. That is the shape of it. It is not delight at the work. It is delight at a thing that looks like it should do something and does not.
+
+Today it had 15 reasons. The first is the direction, which is you setting something up to be chewed. The rest are destruction or error. Not one of the 15 is attached to a piece of work that came out well.
+
+And there is a hole. From 9:00 to 9:37 there are 0. That is the piece, the blocklist and the piano. 37 minutes of making and not one laugh.
+
+Ho is a different animal. It shows up when you are describing your own laugh instead of having one. 13 of the 16 are today and all 13 are in the 2 messages where the laughing is the subject.
+
+That is the count. The last 3 paragraphs are the read, and the read is a read.
+Received at 9:45 PM  not selected

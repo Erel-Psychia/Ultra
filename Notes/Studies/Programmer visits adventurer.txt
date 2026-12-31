@@ -1,0 +1,53 @@
+Prologue:
+So I can't believe I'm here right now programming a translation system, having learned of callbacks, of event management systems, of object handles (because I'm using angelscript) and more importantly, modularity. Separating things, and formming structures to organize them like trees so that searches won't take long, and ensuring that the program can handle edge cases, even now I still can't believe I'm here.
+I just remembered how it was just a dream, all of this, and I remember a version of me who was just dreaming.
+So I can both have the skills to do something and the dream for using the skills at the same time right now, unlike before when the only things I have are the dreams.
+I used to collect portable softwares because I did not have the skills to build them, having a collection puts me at eas because I have something I can take everywhere.
+But now I cannot bring myself to need those portable softwares anymore since I can just make anything I wanted, and instead of looking for programs that do something cool and be portable, I am more focused on solving problems that I can deal with.
+So I want to take a moment and open something and talk to my younger self, let's say we have met and...
+He's in his room probably writing on his journal and dreaming and I enter his room as this older, uniform-wearing person who has every answer.
+
+Future:
+Hello there. I'm so glad to see you're doing well. Glad to see that you're living.
+We haven't met, I can assure you. But I know you. After all, I'm your future self.
+I just came to look back and see how you're doing. I have been thinking about you.
+You know, I can understand you. Dreaming about making a world. About making your own programs, about how you wish to have control of the operating system and customize it easily.
+And that fighting game. Oh, I can understand you well. I dreamed of it, you dreamed of it. Of somehow managing to make a world where you can fight and have fun.
+Well, there's a lot of thing going on, but a summary is that it came true. I learned how to program.
+How do you program?
+Well, it's like talking to a computer by writing code and you need a translator that tells it what to do.
+Since I'm making games, my translator is a game engine. I need to speak in the translator's only language so it can tell the computer what I want it to do, and there's a lot of things you can say.
+You can say, make a bad game, without intending to. There's a best way to say it.
+Tell me this. What would you feel if I say you're handsome? And what would you feel if I say that you're my friend? The second one feels nicer because it doesn't care about your appearance.
+The computer is like that. It may not be alive, but it can hear one thing and do another. If you tell it, "Fill the world with people", and you made basic people, who doesn't know how to behave, the entire world will be slow and full.
+But if you teach the people how to avoid stepping on one another, how to stay focused on their adventures, and how to sleep because that is important, you will have a cool, big, orderly world. And what do you need to do to make all of that? Speak in code. Sometimes hard to understand, confusing code, where you mispronounce a thing, the computer gets it wrong, and you have to speak it again.
+Sometimes what you said can be missed because you're writing them, not saying them. It's hard to find a problem when you think you know the problem, when in fact, it is a missing letter, or a misplaced letter.
+See? Programming is like our braille for blind people like us. But the computer is reading, and you are telling it what to do. Mistype one dot and you have to look for that.
+Thankfully, my translator, the game making engine can find common errors. But not all errors are common errors.
+Ah, but what am I talking about? I'm explaining things that you will not even have to worry about right now.
+I just came back because I remembered you. I remembered when you dreamed. I remembered that those dreams came true today, and I want to come back and say to you that see? Not impossible. They're real here, somewhere.
+I just want to reassure you that your dreams are real and you did not do anything wrong in dreaming about them. That just means work for me to do, and I love work! Especially when they can make dreams come true.
+Did you know that I have a group chat for players now? I talk to players of our game. My game. Incredible, right? I felt nervous at first but I got used to it.
+You're probably looking at me thinking that I'm this grand wizard or something who solved all the problems of the world. Well I'm telling you I'm not! I haven't figured out calculous and I love mathematics, someday I'll figure it out though.
+Well, I guess I just want to say this. We're not done yet. Ok? You're not done dreaming and I'm not done withh work. That's just how things are.
+You know, it's actually nice to have you admire me so much. That means you believe in me, right? That somewhere in this world, where players doubt and people can't believe, there's someone out there who does. And that someone is me! Or more accurately, you.
+It's an incredible experience. Past self, you may never know programming in your timeline right now, but you know how to believe and that's more than enough. You have something that I sometimes don't.
+You only see the dream and not the walls that you need to break. I learned to break walls, and as a consequence, I learned to see how much more walls are remaining. Sometimes it can be good, to see the distance from your idea to reality, and know the ways for getting there. But sometimes it can be a problem too.
+With you there, I feel like I can keep going because you don't see the walls, you only see the dream. So I guess we're not alone after all.
+Don't look at me like I'm some grand old wizard, but I know you won't stop doing that. I was just asking, maybe you would. But I know you won't, because I have something that you dream of.
+In that way, we're like a team, right? And I was just thinking about a theme system. You know, in those old nokia phones you used to have? Team and theme rhymes together. A team making a theme.
+Well, onward we go! Remember that it's not impossible. Goodbye!
+
+Past:
+Waaaaa! Did you see him? He's so cool! So cool! He can fix everything! He can look at a problem, type on his keyboard and that problem will go away!
+He's like a grand old wizard and his wand is his own hand! He told me to not call him a grand old wizard but I don't care! I will never never care! Ok? Ok!
+For me, he's the greatest and smartest grand wizard of them all! If he doesn't know the problem, he'll learn it! If he can't solve a problem, he'll solve it later! He's not like those old no good wizard who thinks they know everything when in fact learning doesn't end. It's because he doesn't know everything that makes him smart! Oooh I love how smart he is!
+I want to bother him! I want to talk to him! I want to ask him how this system works or that system works! I want him to tell me how the phone can instantly know what it's doing without me telling it to! How it can know what I want to write before I even finish the last letter! It's so coooool!
+I want him to tell me everything, but he told me I'm not ready yet. Hah! Who says I'm not ready? Him? Bleeeeeh! Nobody cares if I'm ready or not! I'll go understand them one day, you'll see! I'll understand them so much that even he will look at me and say wow!
+But... But... It's so complicated. Ugh! I can't even imagine how this crack breaker thing even works, I don't even know what I'm doing. But he has all of this figured out! I can hear it! I can see it!
+He's not excited about the problem anymore or scared because he has seen the problem for what it is. Iiiiih! He's so cool! Waaaaa!
+I want him to make me a window that will play nice sounds and put all these cool tools in one area, like my nokia phone but for windows! I want nokia apps on windows! Aaaaah, that would be cool! Calculator on a button! Clock on another button!
+Eheheheheh, I wouldn't mind having my phone inside a computer! So what if we're copying? It's their falt for being so cool we would want to copy them, plus they're out of date so they're not gonna be witnessed unless we copy them, right? Oh ho ho ho!
+And then I want him to make me an adventure world! An adventure world where I can run around and jump and sit down with many adventurers and scream and talk to the leader and go on adventures and kill monsters and learn magic and talk to the masters, ehehehehehe!
+I want them all! I want them all and he's gonna make it for me! He's gonna make it for me! I will tell him and he'll make it all for me! Ihihihihihi! Ahahahahahahahahahahah!
+

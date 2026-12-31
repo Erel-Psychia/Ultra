@@ -1,0 +1,27 @@
+I want to make a brain.
+I want my fighting game characters to be smarter by learning situational awareness and making sequences of decisions.
+My characters are just decision trees right now, but the world will keep growing, and I do not want to make a decision for every new thing I add.
+I did find a way to unify game objects under one system, and that resulted in a composed foundation for them.
+So, every game item has a force array. A sword has 4 slice, but an apple has 0. A hammer has 3 blunt, but a cube has 0.
+I could build expert intelligence with something I would like to call Nature Comparing and Responding Principle.
+If a character is suffering from a wound, search the world, inventory, or skills for objects with healing force, navigate to the object, and interact with it.
+Also, get all healing force carriers and choose the one with the lowest cost. If the character's intellect level is low or changes, then have a chance of choosing the less best option.
+Intelligence may also influence character awareness and short term memory. Instead of noticing more objects in the game world, they will notice less and their decisions are less informed as a result.
+Different characters may have action preferences that can change the likelyhood of certain plans. Characters will also have plan formers that would generate action plans depending on character personality. Plans can change or cancel.
+This feels like I am making intelligence illusion though. But I remember the enemy design in the game Doom. Maybe, intelligence is a wonderful illusion.
+
+I forgot to mention. Each force in my game is a floating point number that can mean 2 things.
+For example. In the life line, negative is slice and positive is heal. In the clear line, negative is dark and positive is light.
+So, characters can have a force tolerance for each line. If one force is acting up, find anything that will lessen it and make it manageable.
+Here is what they will do. Read the line, find something that can oppose the line, and apply it.
+Character plans can also be inside of an array, and the first item will be followed unless the character is very very distracted. Their plans will change when they notice a new event in the world.
+I do not want decision trees, I did my best to make an imaginary decision tree that came out of a foundation.
+There are so much number calculations in happening, so I also need a way to limit the number of planning. The goal is to put 50 characters in the battlefield and still have fast-paced action.
+This system it is scary to think about, but it is one of those things where you build once and solve a hundred problems.
+I can see this system transforming into a shared game library one day. Something like a fertile ground where I can plant my games and trust that they will grow well.
+For some reason, I like this feeling. I do not enjoy the thought of making decision trees or systems that will collapse under pressure.
+I remember. More than 15 years ago, back when programming was not even a concept in my mind, I am still playing with puzzles.
+I learned that if the floor and foundation of the structure is not stable, adding more on top of it will cause the entire structure to collapse. I do not like that happening to my puzzles, and I do not like that happening to my programs too.
+So, as much as possible, I made sure that my programs are standing on stable ground. Now that years have passed since I learned programming, I made myself a shared library that made starting games easier.
+Making menues can be done in a minute, because there is a menu system. Adding sounds and playing them back can be done easily, because there is a sound system. Adding game objects and trusting that they will not glitch is possible with a strong physics system.
+The table must stand on strong legs for the printer to sit on it, the printer must know what it wanted to write and must do it well with minimal guidance, and the resulting book must use easy to read ink so that it will be accessible for the readers.

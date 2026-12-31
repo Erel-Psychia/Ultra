@@ -1,0 +1,221 @@
+June 5, 2026.
+I am blind. I love fighting games, and I want to understand what makes a fighting game the way it is. The blind community could use a bit of fighting spirit.
+So, I made one. It is not enough to talk about it. We must know the history behind it.
+
+On the last month of year 2022, I made Wonderscape. The foundation became unstable, so I remade it from scratch right before 2023 came.
+Near the end of 2022 until the first half of year 2023, the second remaster of Wonderscape became great. It gained magic spells, and a lot of them. It came to a point where the foundation cannot hold what is on top of it.
+The game must be made from scratch again on the second half of year 2023. The third remaster focused on world building, but the fighting side was forgotten.
+2 years later, near the end of 2025, I worked on the fourth remaster. I am still working on it until now, year 2026.
+
+Why is the history important?
+After making the fourth remaster of Wonderscape, I promised myself that the combat should come before magic.
+Magic is good to have. There are countless spells that can be added, but a battle is not complete with hand to hand combat.
+What is left after mental stamina? Nothing but physical stamina.
+So, if the players can no longer have fun with magic spells, how can they have fun with what they have, if the system managing those things are not very good?
+The combat system must be better than the one found in the second remaster.
+
+On the second remaster.
+1, you can perform low, mid and high attacks.
+2, you can perform low, mid and high kicks.
+3, enemy blocks weaker attacks and dodges stronger attacks.
+4, attack power can be changed by adjusting commitment level.
+5, low commitment equals weak but fast attack, high commitment equals strong but slow attack.
+
+6, the stronger an attack, the more characters have to rest after performing them or being hit by them.
+7, stamina is reduced after every action.
+8, balance is reduced after every hit that is greater than natural defense.
+9, no balance equals fall, enough balance equals the ability to stand.
+10, sharp weapons like swords will cause wounds, and they constantly drain health until they artificially heal, because if the game is realistic, they would kill the character on one hit.
+11, magic drains mental stamina.
+12, attack temperature like fire ball and ice wave would drain mental power or slow characters down.
+
+On the fourth remaster.
+1, the first 11 items describing the second remaster, the last one needs refinement.
+2, enemies will randomly decide to move around, making the player have to follow them.
+3, better stats management for defense, speed, stamina, health and balance.
+4, grappling a character is now possible, and pushing characters away after a grapple is also possible.
+5, resting and dodging is a little bit longer, adding some extra rhythm to the fight.
+6, getting hit by attacks will now cancel any attacks in progress.
+
+Battle scene.
+Stand, draw swords, enter blocking stance.
+Block attacks from the enemy.
+Strike, enemy dodges.
+Block but cannot because the character is resting.
+Get hit and get a wound.
+Be scared.
+Dodge to avoid getting hit.
+Block with the swords and wait, then attack.
+Successful attack, wounding the enemy.
+Celebrate.
+Successful attacks, until the enemy counters out of nowhere.
+Dodge to avoid getting hit, then block.
+Attack, and the enemy attacks, canceling the action and getting hit.
+Dodge again, then block...
+---
+Victory.
+
+Something is missing. I must fix it.
+
+Future plans.
+1, add flow, so that the more a character fights, the more easier they attack, just like how the body is warming up and unlocking greater techniques.
+2, add leverage so that swinging the enemy around after a block is possible, using the enemy's momentum against them.
+3, add combos so that faster attacks can be performed in exchange for more stamina consumption and resting time.
+
+There are magic spells and the system is much better than the second remaster.
+
+On the second remaster.
+Press f4 to charge mental power.
+Choose a magic key.
+Channel on left or right hand.
+
+On the fourth remaster.
+Press r to charge mental power.
+Choose a magic key for left or right hand.
+Choose again until a spell is found.
+
+What makes it better is that every spell is square-shaped.
+How so?
+
+A character can have up to 4 elements. For example, earth, fire, water, wind.
+Inside the element are attack forms. There can be up to 4 of them. For example, ball, beam, blast, wave.
+If not attack forms, inside of the element, there might be purposes. For example, attack, defense, support, others.
+Inside those purposes, there could be the element forms, or another set of purposes.
+It is even possible for an element form to contain up to 4 optional actions. For example, normal ball, expanding ball, scattering ball, or bouncing ball.
+Casting spell is done by choosing a ritual from the root, into one of the four branches, into one of the four branches, into one of the four branches, and repeat, until the end of one branch is found.
+It is even possible for a character to have complete spells on the first 4 branches of the square.
+This allows a character to have potentially infinite number of spells.
+
+What a beautiful system. How proudly it stands over the second remaster. But something is clearly missing.
+Strike, block, dodge, move, strike, block, dodge, move.
+That is not enough to make a real battle. If the enemy is alive, they would want to do something else. than those 4 actions.
+Maybe they would do a horizontal attack, like the hook punch or an arcing sword attack.
+I can add that using an extra button with just enough time.
+If there are side attacks, there has to be side blocks, or at least, the dodge has to avoid side attacks since side blocks adds complexity.
+
+Why am I avoiding too much complexity?
+Unlike the second remaster that is only for computers, the fourth remaster is compatible with mobile devices.
+I must make all the controls fit in a rectangle screen. The controls should not be too few, but also not too much.
+
+Back to the main problem, the fighting is not complete.
+I know that I am missing something. When I ask myself what it is, I keep thinking the thought "My enemy would do something more."
+But what that something more is, I cannot clearly imagine.
+If I am in a fight, I know that I will definitely do something more than attack and block.
+Like suddenly dash back out of nowhere.
+I have not taught my opponents how to suddenly move. That is a useful idea.
+The side attacks are also useful, but there has to be an uppercut and overhand too, same for the swords.
+All 3 dimensions must be traveled by all weapons so that it would feel like a real battlefield.
+And all those controls must fit into the rectangle screen a phone.
+
+Next is ground fighting, where the fight will bring both people into the ground and they have to position themselves so that the other one will not escape.
+I have not played wrestling games, but it would be interesting to make one.
+
+I have read articles about the tekken game recently.
+It is actually the reason why I liked fighting games.
+It is the second fighting game I have played but the first to make me interested.
+The first fighting game I have played is called naruto ultimate ninja heroes for psp. I was still young when I played it, and could not perfectly imagine what I am hearing.
+I also do not know how they look like, but I understood what is going on, based on the sounds alone.
+
+1.
+Music stops, character screams, they drop and they stay still.
+Someone wins.
+
+2.
+Character's voice becomes louder, music changes, attack changes noise.
+Someone performed ultimate attack and changed stats temporarily.
+
+3.
+Press this button, metal sound plays, characters on the other side is hit.
+Weapon launching.
+
+4.
+Press another button, character screams like they are lifting up something.
+Chakra charge, but when I first heard it, it is battle charge for my mind.
+
+5.
+Press one more button, character makes a noise and something plays, like a wind rustling.
+Certainly a jump.
+
+6.
+Press the other button, there is a short wind and the character making noise, followed by a body getting hit.
+That is a punch.
+
+7.
+Press one button and hear a metal sound, changing the weapon used by the launcher.
+It is a weapon switch.
+
+When I heard of tekken 3, it was much faster and there are no chakra attacks, so I have more time to focus on what is going on.
+Hit, hit, hit.
+I did research and before I knew it, I learned so much about fighting.
+
+Then 2018 came. I learned programming. I want to make my ideas into playable games.
+I have to try many times before I could build a game that I can be proud of. It is not a fighting game. I have built other games and learned so much from the experience.
+Now, it is the year 2026. I have recently read tekken to see how it is doing.
+
+Tekken 8 has a heat system.
+Tekken 7 has a power crush system.
+Tekken 5 has a crush system.
+
+Why are they doing that?
+They think that fighting is composed of rules that you can just follow.
+They assign values on attacks and apply them on characters.
+They do not give the characters those values.
+
+An attack with knockback.
+An attack with very long stun.
+An attack that can ignore blocking.
+
+They turn attacks into sentences. Speak and it will be so.
+They are not treating attacks like words that can form a sentence. Speak properly, and it will be so.
+
+Copying tekken will not be satisfying, even though doing so honors the game that inspired me.
+Copying naruto will be possible, just because it has many weapons that can be used smartly.
+Naruto has chakra and health, but everything from losing balance to combos are too solid.
+Most fighting games use rules like that. They do not change. In real fighting, everything cannot stay the same.
+Everything can change and the best we can do is adjust to them. To find the changes, we must feel them.
+
+Lets not forget about street fighter and the meters for different attacks. They use meters and that is fine.
+But even so, they put attacks into boxes, and that is not fine. In real battles, you cannot press a button and your body will do something automatically.
+Everything must be guided by your decisions and not the rules of the game. You must fight for yourself, and not let the game fight for you.
+
+Most of what they do are not satisfying to follow.
+I have to go to a different road.
+The blind community has to know that there is another way to fight, and I want to experience that way too.
+
+Most fighting games build rules because it is relaxing to follow them.
+They use that method of solving to target a specific problem.
+My problem is that "I want a battle that feels like a battle".
+The problem of tekken and the likes is that they want a battle that feels like memorizing a list.
+But that is boring. What if the way to victory has multiple roads, and it is your challenge to find one that you can walk on?
+That is more fun, because that is more challenging. In your way, everything is constantly changing.
+The victory is not a total chance that you can obtain by following some rules. The victory, for me, is something you must seek.
+You cannot seek it by memorizing what happens when you press a button. You must watch the entire battle and the flows that happens in it.
+I don't also want to make my players memorize a hundred moves and their properties when they can just memorize a handful and control those handful in their own ways.
+Memorizing a hundred moves is not something that everyone can do.
+Memorizing the flow is easy, and picking up a fighting game that relies on flow is easy.
+Fighting should be flexible. One character can be used differently by two players.
+Underestimating becomes real, and that is what I want.
+I want a real battlefield that would make players feel "Oh, wow, I can't believe I lost" or "Oh, take that, I won against the odds."
+That is more important than the number of things one can memorize, because memory does not matter if there is no wisdom to use it properly.
+
+Now, to control the flow. The flow must have a container to make it somewhat predictable.
+It is why rivers has streams. The players must know where the river of the battle is going, and walls are good for containing it.
+It is important to not fight by only following some rules, but that does not mean that there are no more rules left.
+
+The things I can do to improve Wonderscape further.
+Canceling button.
+Everything would change if the enemy decides to suddenly do nothing in the middle of something.
+That alone would cause an earthquake in the entire battle arena!
+How exciting.
+Suddenly, you can't 100 percent trust what they are going to do anymore.
+But we need more than a simple cancel button.
+A tackle button.
+In a pure physical fight, this will be useful.
+In fact, it looks so easy in my mind, I can do it in real life if I really wanted.
+Just push somebody, even without a grapple. It is possible, so this needs to happen in Wonderscape too.
+Did I forget about the eyes? I should not have forgotten. Or the face. Or the head.
+So many body parts ready for hitting. So many ways to change the battle. So little controls to make them all fit.
+For now, at least. If I find something to change that, maybe I can make a solution. But that is for later.
+I must process this realization for now. Fighting on a tablet is so much easier than on a phone. But I have to make it accessible on the phone too.
+I want to ride on a car while fighting on the phone, because why not? One can dream, and one can make a way. And I will do my best to make sure that others can walk on that way too.
+

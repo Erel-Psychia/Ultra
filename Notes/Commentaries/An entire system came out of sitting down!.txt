@@ -1,0 +1,199 @@
+October 7, 2026.
+Hello. I made a translation system for my games yesterday, but before I describe it, I have a very big question.
+Is it strange to one day worry about how to properly make something, then sit down the next day, ask yourself how you would make it, answer questions by writing code, adjust lines until the compilation errors disappear, test the system, find areas where it broke and fix them, find the thing that made it complex, implement a few extra features, and suddenly realize that you have turned one of your worries into a dream?
+I mean, just a few months ago: "Oh, how I wish to have a translation system like that, it would be so nice to have a method of making it easy for non-english players to enjoy the games too." Recently: "Wait! How am I supposed to make it work? I discovered that language is not just simple translation, it can also act as a way of presenting the info in a fun way!" Then suddenly: "Oh! Wow, I really made something today, right? I thought it would be impossible and was just a dream of mine..."
+It's even more unusual because I just sat down and went "Hey, how are we going to build that? It will start with a key and end with a display, and the display should..."
+I feel like it should not be that easy, even though I have been programming for 8 years. No amount of years should make that easy, but it was easy, so it was unusual.
+Let me emphasize that before I made that translation system, I was so worried the day before, so hearing that system in the file explorer items list was just so "Wow!"
+But there's another moment that did not feel unusual for me.
+In old nokia phones, there is an installable screen reader called Talks and Zooms by Nuance. I took note of their features because I had old nokia phones before, and their features did not appear in later screen readers. One of those features are spelling speed.
+"I want spelling speed for my games, please!"
+""Oh so we need to temporarily make the speaking rate go to this temporary number so we need to make a variable to store the temporary number and switch to it accordingly then go back to the normal speaking rate once we are done spelling.""
+That one is acceptable! That one can be celebrated! But this one, while it made me happy, also felt unusual.
+"This language system needs a key, a value, and a way to translate, but the way to translate is complicated because it needed to differenciate between expressions..."
+"Wait, not to mention that I also need to transform my games into using this new translation system, the spelling speed was just one configuration item in a menu and one new system feature!"
+That one felt big so I never imagined myself to lift it.
+""Oh well then let's write an empty translator class and then add the entire thing we can imagine even though it has nothing then work on the entire thing piece by piece until we get a working prototype with no content before we input a language data in the system and if we discover errors we will trace back where it came from and fix that and if we...""
+But apparently I... could?
+So with no more delays here is the structure I came up with, a programmer friend gave me one right term so I suspect there are more right terms for what I'm using in their place.
+What I'm using in their place felt more natural so I can't stop myself from using them anyway.
+I want to know the right terms, but first, analyze my system first before introducing me to better terms.
+
+Every text you must read is not the final result, they are the result of a concept point.
+Saying hello is a concept point, saying that you have leveled up is a concept point, and reporting an error is a concept point.
+That concept point can be translated in 3 ways, more ways can be added if discovery would allow.
+Direct. Key > Value.
+For example: Greet > Hello.
+translate("key") returns Value.
+Context. Key > Value %1 %2...
+Example: Dialog1 > You have %1 health and %2 mana.
+Calling translate_context(key, 1000, 500) will format the text according to variables and returns You have 1000 health and 500 mana.
+Expression: Key > randomly_chosen_value.
+Example:
+Strings: {"Hi", "Hello", "Hey", "Yo", "Greetings"}.
+Function: random(1, 5).
+Calling translate_expression(key) would return one of the greetings.
+
+So not only can I directly translate, I can also translate along with variables and even randomize text, for example opening the same menu again will make you smile with a different text or maybe make you sad...
+But there's a secret fourth option that the system invisibly implemented! Direct context!
+Imagine this.
+Context: Announce weapons, %1.
+Outputs: On, off.
+Result: Announce weapons, on / off.
+Translations.
+Announce weapons, on: Wield with pride.
+Announce weapons, off: Wield with sorrow.
+
+I can start with a context type translation, and if the result of that translation is directly translated, it will produce different settings depending on the switch!
+
+Combining all the 3 translation types along with the fourth invisible one can make for interesting possibilities! A default english that remains the untranslated interface, and an ancient wizard english, a childish english, a sarcastic english, a cheerful english, a sad english, an academic english and so much more, all possible because of one translation system!
+And I started with "I wish I can make it accessible for more players."
+And it became "How will I make that?"
+And then it became "Let's make an empty translator."
+And then "Oh wow it's ready!"
+I realized something.
+What if one day, my translation system can become a personality system?
+Default may offer original sounds and text.
+Cheerful may change the music, sound and text.
+That is big, and it felt like I have to master subscripting for that.
+Big is fun!
+Wait, I don't need to learn subscripting, I just need the file to guide the code in what it must do.
+Or maybeb I do need subscripting so that a language can do more than just talk.
+Maybe one language has more reactions when you press a particular button.
+A cheerful reset button may play the sound of destroying progress and celebrating.
+A sad language may play rain, thunder, and sad music.
+Normal language files does not havev this information, but if the language file came with a performance code-
+Wait, the term performance code came out of nowhere.
+
+I got a list of suggestions for how to handle importing code into languages.
+I don't like these suggestions because if I learned anything about callbacks, it is that they cannot tell you what they are going to do, you must simply let them do what they want.
+And I can't exactly store functions in a file now, because what if the function only exists in a specific game?
+What if one game wants no reaction and another language in another game wants to summon real time spells and let the soundsd randomize for all the spells like how they do in the real game so that the progress will be a passive enemy?
+That will be fun, destroying your own progress!
+
+Let me see. We have keys and values for keys, we have strings that can be direct, contextual and expressive, the last one only happens if the string is an array.
+Oh interesting, maybe on launch the game can add keys to languages saying that the keys will contain functions instead, or maybe the game will make functions on keys and the language file will refer to those keys.
+
+Key > custom_reset_reaction.
+
+Now all my games can have the same concept and different responses and we have a fourth method of translating which is reaction.
+I may even be able to change the entire sound theme of the game by...
+No I actually can just change the sound storage to a different file and wow...
+The word translation doesn't feel right anymore here. Suggestions may not feel right because I did not own them.
+Let me see.
+Interface is too technical.
+Presentation reminds me too much of power point.
+I want the system name to be an emotional thing that will make me happy when I hear it.
+
+It begins with a key.
+
+Avatar?
+Avatar reminds me too much of in game appearance.
+
+Medium?
+That one sounds like a psychic sitting down to send messages from the spirit world.
+
+Interpreter?
+That sounds like a translator listening and talking to the phone.
+
+Performer?
+No thank you.
+
+Adventurer?
+That's a character class.
+
+Character?
+No, that's already a file name.
+
+Let's define the system, maybe a name can come out of the definition.
+From a concept point, reactions can arrive.
+
+Reactor?
+That sounds like a nuclear event.
+
+Actor?
+An actor who speaks, who changes variables into words, who expresses, who sometimes improvises, who ultimately becomes a part of the scene.
+Weirdly, that felt right in the strangest way possible.
+
+But actor feels misleading, I want the name to at least give the meaning back but also say that it is something more.
+
+Transliteration?
+No, thank you.
+
+Transformer. No.
+Transplayer.
+
+No thank you, that brings gender inequality for some reason.
+
+Tranceptor?
+No, that sounds too sci-fi.
+
+Communicator.
+That's also misleading.
+
+System, what name would you like to have?
+...
+...
+...
+
+Decoder.
+No, that's for data.
+
+Dialog.
+That's for npcs.
+
+Theme.
+
+You know, in my old nokia phones, there's this theme idea where the display and sounds can change if you choose a particular theme.
+Theme is misleading but probably in the best way possible, not like actor.
+Theme has this entire feel of custom everything.
+
+I could separate the 2 at least. Language and theme.
+Yes, translation is no more, language is much better. That tells you everything.
+Language and theme? Oh look at them, another feature set from nokia phones. I really love my nokia phones, and seeing those concepts transfer over was so much fun.
+At least they get to live on and I'm the one responsible...
+
+I'm at this point now really?
+It should be impossible to be here...
+
+So I can't believe I'm here right now programming a translation system, having learned of callbacks, of event management systems, of object handles (because I'm using angelscript) and more importantly, modularity. Separating things, and formming structures to organize them like trees so that searches won't take long, and ensuring that the program can handle edge cases, even now I still can't believe I'm here.
+I just remembered how it was just a dream, all of this, and I remember a version of me who was just dreaming.
+So I can both have the skills to do something and the dream for using the skills at the same time right now, unlike before when the only things I have is the dreams.
+I used to collect portable softwares because I did not have the skills to build them, having a collection puts me at eas because I have something I can take everywhere.
+But now I cannot bring myself to need those portable softwares anymore since I can just make anything I wanted, and instead of looking for programs that do something cool and be portable, I am more focused on solving problems that I can deal with.
+So I want to take a moment and open something and talk to my younger self, let's say we have met and...
+He's in his room probably writing on his journal and dreaming and I enter his room as this older, uniform-wearing person who has every answer.
+
+Hello there. I'm so glad to see you're doing well. Glad to see that you're living.
+We haven't met, I can assure you. But I know you. After all, I'm your future self.
+I just came to look back and see how you're doing. I have been thinking about you.
+You know, I can understand you. Dreaming about making a world. About making your own programs, about how you wish to have control of the operating system and customize it easily.
+And that fighting game. Oh, I can understand you well. I dreamed of it, you dreamed of it. Of somehow managing to make a world where you can fight and have fun.
+Well, there's a lot of thing going on, but a summary is that it came true. I learned how to program.
+How do you program?
+Well, it's like talking to a computer by writing code and you need a translator that tells it what to do.
+Since I'm making games, my translator is a game engine. I need to speak in the translator's only language so it can tell the computer what I want it to do, and there's a lot of things you can say.
+You can say, make a bad game, without intending to. There's a best way to say it.
+Tell me this. What would you feel if I say you're handsome? And what would you feel if I say that you're my friend? The second one feels nicer because it doesn't care about your appearance.
+The computer is like that. It may not be alive, but it can hear one thing and do another. If you tell it, "Fill the world with people", and you made basic people, who doesn't know how to behave, the entire world will be slow and full.
+But it teach the people how to avoid stepping on one another, how to stay focused on their adventures, and how to sleep because that is important, you will have a cool, big, orderly world. And what do you need to do to make all of that? Speak in code. Sometimes hard to understand, confusing code, where you mispronounce a thing, the computer gets it wrong, and you have to speak it again.
+Sometimes what you said can be missed because you're writing them, not saying them. It's hard to find a problem when you think you know the problem, when in fact, it is a missing letter, or a misplaced letter.
+See? Programming is like braille. But the computer is reading, and you are telling it what to do. Mistype one dot and you have to look for that.
+Thankfully, my translator, the game making engine can find common errors. But not all errors are common errors.
+Ah, but what am I talking about? I'm explaining things that you will not even have to worry about right now.
+I just came back because I remembered you. I remembered when you dreamed. I remembered that those dreams came true today, and I want to come back and say to you that see? Not impossible. They're real here, somewhere.
+I just want to reassure you that your dreams are real and you did not do anything wrong in dreaming about them. That just means work for me to do, and I love work! Especially when they can make dreams come true.
+Did you know that I have a group chat for players now? I talk to players of our game. My game. Incredible, right? I felt nervous at first but I got used to it.
+You're probably looking at me thinking that I'm this grand wizard or something who solved all the problems of the world. Well I'm telling you I'm not! I haven't figured out calculous and I love mathematics, someday I'll figure it out though.
+Well, I guess I just want to say this. We're not done yet. Ok? You're not done dreaming and I'm not done withh work. That's just how things are.
+You know, it's actually nice to have you admire me so much. That means you believe in me, right? That somewhere in this world, where players doubt and people can't believes, there's someone out there who does. And that someone is me! Or more accurately, you.
+It's an incredible experience. Past self, you may never know programming in your timeline right now, but you know how to believe and that's more than enough. You have something that I sometimes don't.
+You only see the dream and not the walls that you need to break. I learned to break walls, and as a consequence, I learned to see how much more walls are remaining. Sometimes it can be good, to see the distance from your idea to reality, and know the ways for getting there. But sometimes it can be a problem too.
+With you there, I feel like I can keep going because you don't see the walls, you only see the dream. So I guess we're not alone after all.
+Don't look at me like I'm some grand old wizard, but I know you won't stop doing that. I was just asking, maybe you would. But I know you won't, because I have something that you dream of.
+In that way, we're like a team, right? And I was just thinking about a theme system. You know, in those old nokia phones you used to have? Team and theme rhymes together. A team making a theme.
+Well, onward we go! Remember that it's not impossible. Goodbye!
+
+<Past self>
+(Heheheheh! Candy! No, candy is bad. Popcorn! Popcorn is good! Ooh, what about cars? Cars are nice! I wish I can play with cars. I wish I can make cars in my computer...)
+

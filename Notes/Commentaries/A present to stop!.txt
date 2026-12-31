@@ -1,0 +1,39 @@
+December 22, 2026.
+Dear Jacob.
+
+Hello! I hope you are doing well today. I know that I have not spoken to you for 14 days, which is interesting, considering that the fourth anniversary of Wonderscape was back in december 15 this year.
+Good news! Since the good news cannot be written in one paragraph, I opened my problem hunting log, and would like to summarize what I have done so far. I would have never imagined that I would accomplish as much as I did. So, here is the list.
+
+On december 9, I started on the city system. I was scared of it, because I could not come up with good names for my cities, then I realized that they did not have to be good at first try.
+I added adventure mode. Do you know how big that is? With that in the menu, the game stopped being a simple fighting game. It became ready for a real progression system, and I have been wanting to make a progression system since august this year!
+Did you know? Back in the second remaster of the game, I added adventure mode. It has nothing but a room, a door, and an empty field outside. I was not proud of it for long.
+Now, on the fourth remaster, adventure mode returns and it actually makes sense! There is a progression being planned, and it is being put to work. It felt like agood thing.
+On december 10, I got sick and could not come up with ideas. On december 11, I sat down, and somehow felt light. All I did was write my thoughts down until my mind became empty.
+Then, I fixed most of the broken things in the adventure mode! Not only that, but I even added the queue. Yes, the queue.
+In this queue, there will be a list of character signitures. Every character fighting will take a signiture from the queue, so the same character cannot fight twice. Finally! It was a difficult thing to imagine.
+Beginners will think it is easy. It is just an array of numbers! But for me, who has watched systems collapse with a single mistake, I felt like I was walking on a thin layer of ice. One wrong move and I go roling downhill.
+Where beginners would be happy, I would be careful. Sometimes, I would like to be a beginner again. I don't want the pressure of being good all the time.
+On december 13, I made a hard choice. It was a sad choice. I wish I did not have to make it, but I felt like it is the most right thing I could have ever done.
+I decided to stop.
+
+Before that day, I listened to an anime with 6 episodes. It is called Tekken: Bloodline. I listened to it for the fight sounds, and it gave me more than just fight sounds. It gave me fighting techniques.
+I felt ashamed of myself and humbled at the same time. Have you ever felt like you have been trying to draw something without knowing how exactly it looked like? That is how I felt in that moment.
+I have been trying to make a fighting game for the last 4 years, and never knew how to properly make one. That is the reason why I went to a dojo.
+Then, on december 12, I was in the mall. While walking there, I was thinking about a combo button. The kind of button where the character will perform a programmed sequence of attack. I imagined a yell, a whoosh, an impact, and a recovery time.
+I thought it was just 3 states with a time between transitions. I never once paused to listen to how those states would sound like, and once I did, I felt both excited and sad at the same time.
+Yes, I do not know what I am doing. I will not pretend to know any more than I already have. I will work until december 15, and then stop working. I will let the project sit for a while.
+There, having made that decision, I realized one more thing. This fighting game of mine had always been something to improved, not a game to be played. I never once spent time with it as a simple game. It must always be a project that needs improvement.
+
+So, on december 15, I did not wear a uniform. I did not ask for someone to bring me a candle. I did not celebrate with fireworks or even a cheer in the room.
+I sat down with the project, fixed a few more bugs I found, and played it. Then, I allowed my mind to leave it alone. I went somewhere else and gave the project space where it can be itself, not a project that needs improvement.
+
+For the next few days, I played with AI to make stories. I learned a few more things about myself while reading stories. I learned what stories made me happy, sad, scared, excited, or curious.
+And today, here I am. Writing to you, with christmas about to arrive, having discovered what I needed to find.
+I know that this message is too emotional for a message, but that is just how I work. I go away, I come back, and I spend the next few paragraphs sharing my adventures to the person I was saying hello to.
+
+So, that is what happened. Wonderscape will get some free space for christmas. As a consequence, which is a good consequence to have, I will give myself some free space too.
+No need to be a very good developer. I am just a man who loves stories until new year passes.
+Merry christmas, by the way. I do not know if you celebrate it, but even if you do not, I have a present for you. This message.
+I do not have a better present, so I shared what happened to me, hoping that you will have picked up something from it that you can keep with you for a very long time.
+
+Erel.

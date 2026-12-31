@@ -1,0 +1,52 @@
+Tornado chicken plans.
+
+1. Classifications.
+Orderly items are always still.
+Chaotic items can move.
+Characters are intelligent.
+
+2. Orderly items.
+Good plants or fruits that can increase speed.
+Bad plants or fruits that can decrease speed.
+Healing plants or fruits that can restore health.
+Toxic plants or fruits that can reduce health.
+Candies or cookies that provide points.
+Good candies or cookies that can heal over time.
+Bad candies or cookies that can poison over time.
+Pits that can kill.
+Walls that can trap and must be damaged to escape.
+Shields that can transform flying disks into plants, fruits, candies, or cookies.
+Treasure keys that can unlock extra orderly or chaotic items.
+
+3. Extra orderly items.
+Iron plants that provides immunity to lightning strikes.
+Aquatic plants that can increase the water present on the floor, decreasing speed and increasing damage taken from lightning strikes.
+Circles that leads to another world.
+Landmines that can hurt.
+Potion of second chances that can provide an extra life.
+
+4. Chaotic items.
+Flying disks that can hurt.
+Cars that can kill.
+Slides that can transport and kill.
+Motorbirds that can protect, transport, and kill.
+Feathers that can provide flight.
+
+5. Characters aside from chickens.
+Kids that loves playing with chickens.
+
+6. Other events.
+Lightning that can randomly strike and clear the entire map.
+The presence of water that can be increased by aquatic plants.
+The presence of wind that can increase while using feathers.
+
+7. After the game.
+Display the number of steps taken.
+Display the number of turns taken.
+Display the number of jumps taken.
+Display the nunmber of hits taken.
+Display the number of hits blocked.
+Display the number of hits blocked by the motorbird.
+Display the name and amount of every orderly or chaotic item picked up by the player chicken.
+Display every character encountered by the player chicken.
+Display every achievement obtained from the current game session.

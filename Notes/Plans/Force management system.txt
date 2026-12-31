@@ -1,0 +1,22 @@
+This is a documentation of the force management system used in the game Wonderscape. Please note that Wonderscape is a beta project, and the contents of this documentation is subject to change.
+
+In Wonderscape, every character, weapon, and projectile inherits the properties and abilities of an item. Each item is influenced by the force management system, which is made up of several components.
+1, the force name enumeration. While treated as numbers by the game, these names are used to identify existing force lines. The last name in this enumeration is always Unknown Force.
+2, the force line array. Inherited by all items, each element in the array is a floating point number known as a force line. The number 0 means no force, while a positive and negative number on a certain line corresponds to 2 different forces assigned to that line.
+3, force management rules. Each item has the ability to react to all forces. The forces must overcome the item's defense. Once overcame, the forces can influence the item's health and other properties. All forces will cease to work on an item once it is destroyed.
+
+Name of lines and their assigned forces.
+The following is a list of line names along with the forces on either side.
+1. The natural line. On the left side is blunt damage, used for decreasing the health of an item. On the right side is shielding, used to increase the defense of an item.
+2. The vitality line. On the left side is cutting damage, used to induce wounds on living creatures. On the right side is healing, used to recover the health of living creatures over time.
+3. The medical line. On the left side is poison, used for reducing health, speed, and other properties of organic items. On the right side is cure, used for restoring the health of organic items.
+4. The holding line. On the left side is gripping force, used to restrain an item. On the right side is pushing force, used to tilt an item off balance.
+5. The solid line. On the right side is earthen damage, effective when attacking soft items. On the left side is spatial damage, effective even against hard items.
+6. The thermal line. On the right side is flame damage, used to increase the temperature of an item. On the left side is frost damage, used to decrease the temperature of an item.
+7. The fluid line. On the right side is water, adding wetness to items. On the left side is wind, influencing accuracy and movement.
+8. The motion line. On the right side is sonic force, which is effective against auditory creatures. On the left side is halting force, which can be used for freezing an item in time.
+9. The compound line. On the right side is piercing damage, used by spears, whips, and other weapons that utilizes blunt force combined with velocity. On the left side is acid damage, used by chemicals designed to destroy even inorganic items.
+10. The vision line. On the right side is light, affecting sight and visibility. On the left side is darkness, consuming items and other forces.
+11. The charge line. On the right side is electric force, which is lightning or electromagnitism. On the left side is chemical force, used for creating neuclear reactions or plasma.
+12. The impact line. On the right side is explosive force, known for spreading accross multiple items on a single release and throwing everything away. On the left side is heavy force, able to strengthen effects of gravity on an item.
+13. The unknown line. Its purpose is to surpass the defenses of any item, as well as to identify the maximum size of the force line array.

@@ -1,0 +1,69 @@
+September 21, 2026.
+I can't stop thinking about an experiment I did in the past.
+
+I had a game called Wonderscape. It was normal, until I thought: Hey, what if someone else worked on it?
+I chose Hilsafarre. He was a character, and I chose him because of his story.
+
+There was a young man named Shim. He is a guild leader. He wanted to awaken his inner master. Adventurers are awakening theirs, and he was curious to find out what his inner master is like.
+Shim wanted a no nonsense inner master who is powerful, able to solve problems with force. Then came the celestial power, Hilsafarre.
+When Hilsafarre woke up, he was in Shim's body, observing everything. He sparred with another master and defeated the master effortlessly. When he looked at the adventurers and said: "These people are weak."
+Shim was kind. Hearing that comment made him sad. He even forced himself to not sleep for several days, because he was afraid that Hilsafarre will take control of his body while he is sleeping.
+Then, Hilsafarre managed to go to outer space and ate a star by absorbing its power. He was able to make himself a human body. Shim got scared, so he ran away. Hilsafarre was left alone.
+Hilsafarre wondered why Shim ran away. For him, Shim was strong enough to summon him, so there should be nothing to fear. He wondered why he is not happy, because if he is celestial power, seeing people run away should make him happy.
+Hilsafarre respected Shim's strength, but celestial power would not do that. He realized that he was not celestial power like he think. It took a while, but Hilsafarre managed to free himself from that title.
+Shim and Hilsafarre eventually talked and gradually came to an understanding. Hilsafarre has decided that he will not care about what others do as long as they know what they are doing. He has learned that people can choose their own way of living.
+Shim has learned that sometimes, he must face rough edges to become stronger, and being soft forever is stagnancy. That is the story of Hilsafarre.
+I chose him to work on my game because of his sarcasm. The no nonsense attitude became sarcasm. It is not kind, but at least not complete insults, and I want to know what he will say when he becomes the voice of the interface.
+It was amazing! Here is a translation of Wonderscape with multiple variations. Focus on Hilsafarre's variation.
+
+English variants for the game Wonderscape.
+
+Original.
+Hilsafarre.
+
+Wonderscape.
+Celestial Power.
+
+Game settings. View profiles, general battle settings, team battle settings, reset settings, return to main menu.
+What are you not happy with? Read grades, fighting adjustments, cooperation adjustments, wipe out your progress, go home.
+
+Profile for %n. Level %a, %b physical mastery, %c balance mastery, %d mental mastery, and %e magical mastery.
+The history of %n. %a bars, %b forging, %c pendulum, %d fortetude, %e mystic.
+
+%a easy victories, %b hard victories, %c perfect victories and %d standard victories.
+%a effortless celebrations, %b difficult celebrations, %c flawless celebrations, %d boring celebrations.
+
+General battle settings. Number of players %a, number of opponents %b, announce the magic branch chosen by the player when casting spells on / off, announce the names of defeated characters on / off, health progress sound on / off, announce weapon and spell names used by characters on / off, strong mode on / off, return to the previous menu.
+Fighting adjustments. %a friends, %b foes, noisy branches / quiet branches, confident resting / secret resting, hospital near / hospital far, public / private wielding, stars are shining / no stars, satisfied.
+
+Are you sure you want to reset? Yes, no.
+Do you love your progress? No, yes.
+
+Choose an action. Practice, battle, random battle, return to main menu.
+So? Train, fighting, fighting aimlessly, run.
+
+Victory, defeat, draw.
+Laugh, cry, interesting.
+
+Choose a sound. Health, stamina, magic, ally fall, enemy fall, ally defeated, enemy defeated, tracking beacon.
+Which melody? Green, brown, blue, fallen friend, fallen foe, resting friend, resting foe, sign.
+
+Choose character / opponent. Practice target, article, cheer, cookie, crystal, fatal, flower, forge, glory, glyph, light, mediator, order, replica, sage, silent, space, stone, traveler, trial, unknown character, shadow, servant.
+Friend / foe. Doll, philosopher, child, bread, shard, critical, mystery, blacksmith, pride, symbolism, sunrise, scribe, ruler, mimic, cultivator, belltell, adventure, cobble, gale, daylight, aimless, umbra, helper.
+
+Darkness, earth, energy, fire, frost, light, lightning, mental, nature, sound, space, time, water, wind, law.
+Emptiness, ground, life, heat, glacier, luminosity, thunder, magus, gift, melody, areal, temporal, liquid, gas, concept.
+
+Make clone, pebble cloud, sonic scream, target heal, temporary construct.
+Mimicry, stonefall, yell, recovery, momentary.
+
+Blessing of %n, curse of %n, call for %n.
+Provide %n, evil %n, secure %n.
+
+Shadow, leaf rain, pebble, plant rope, energy ball, energy wave, fire ball, fire wave, flame strings, true fire, ice shards, snow ball, ice block, ice wave, eye laser, palm laser, lightning bolt, thunder clap, lightning curses, true lightning, mental hold, mental throw, sonic scream, spatial blade, water spray, water blast, water wave, tidal blade, cold wind, wind blade, wind gust, declaration.
+Shader, autumn, smallstone, treehugger, kinetic sphere, kinetic push, heat sphere, heat push, heat chords, absolute heat, glacier fragments, glacial sphere, glacial square, glacial push, vision ray, hand ray, shocker, shocking, cursor, ultra shock, obsession, rejection, annoying yell, areal sword, liquid ray, liquid bomb, liquid push, oceanic sword, preserver gas, gas cutter, gas runner, orderly.
+
+Fist, leg, whip, arm, iron staff, iron pole, wooden staff, sword, french fries sword, red axe, pistol, wooden bow, adventure cannon.
+Puncher, kicker, striker, gripper, metalstick, metalspear, woodstick, cutter, potato blade, bloodspear, bullitin, archer, cannonizer.
+
+There is sarcasm. There is improper names. But why is his version so fun to play?

@@ -1,0 +1,81 @@
+November 11, 2026.
+Erel.
+
+All I want is to train myself, and hopefully others, to calculate matrices faster.
+Then again, this is just a game concept. It may not come true, and it does not have to. Another idea just came to me.
+While playing white cubes today, I wished that I could combine equal numbers again, combine 2 numbers if the first is the half or double of the second, combine numbers next to each other like 2 and 1, or combine numbers that is the product of the other number, like 3 and 9.
+It made me realize that I want a rules array that will validate numbers, and each rule can return true or false. If one rule was accepted, it will give the standard point for a successful combination.
+Something like this.
+
+funcdef bool valid_combination(const int first, const int second);
+
+bool combination_equal(const int first, const int second)
+{
+return first==second;
+}
+
+bool combination_parity(const int first, const int second)
+{
+return first%2==second%2;
+}
+
+bool combination_relative(const int first, const int second)
+{
+return (first-1==second)||(first+1==second);
+}
+
+bool combination_twice(const int first, const int second)
+{
+return (first*2==second)||(second*2==first);
+}
+
+bool combination_power(const int first, const int second)
+{
+return (first*first==second)||(second*second==first);
+}
+
+It is starting to feel like a number game, and the matrix is not needed. But it does not feel like an objective-based game, like the matrix concept does.
+Maybe, I can add goals as a mechanic. For example, break the current streak record, achieve a streak of 1, and so on.
+This calls for a flexible goal array, just like the flexible rules array.
+Before thinking about adding matrices, I first need to think of how the simple numbers can be exciting.
+I got a crazy idea. In random moments of the game, there is a very rare chance of obtaining the chaos bonus. Every number is valid except certain order numbers.
+To eliminate the problem of the rule not being on the first slot of the array, every other rule will be transfered to a reserve array and become invalid. When the chaos bonus ends, every rule will be braught back to the rules array.
+The number exception made me think of another rule, which is to avoid some numbers if possible. This should not happen often, and there is also a problem. This rule must be priority.
+This means I need to make a rule tree instead of a rules array, because high priority rules may not be just one rule.
+This then brings my mind to another idea, which is priority may increase or decrease. For example, the parity rule may take greater priority compared to the number exception rule.
+It is safe to say that the possibilities are endless.
+Here is what I have imagined. This is the normal behavior.
+first==second accept
+first%2==second%2 accept
+first-1==second||first+1==second accept
+first*2==second||second*2==first accept
+first*first==second||second*second==first accept
+All of the rules accepts what they can and does not reject anything. They are passive.
+Now, here is a possible active rule.
+first==second reject
+first%2==second%2 reject
+Wait a minute. This means that rules can be positive and negative.
+The reason why I want a rule tree is because the normal rules has a priority of 1, the negative rules has a priority of 2, and the powerful rules that can replace the negative has a priority of 3, then a negative rule may get a priority of 4.
+first%2==second%2 accept <priority 3>
+first==<forbidden>||second==<forbidden> reject <priority 2>
+first==second accept <priority 1>
+Or maybe priority 4 is just an illusion and is not really needed, since priority switching can achieve the same effect.
+Then in that case, I need a rule triangle.
+The true or false result does not need to change here, their place in the rule triangle will determine how cubes are handled. Rules on side 3 always overrides whatever is in side 2. Rules on side 2 rejects a combination whenever their conditions are satisfied. Rules on side 1 rewards the combinations satisfying their conditions.
+But this does bring me to an interesting experiment.
+first%2==second%2 accept: priority 3
+first==second reject: priority 2
+first*2==second||second*2==first accept: priority 1
+The player will get 2 points. The important thing to remember is never satisfy the rules on the second side.
+I can't believe how much a triangle of rules can make a game so much fun.
+Wait a minute. This brings me to another problem. I may need to color points now.
+Reddit has gold, silver and brons. Others has copper. I don't get why games use these 3 colors and not try new things.
+I also wondered if renaming points to something more wonderful can add a dose of liveliness to the game.
+The normal points will increase with every combination satisfied.
+The record points will increase the more records are broken.
+The streak points will increase as long as a streak is followed.
+The size points will increase the larger the maximum size becomes.
+The wrong and rejection points might also be measured because why not.
+Maybe renaming points should do. Adding names and colors could make everything more confusing.
+Who knew that tracking could be a good thing.
+

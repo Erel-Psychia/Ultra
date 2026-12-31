@@ -1,0 +1,107 @@
+Fire
+Ember
+Adds 2.0% → 5.3% fire damage
+Flamethrower
+Increase critical damage by 0% → 3.0%
+Inferno
+Reduce invasion attack cooldown by 0% → 3.0%
+Fire spin
+Increase damage by 0% → 0.5% each hit during the fight
+Immortal flame
+Increase experience gained from Cooking by 0% → 1.0%
+Overheat
+Increase accuracy rating by 0% → 8.0% and reduce armor by 0% → 1.0% each hit during the fight
+Blazing time
+Increase effect of consumable items by 0% → 2.0%
+Magma shield
+Increase total armor by 0% → 5.0%
+
+Dark
+Dark bite
+Adds 2.0% → 5.3% dark damage
+Deep nightmare
+Reduce opponent accuracy rating by 0.5% → 1.6% each hit during the fight
+Dark void
+Reduce Dungeon cooldown by 0% → 3.0%
+Dream eater
+Increase vampirism by 0% → 1.5%
+Demon eye
+Increase experience gained from Alchemy by 0% → 1.0%
+Madness
+Gives a 0% → 0.4% chance that the opponent will hit themselves during their turn
+6th sense
+Increase rewards gained in the Maze by 0% → 4.0%
+Doom bash
+Reduce opponent damage by 0% → 0.6% each hit during the fight
+
+Nature
+Leaf blade
+Adds 2.0% → 5.3% nature damage
+Bush ambush
+Give 10.0% → 20.0% chance to surprise opponent and perform critical damage on first hit during the fight
+Sport
+Reduce town building cost by 0% → 0.5%
+Ancient seed
+Increase critical rating by 0% → 3.0%
+Plant web
+Increase experience gained from Woodworking by 0% → 1.0%
+Jungle predator
+Give 0% → 0.6% chance to perform counter-attack while dodging opponent hit
+Swamp eye
+Reduce shop prices by 0% → 2.0%
+Acid spike
+Poison the opponent by 0% → 0.5% of his total health each hit during the fight
+
+Water
+Water wave
+Adds 2.0% → 5.3% water damage
+Splash
+Increase accuracy rating by 0.4% → 0.6% each hit during the fight
+Hydro trident
+Reduce Raid cooldown by 0% → 3.0%
+Bubble crash
+Increase vampirism effect of critical hits by 0% → 2.5%
+Aqua touch
+Increase experience gained from Tailoring by 0% → 1.0%
+Waterspout
+Recover 0% → 0.5% health each hit during the fight
+Burning water
+Reduce crafting time by 0% → 3.0%
+Waterfall
+Reduce opponent critical damage by 0% → 2.0% each hit during the fight
+
+Rock
+Rock throw
+Adds 2.0% → 5.3% rock damage
+Stone shell
+Increase armor by 2.5% → 3.3% each hit during the fight
+Rock lift
+Reduce town buildings time by 0% → 1.7%
+Earth power
+Increase health by 0% → 3.0%
+Power hammer
+Increase experience gained from Smithing by 0% → 1.0%
+Sand spike
+Give 0% → 2.5% chance to block damage from the incoming hit
+Forge hand
+Reduce workshop prices by 0% → 0.4%
+Quicksand
+Reduce opponent armor by 0% → 0.7% each hit during the fight
+
+Thunder
+Thunderbolt
+Adds 2.0% → 5.3% thunder damage
+Electro charges
+Each attack has 0.7% → 0.9% chance to paralyze the opponent
+Electro sky
+Reduce cooldown of fights against players by 0% → 3.0%
+High voltage
+Increase amount of thorns by 0% → 1.5%
+Hammer bolt
+Increase experience gained from Jewelry by 0% → 1.0%
+Fatality shock
+Increase damage by 0% → 0.3% when opponent below 0% → 40.0% health
+Magnetic wings
+Increase duration of consumable items by 0% → 3.5%
+Charge ball
+Increase damage by 0% → 0.4% when above 50% health. Reduce the damage by 0% → 0.6% otherwise

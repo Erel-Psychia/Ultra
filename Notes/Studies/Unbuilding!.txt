@@ -1,0 +1,18 @@
+July 12, 2026.
+How to make a realistic building using code!
+Just out of curiosity, to prepare myself for future games that would need realistic buildings, I want to answer this question now, so I do not have to ask it again.
+I am not an expert in physics or have experiences with virtual architecture, but I have been making games for a few years now. I can combine it with my existing knowledge and skills to come up with a solution.
+What do I currently know about buildings? The average building is a large square. After shaking, it bends when falling until it collapses into a flat pile of rubble.
+Now, how exactly does a building shake and collapse? If I make a pile of square pieces, taking away the bottom piece will make everything else fall over. But a real building is much stronger.
+A tree will begin strong, and sway along the winds. One day, the tree will bend one way, until gravity takes over until it falls. But a building is more powerful.
+A table will begin by falling on one side and ending as a sideways position. But even so, a building is still more powerful.
+If a building is the combination of a table, a tree, and a pile of squares, it can fall by any of the ways mentioned above. Now, I must figure out how to write this realization in code.
+While I know how to add walls with health, I don't know how to make a realistic collapse with it. If I cannot do that with walls, I cannot do that with buildings, so I must learn how todo that with walls first.
+An  idea just came to mind. I can do collision checks against 2 objects. I have also learned how to calculate force differences between colliding objects. What is left now is to add coordinate checks on top.
+In most of my games, every object has health and defense. Those variables will be important. For an attack to damage a target, its power must overcome the target's defense. This is true for everything, including walls.
+or an object colliding with a healthy wall, I take the coordinates and size of the colliding object, and split the wall from that point. The wall will now have 3 parts.
+The first and second parts, called the protected, will have the same health as the wall that was before them. Meanwhile the third part, called the aflicted, is the part of the wall where the object collided. That aflicted would have lesser health than the protected, depending on how strong the collision was.
+Once the aflicted part of the wall is completely destroyed, I can take the coordinate and size of the colliding object to do 2 things. First, form a crack in the shape of the colliding object. 2, make some rubbles right under where the object collided.
+The crack formed by the colliding object is temporary. It will act as the transitioning stage between a broken wall and a destroyed wall. This process will repeat over and over, but not because of objects colliding with the wall. While that can still happen, the main reason for the wall's collapse is the wall attacking itself.
+Every crack on a wall causes the protected parts of the wall to take damage and create aflicted parts, which will create more cracks. Soon, the wall will reach a part when it is more rubble than it is a wall. The system will then classify it as a ruined wall, where the collapsing process can continue until the object is small enough to be deleted.
+That is very simple but very good! While this concept is still in its early stages, I can use it as an experiment to see how realistic it looks on the screen! At least my thinking lead to something very useful!

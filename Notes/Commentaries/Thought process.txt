@@ -1,0 +1,76 @@
+Welcome to journal of today. I am going to write my thoughts. I have no specific topic. I want to write everything that comes to mind.
+The last time I did that, I made a document that is full of random things. I love reading it, because it shows me just how random I can be. And I can know more about myself by reading about those random things.
+Because it is full of my thoughts about different things. They are uncontrolled and unfiltered, and I want to do that again. I will start by writing about the most noisey thoughts in my head until I run out of ideas.
+So I am a game developer. Specifically, audio game developer. I make games for the blind, because I am blind myself, and I want to give them entertaining things to play with.
+I made 2 games. Amazing! It feels like yesterday when I was just dreaming about making at least one game, and now, I have 2. Yea!
+So the first game is the tornado chicken. It is an endless runner. You are a chicken that must survive in a place full of flying disks, kids that loves to pick you up, and vehicles that can run over you and kill you immediately.
+There are also good and bad items in the game, including pits and walls. There is also an occasional lightning strike that will clear the entire map, making sure that the game runs smoothly and keeping things interesting at the same time.
+We game developers often worry about our games consuming a lot of memory. So, we tend to occasionally clean the memory up. I ended up cleaning it using destruction in the game, so it has 2 effects. Making the player have to avoid a lightning strike, and maintaining the performance of the game. Yea!
+Now, my second game is wheels of prio, a car racing game. It is actually my third attempt at a racing game, and the first 2 games failed. But I learned from them!
+In fact, the first version of wheels of prio was made in just one hour! Imagine making cars in one hour now, when on my first try, it took me a few days!
+This happened because I know what to write, I know how cars are written in code and I know how to make sure that they are working correctly. This reminds me that progress is possible as long as I keep working. Yahoo!
+I worked on the game, rying features and removing what does not work. And now, those 2 games are available for the public! The journey is not over yet. There is one thing I must constantly do. Update!
+I know that updates for my games are important, but ever since something happened to me, I began to prioritize updates more. This is what happened to me.
+There are some people who found problems in wheels of prio when it got released. They did not just report it, they openly expressed anger. They expect me to learn from my prior mistakes as a developer.
+Now, I know that I am not perfect, and I know that they have a point, but it just hurts to know that I disappointed them. The very people I am making games for did not feel happy at what I made.
+Well, no matter. It's all over, and the best thing I can do is make sure that it never happens again. Which is why my mind is sometimes not resting as long as there are things to update.
+I remember a day when I planned so hard on what to do, I ended up using all my brain power. I tried to write a plan for what I will do next and what came out was something like this: Screen system, update the system, fix the problems of the system, system, system, system, system, sy...
+This is what happens when the brain cannot think and you are trying to force it. It ends up not thinking until the only things it can think about is: Nanananananananananan...
+Well, no matter. It happened now, and it stays in the past. The only thing I can do is to make sure it does not happen again.
+Do I blaim the people who got angry at me? No. I only blaim what I do, I am responsible for what happens to me, and if I overthink, what happens after that is the consequence I have created.
+With the background of my thoughts written, let's move on to the actual thoughts. Another problem.
+When I win the race, the game thinks I have lost. I won 2 times and it told me that I have lost the race! This is a major problem! I can just imagine the people saying hey you are a bad developer who does not test the game before release and just adds new features without thinking about problems.
+Now I know this is not true, I am not a bad developer and I am not perfect either, but the updates came out anad there is nothing I can do about that.
+Besides, that is just one problem. I fixed other problems like the winning conditions being messy, the new screen modes being crazy, and even added a new feature that allows the menues to side scroll if you want it to.
+So there are more fixes and features than just a single problem about winning the game. I can count my blessings, but still, the problem does not go away. The only thing I can do to make that problem go away is to update!
+But I cannot update, I do not have the code with me. Then I will just write some code right now and hope that it fixes the problem after I try it! Only problem is I do not know the variable names that I needed to use.
+So in programming, we have variables that stores data. For example, a player's name is a variable. The number of cars is a variable, and the number of cars ahead of the player in a race is also a variable.
+Let's try this. If total_cars==difficulty*5 then race won, else race lost.
+No, never mind. It is not working, and I should not write without my code as a reference. I will think more about this when I have time. For now, let's move on to another topic of thought.
+Wonderscape, my to be third game. It was written 3 years ago, long before my first endless runner game and my second racing game is made. But why is it not finished yet? Why was it not my first game, like it is supposed to be?
+As my mom have told me, I do not have a solid plan for Wonderscape. All I know is, Wonderscape is going to be a tournament game where you can fight people.
+The problem with that is, I have many plans for fighting and I do not know which to work on first. Melee weapons, ranged weapons, magical abilities, environmental effects, progressive system, and more.
+I wanted to do a lot in just a short amount of time, but I ended up not finishing them. I think this is my third attempt at making wonderscape. Third attempt!
+I should have given up on that game after the second attempt. Maybe now is not the right time to work on it. Maybe wonderscape is not even meant to be finished.
+But I changed my mind. All thanks to a beta tester who still loves it even today, I got reminded that my game deserves to be made, and I can keep working on it. Thank you, you know who you are! Wonderscape will not die because of you.
+So what should I do for wonderscape? The characters can now punch, change the height of their attacks, and they now have basic stats like health and balance. There is more to add, but let's focus on simple things for now.
+When a character's balance hits 0, they fall down. Now, there is still no way to stand up again, but I will make that way.
+In my opinion, the character falls down too quickly, so I have to find a way to slow the fall. This may take a while, but I am not giving up on it, for the sake of all who still believes in Wonderscape!
+I think after I update wheels of prio to make it good enough, so good that I will not believe it, wonderscape will follow. But who knows, maybe other games will be made along the way. I am certainly open to those ideas.
+Like a game where you can navigate a maze that allows you to go anywhere. Oh, my friend actually has a dream about a maze like that. I want to make something like that.
+A place where all 4 directions has a door that can lead you to either a good or bad place. Well, I want that game to be a relaxing game. A game where you can just pick a door and see what happens.
+No big enemies to worry about, just relaxing random things to keep you happy, to keep you guessing, to keep your spirits lifted. If there will be enemies, they will be non-threatening.
+I need a balance between relaxing and challenging. If a player just wants to go around, that's ok. If they want a treasure, then look for them. If they want to be defeating enemies, sure.
+The maze game sounds like a relaxing fun game that I can just run. I can put a large river in the maze and I can just listen to it while doing something, anything.
+Or what about a game with dices? Rolling dices has always been associated with randomness, but what if it's not? What if rolling dices can be a form of magic? What is rolling a dice is not turn based? That sounds like an idea worth exploring.
+I had a dream that rolling a dicec can make a clothing fall on the ground. I also imagined a story about a wizard melting an ice castle just by rolling dices. And a couple more ideas.
+And the idea that I am most excited about. Billiards! I listened to a story about a young man without hands who plays billiards with his feet! If he can do it without hands, I can do it without eyes too, and I can help other blind people do the same thing!
+I just needed to gain a real life expeerience on playing billiards, then translate my experience into sounds that will help blind people feel like they are masters of putting balls into pockets!
+Billiards are known by several names, including pool or pocket billiards. It is played on a rectangular table with 3 pockets on 2 either side. That reminds me of a full braille sell!
+The objective is to use a stick to strike the 8 ball and make other balls fall into the pocket. The other balls you will strike depends on your target, either the solid or, the strikes?
+I forgot what they are, but yes, you must make balls go into the pockets without making the 8 ball fall. Yea!
+I want to know the secret of billiards and play it without sight! If someone without hands can do it, I can do it without eyes too! Nobody will stop me from believing, not even me!
+What else? Let's see. I had a conversation with some programmers about making balls move in a billiard game. We ended up talking about physics and I have decided that physics is too complex.
+I will just stick to the physics system I have ceated. It is not complex, I can understand it, and best of all, I made it! Muwahahaha.
+I want to make a system where everything can interact with each other. Where anything can be anything. Humans can become water bottles, and water bottles can become cities full of creatures and items. But that is for the far away future.
+The far away future is a future where I imagine all my dreams coming true. his includes, but not limited to, me shopping without being afraid of prices, me making games that I can use to earn money, me becoming a much better person, and me being successful in life.
+Being success in life means that I can do whatever I want without making other people suffer. Suffering is not good. Suffering is the worse part of life.
+The worse part of life is knowing that you can do nothing to change it. Not doing anything is a waste of precious time. To stop wasting time, stop doing nothing, because doing nothing is a waste of precious time.
+Time is a river that high authority can control. To do this, press the interface key in wonderscape's game area and find the existence known as time. After finding the existence known as time, you can change it's speed propperty and it will affect the whole world! Yum!
+The whole world includes, but not limited to, the various existences that we can both observe and understand. Wait a second, a minute, an hour, a day, a month, a year, a decade and forever.
+Wait a second, a minute, an hour, a day, a month, a year, a decade and forever. Wait a second, a minute, an hour, a day, a month, a year, a decade and forever.
+I love the year. The year is composed of more than 360 days full of adventure and love. This includes letting my mind think about a lot of things while I write whatever comes to mind.
+The mind is a tablet full of thoughts and dreams. The mind is a tablet that can be changed with high authority. To do this, press the interfae key in wonderscape and find your target.
+After finding your target, open their properties and find the one called mind. Warning! Opening the mind of someone is forbidden because it will create confusion between the user and the target.
+For example, you will obtain their memories without meaning to and you may lose sight of who you are. Hehehehehe! Hehehehehehehe!
+Who am I? I do not need to make wonderscape and to open my mind o ask this question. Since some time ago, I have been asking myself this question. Before I became a programmer, I think I was the happiest person I ever knew in my entire life!
+I then learned school. I then learned programming. I then learned how to update my games. The more I learn, the less happy I become. I wonder why that is?
+Well, I think I found my happiness back. I just have to keep in mind that there are more things in the world I have not explored. As long as I know that the world is larger than I think it is, I will always be motivated to keep exploring the massive wonderful universe! Hehehehehe!
+I want to go home. I am not home right now. After I go home, I can either go to sleep or update my projects. Going to sleep sounds nice but of course it is impossible.
+Why? It is noisey. No one is quiet back home but that is ok. It is better to be nosey than to be alone.
+Being alone is the worse. Being alone can make you forget that you are a human being, and you will start acting like a computer. I acted like a computer before.
+At first, it was fun. I cannot feel emotions and no one can hurt me. But that means I will not feel happiness either, and that is not fun.
+I want to have fun. I want to spend a day playing around and enjoying life, but as long as there are updates that needs my attention, it is impossible to enjoy life and have a lot of fun.
+Updates are important and must not be left alone. Leaving updates alone will cause people to hate me for being a bad developer, and that is not good. Being a bad developer means telling the world that I cannot make my dream come true, that I cannot bring happiness to the d  people like myself
+Oh, I have an idea. Now I will not update. I will just listen to music and have a lot of fun!
+

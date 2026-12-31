@@ -1,0 +1,47 @@
+July 6, 2026.
+List of recent changes to Wonderscape.
+
+1. Improved character intelligence.
+Characters can now switch between several plans depending on their situation. The possible plans are listed below.
+Patience. Wait for the target to make a move. Higher level characters are more patient.
+Follow. Calculate the distance between character and target. Then, travel along the axis or line where distance is shorter, before traveling to the remaining axis or line. If a character bumps against anyone, they will switch to the alternative follow plan.
+Alternative follow. Calculate the distance between character and target, then travel along the axis or line with the longer distance, before traveling to the remaining axis or line. Bumping against someone will make the character switch back to the original follow plan.
+Attack. The character will attack the target.
+Full attack. The character will use full commitment and power on every attack. More likely to happen when the character is losing health.
+Retreat. The character will quietly walk backwards. Rarely happens during a fight, and less rare to happen after a character dodges an incoming attack.
+Full retreat. The character will run backwards. Chosen when the character is losing health.
+
+2. Improved spellbook.
+Several improvements has been made to the magic system, allowing it to hold more spells, each one having different parameters and methods of casting. Here is the list of improvements.
+2.1. Player experience.
+Attempting to cast a spell while playing as a non-magical character will warn the player that the said character has no spellbook.
+Attempting to cast a spell while not charging mana will also warn the player.
+2.2. New mechanics.
+Every page in the spellbook is categorized based on what it holds. The categories are the following.
+Magic branch. This page may contain up to 4 magic branches or spells. The main page of the spellbook is often always a magic branch, unless the character can only do a single spell.
+Normal spell. This spell does not require the player to specify a casting method.
+Directional spell. The player is required to choose a direction. Left, up, right, or down.
+Wielded spell. This spell will ask the player to choose a method of casting. The options are left hand, right hand, both hands, or autocast.
+2.4. Casting wielded spells.
+The chosen hands must be empty for the spell to be wielded using them. The spell can only be used once per hand.
+Alternatively, if the hands are full with equipments, autocast will allow the player to use their character's mind to cast the spell.
+Unlike casting with the hands, autocast can use the spell multiple times. The downside is that the spell will have less power compared to when used with a hand.
+Note: The more mental power is used, the more powerful the spell, and the more times it can repeat when autocast is chosen.
+2.4. Spell casting explained.
+One of the characters, Cookie, holds the record for having the greatest number of spells. A good example to help understand this new magic system.
+First, press c to enter special mode, where magic can be used. Then, charge mental power by pressing r.
+Press a, w, d, s, or the arrow keys to choose a page from the spellbook. Each page can be accessed by choosing their corresponding direction. If the chosen direction has no page assigned, casting will fail.
+Cookie has 2 magic branches and 1 spell. The branches are fire, and lightning, while the spell is call for shadow. Fire is on the west side, lightning is on the north, and call for shadow is on the south.
+Once a magic branch is chosen, choose another direction by pressing a, w, d, s, or the arrow keys. This will find another magic branch or spell from the spellbook. If the chosen direction has nothing assigned, casting will fail.
+On cookie's fire branch, fire ball is on the west, fire wave is on the north, and true fire is on the east. They are all wielded spells.
+On the lightning branch, lightning bolt is on the west, while true lightning is on the north. They are wielded spells.
+Since call for shadow is a direct spell, it will not ask the player for further directions and cast it instantly.
+To cast the fire ball using the left hand, choose the west direction 3 times, then press b to enter battle mode. Press a, w, or d to shoot the ball of fire.
+To cast fire wave using the right hand, choose west, then north, then east. Press b to enter battle mode, then press left, up, or right arrow to shoot the wave of fire.
+To autocast true lightning, choose the north direction 3 times.
+To summon the shadow, simply choose south once.
+
+2.5. Music and voice.
+The voice shared by all characters has gained new clips, used in different actions and situations.
+Each character also has gained their own music. Depending on who has the advantage, the game will play the song for the main player or opponent.
+That is all for now. More improvements will come soon!

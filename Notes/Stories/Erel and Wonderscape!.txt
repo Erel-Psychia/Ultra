@@ -1,0 +1,75 @@
+October 27, 2025.
+Tonight, I will let my sense of logic fade so I can search my soul. Sometimes, it is good to just search your soul to learn more about yourself.
+First, I will introduce myself because it looks cool. Call me Erel. I am a game developer. I have created games already.
+My dream is to create my dream game. It's an online world where blind players can feel like they can see through sounds and enjoy what they can't in real life, magic included. That's a grand goal, because I'm blind too.
+That might be an obstacle for me as a game dev. But it's also my motivation for working on my dream game, wonderscape. I know how it feels to dream of something, and not have the means to make it come true.
+So, I want to make a virtual worldwhere the blind people out there, so they can someday feel like their dreams are not that impossible. They only need to work hard for it.
+The name of my world is Wonderscape. I started building it back in 2023. Now, it's 2025. My 3 games are made quickly, but this is still not done.
+Considering that I'm working on a world, this is underestandable. I first started building the arena. I have always wanted to fight strong opponents and cast spells. The first versions of wonderscape lets me do that.
+They have bugs, but they're fun to play. My goal now is to rebuild Wonderscape from scratch. Take all the lessons I have learned within more than 2 years of game development, and use them in my new world system.
+Sadly, I am stuck. I don't want to repeat my old decisions that felt so childish and immature. I want to do better, but in the process, I ended up doing nothing.
+So, I want to take this night to forgive myself. To accept that all games take time to make. And why did I mention letting go of my sense of logic? I'm going to talk to my game. Yes, in my head, I'm going to talk to Wonderscape!
+
+Hello, Wonderscape. You may not know me, but I know you so much, I feel like I can write everything about you in a sheat of paper.
+{Wonderscape: Game-type existence}
+I think that's what you are. What am I to you? We have not met, because I was outside your world. You probably don't know who I am.
+{World Writer: Human-type existence}
+Well, that's what I plan to call myself eventually. If I will ever manage to make you. Oh, Wonderscape, if only you know how much time I have spent being stuck planning for your tomorrow.
+{Status: Decision paralysis}
+That's a good way to describe my condition. Hey, if decision paralysis is a condition, what are the other conditions will you have? I'm so curious. I want to see your menu, even though I haven't made it yet. Please?
+{Menu: Empty}
+Aww, can't even let me take a peak? Fine, then. I guess I'll have to fill out those empty menu items. Hey, speaking of items, what are they to you? I know what they are, but I want a clarification because it's cool.
+{Items: Interactable existences with actions and information.}
+Well, now that I'm talking to you, I feel like you're out there. Waiting to be written. Oh, how sorry I feel for not being your best developer. You deserve someone better than me.
+{Error.}
+Let's see what a system like you have to say to that.
+{World writer: Able to create, modify, or destroy the world. Has infinite authority over all existences.}
+Well, if I can't even make one decision for you, how will I be able to do that? How can a world writer fulfill his role if he can't even cure his decision paralysis?
+{Dice: A cube for deciding the course or outcome of an action. Usually found in games where randomness plays a vital factor.}
+Randomness, huh. You know, Wonderscape, the random function of the programming language you are composed of is everywhere. Sounds have random pitches so they will not sound the same, characters have random decisions so they will feel more alive.
+{Probability: Concept that controls the outcome of the future.}
+But I can't just make random decisions involving you. You are way more important. For me, you are not an outcome I want a one out of thousand chance of happening. Wonderscape, I want you to happen no matter what.
+{Hp: 187/???}
+Oh, right. Your last version was v0.1.8.7, wasn't it? That's your hp. Wow, you have been alive for so long, I can't believe I forgot about that.
+{Mp: 0/?}
+Are you calculating my mental power? Yeah, my mental power must be so low to forget about your over 720 days of existence.
+{You have learned the skill Basic mathematics.}
+That would be nice. If I can solve equations in the game and gain a skill, people will know that I can do what I can do. Oh, if I can make a mathematics game, then put that game inside of wonderscape along with the 3 games I made, that would make for a multi-pointed world.
+{Space>Dimension>World.}
+Ah, the skill tree. The concept tree. Everything. I think Wonderscape is just made of trees. We have a planet, with continents, with countries, cities, buildings. Yes, everything has a root with so many branches, each one ending with a leaf. Is that correct?
+{Leaf: Plant-type existence.}
+And then the skills are trees. Some items are trees too. Like a bag, with a wallet, with a folder, with some money. There is so much you can do with trees alone!
+{Root: Plant-type existence.}
+I wonder, aside from trees, are there other things I can take advantage of? I wish that there is something that can help me in many ways. Oh Wonderscape, how I long to speed up your development along.
+{Branch: Wood-type existence.}
+Wood is one of the coolest materials in my opinion. It can be used for building, starting fires, and more. If my motivation is fire, it needs more wood. Where can I find more wood, though?
+{Dice.}
+And we come back to this. I don't want to make random decisions, but Wonderscape is healthy enough. It might be able to withstand random decisions. Also, in my other 3 games, I made random decisions that turned out to be great!
+{Lightning strike probability: 1/1000000.}
+Like in my first game where items can spawn over, and over, and over. I wanted to find a way to clear them occasionally. When I reach the edge of the map, all sounds on the right will stop playing when I teleport back to the left. I want that to happen even without me being in the edge.
+{You have learned the skill Basic Space Handling.}
+Someone suggested a lightning strike that can be used to clear out the entire map. Why not add it? That idea turned from randomness to vital game mechanic. I like that!
+{You have learned the skill basic lightning summoner.}
+On the second game, I added a spirit world! In a game about racing!
+{You have learned the skill spirit world travel.}
+Then I removed it because it doesn't make any sense. Then I added a skill points system! And a chance for the car to explode after using it for a long time. Random choices, and the skill points system even came from a dream!
+{Skill points: 300000.}
+I was thinking of adding guns in that second game. It would be cool to have cars with guns mountain on them! Shoot, race, shoot, race.
+{You have learned the skill Basic Flame Summoner.}
+The last game. So much random decisions! Extra lives? Random! Pausing in the middle of a game? Random! A way to save your progress? That might be logical, but the decision was also random!
+{You have gained a new title: Random.}
+{Skills: Probability perception, probability adjustment.}
+Maybe wonderscape can benefit from some amount of randomness? I sure hope so. Oh Wonderscape, I hope I am not making the wrong decision. I hate wrong decisions.
+{Emotion hope has increased.}
+{Mp: 3/?}
+Why do I have mental power again? Is it because I remembered what I have to do? That's right. I have to keep working. And more importantly, I have to take a break.
+{Decision paralysis has been negated.}
+That is true, for now. I will work on game 4. Maybe, along the way, work on game 5. Then, maybe, when things are right, I will get back to you, Wonderscape. Please, do not give up on me.
+{Quest created: Create game 4.}
+{Quest created: Create game 5.}
+I think I have learned so much more tonight than I have for a while. Thank you, Wonderscape. You might just be a game for others, but in my strange illogical mind, you are an existence that has life and purpose.
+{You have learned the skill Basic Life Reading.}
+{You have learned the skill Basic Purpose Reading.}
+I think that's it. I will come back to work on something again. Something great. For now, I need to rest, and also party. Party first before rest. I need to take a break.
+{Quest created: Induce the status Happiness.}
+{Quest created: Induce the status Resting.}

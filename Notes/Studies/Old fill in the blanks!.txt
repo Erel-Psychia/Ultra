@@ -1,0 +1,17 @@
+August 2; 2026.
+My dream game, Wonderscape, has become very good. The hand to hand combat is stable and good. The magic system is stable and fun. The gravity and vilocity system still needs improvement, but already stable.
+It reached a point where nothing feels needed to add in the battle system, but that cannot be said for the other parts of the game. There is still much to work on.
+All I need to make right now is the progression system. The rest will follow after that. The progression system is at the center of the player experience, so it must come first.
+The victory counter is a good place to start. Since the game will count the number of times a character is defeated by the player, a count greater than 0 will unlock them. If a character is locked, it will not appear in the character selection menu.
+The player will not start the game with 0 characters. There will be a default roster. Using one of the characters from the default roster, the player must win city battles.
+In a city battle, the player will need to defeat 10 randomly chosen characters from the chosen city. The second last opponent is a special opponent, which depends on the character chosen by the player, while the last opponent is the champion of the current city.
+The game world is separated into 7 cities. Each city has its own set of characters and a champion. When a champion from the current city is defeated, the next city will be unlocked and rewards will be given.
+A function is needed to obtain the list of characters from a chosen city. Once made, the given list will allow random collection of characters from the chosen city. There must also be a function to obtain the special opponent of a character chosen by the player, and the champion of a chosen city.
+The player has the ability to make a team of characters, but it will not be available until the champion of the first city is defeated. Every defeated champion will unlock a slot on the team. After unlocking all team slots, the player will be able to fight with 7 characters.
+Different modes of battle will also be available after certain cities are unlocked. Possible modes are listed below.
+Timed battle, where one side must win before a timer runs out. Once the timer runs out, a random event will take place that will defeat all characters. This way, winning and losing will both be exciting.
+Army battle, where all the team slots of the player will be used to choose random characters to fight with and fight against. For example, if the player has 5 team slots, an army battle will choose 5 random allies and 5 random opponents, for a total of 10 characters on the battlefield.
+Mirror battle, where the player will fight against a recording of their past self's actions.
+And more.
+The progression system was easy on paper, but difficult to code. What is probable easy to write is an inventory system. It is easier to make a list of items that do something when picked up or used. It is even easier to build walls and vehicles. They at least rely on the already stable physics system. The only thing that the progression system needs is a list of characters and cities.
+The next goal after the progression system is to make an online system for multi-player battles. But again, that is a future problem. This one comes first.

@@ -1,0 +1,27 @@
+Plans for audio.
+In the ancient days of bgt, there was a program library called sound pool.
+It allows a programmer to manage the sounds of their games. Each sound has it's own location and settings that will control how it plays, unloads, reloads, and moves.
+But then came the day when bgt became abandoned. And so, nvgt was born.
+Nvgt seeks to continue the legacy that is left behind by bgt.
+Many have complained about the old libraries included in nvgt. The sound pool is no exception.
+I, having known about the limitations of sound pool, wanted to write my own version of it.
+It was not very hard. I have read the original sound pool several times and understood the principles being used to make it work.
+Nvgt also came with newer functions that made writing a new sound pool much easier.
+And so begins the legend of new sound pool. And it's name is... Audio.
+
+Plans.
+The sound is a person. They have a location and an environment.
+Each sound must know where it is located, and how much it moves each step.
+The sound manager is a building. It is the environment of every sound.
+The sound manager must know when to unload, reload, and reposition sound. No actions must be performed when it is not necessary.
+The sound carrier is a car full of sounds. All sounds play where the car is.
+The sound carrier must know how to define the size, length, height, location, and rotation of the sounds it will carry.
+The sound barriers are walls that block out large sounds from being audible inside the walls.
+Walls can be strong that sounds do not play, or weak that sound only fade out gently as the listener goes inside the wall.
+Here is an example. A car with a loud engine. The engine will weaken when the listener is inside the car. On certain places, the engine will be heard louder, and on others, it is almost inaudible.
+A sound effect will play with sounds. It can be anything from a simple echo to a complex chorus, and even a spinning sound.
+This works by taking the sounds and positioning them where they need to be, modifying their pitch and volume when needed.
+Making all the features in the list is hard. But I already have a sound pool of my own. I just needed to work more on it.
+I know that it is possible. And someday, I will play a game using this new sound pool. Then, I will share it with people.
+They will have a sound pool that they can have fun with. They can at least say goodbye to the old one. It is the teacher that has guided a student to a path of greater mastery.
+We will remember you, old sound pool. Thank you for what you have tought us...

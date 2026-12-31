@@ -1,0 +1,34 @@
+Equations.
+1. 3x^2 + 4
+2. (3x)^2 + 4
+3. 3(x^2 + 4)
+4. 3x + 4^2
+5. (x + 2)(x - 5)
+6. 2(x + 3^2)
+7. 2(x + 3)^2
+8. x^2 + 2x + 1
+9. (x + 2) / (x - 5)
+10. 4(2x - 3)^2 + 7
+
+Translations and instructions.
+1. 3 times x squared plus 4.
+First, multiply x by itself, that is the result. Then multiply the result by 3 and update the value. Then add 4 to the result.
+2. A package containing 3 times x, multiplied by itself, then add 4.
+First, multiply x by 3, that is the result. Then multiply the result by itself and update the value. Then add 4 to the result. 
+3. 3 times a package containing x multiplied by itself along with 4.
+First, multiply x by itself, then add 4, then multiply the result by 3.
+4. 3 times x plus 4 to the power of 2.
+Multiply x by 3 first, that is the result on the left side. Then multiply 4 by itself, that is the result on the right side. Finally, add the results on both sides together.
+5. A package of x plus 2, multiplied by a package of x minus 5.
+Treat the groups as their own term, so that the result of the group will be used in their place.
+6. 2 times a package of x plus 3 to the power of 2.
+Calculate the problem on the right side by multiplying 3 by itself. Then add the right side result to x to get a left side result. Finally, multiply the left side result by 2 to get the final answer.
+7. 2 times a package of x plus 3, multiplied by itself.
+Add 3 to x, multiply the result by 2, then multiply the result by itself.
+8. X multiplied by itself plus 2 times x plus 1.
+First, take the first x and multiply it by itself. Then, take the second x and multiply it by 2. Finally, add the result of first x, the result of second x, and 1 together.
+9. A package of x plus 2, divided by a package of x minus 5.
+Just like question 5, treat the group as one term and use their results to calculate.
+10. 4 times a package of 2 times x minus 3, multiplied by itself, plus 7.
+First, take x, multiply by 2, and remove 3. That is the left side result. Then, multiply the left side result by itself to get the right side result. Multiply the right side result by 4, before finally adding 7.
+

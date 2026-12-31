@@ -1,0 +1,45 @@
+Kind table.
+Existence type.
+0 unknown.
+1 wall.
+2 place.
+3 person.
+4 door.
+Floor types.
+Default wall, -1.
+Default floor, 0.
+Strength measurement.
+Millitool (mt).
+Strength recquired for doing basic tasks, such as pressing a button and moving small items.
+Good enough to tap someone.
+
+5 millitools.
+Strength recquired to open a plastic package.
+Good enough to give weaker people a taste of pain with a punch.
+
+Tool (t, 10 millitools each).
+Strength recquired to open a tightly-closed bottle.
+Good enough to give pain to weaker people with a punch.
+
+5 tools.
+Strength recquired to break equipments by pulling their parts hard enough.
+Good enough to give pain to stronger people with a punch.
+
+Kilotool (kt, 10 tools each).
+Strength recquired to push a heavy item. The heavier the item, the more strength is recquired.
+Good enough to injure weaker people with a punch.
+
+5 kilotools.
+Strength recquired to break equipments by punching them hard enough.
+Good enough to injure stronger people with a punch.
+
+Megatool(mt, 10 kilotools each).
+Strength recquired to jump high.
+Good enough to dent metal with a punch.
+
+5 megatools.
+Strenght recquired to break walls.
+Good enough to destroy concrete with a punch.
+
+Maximum amount of strength measurement reached.
+

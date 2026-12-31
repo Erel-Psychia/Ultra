@@ -1,0 +1,16 @@
+Personal question. How did I transform from "Oh, my form needs an if pressed method for buttons" into "Wo, don't celebrate early just a project worked in a laboratory"? I mean, logically, I know how, but I still can't believe it. That first quote felt like it happened an hour ago, now that I'm thinking about it.
+Me from one year ago will not handle the thought of learning something new, like Godot, a new programming language, or a new concept. Me today wants events, function callbacks, and data-driven systems! Is this mental development natural?
+If so, then why does it terrify me sometimes? I mean the growth, not the system. I feel like the person who made his first script and the person right now are incredibly different.
+I personally see myself as just a humble programmer. I am not like the great ones who can speak Technical like how I can with English. I see this more as a story rather than a system.
+Function callbacks? Cool. Let the button have free space, and that free space tells it what to do later on. The button is removable too, just like whatever you put in the free space!
+Events? Awesome. No need to visit the concert hall every day. Just listen to the television and wait for it to open!
+Data driven system? Great! The program is safer and more flexible that way. The data is not written in the program, so no one can see it, and you can update the data easily!
+Did I forget to mention that data trees are amazing? They make loop travel so much faster. Sometimes. That's why I like using them compared to data lists.
+So, this means I learned a lot, not through coding or reading articles, but by telling myself stories about the system and how they work together. That's how it felt like to me and it's completely normal, until I go to a forum for skilled programmers and suddenly understand what they are saying. And I can't help but to look back.
+How did I go over there...
+
+Why am I afraid of that? Because I realized that the phrase humble programmer will not survive the next handful of new concepts that I will eventually understand.
+I can't stay down to earth for that long. I can't pretend. But I also can't accept the truth since I can't speak Technical that much.
+Even so, I might get there one day. The wall is gone. The world is clear. And by that point, if I ever meet him again, the one who wrote his first script, I don't think we will completely agree.
+But I am gentle in nature and I value understanding, so I will probably sit down with him and talk. But it still does not feel the same. I am not a technical programmer.
+Maybe not yet? Will I ever be? I think so, someday.

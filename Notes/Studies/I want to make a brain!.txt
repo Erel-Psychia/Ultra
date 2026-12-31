@@ -1,0 +1,529 @@
+September 26, 2026.
+Hello! One of my dreams is to make a special thing I would like to call sequential intelligence!
+In my fighting game, characters do this.
+
+enum decisions
+{
+wait,
+attack,
+defend,
+magic,
+run,
+walk,
+dodge,
+stand
+unknown_decision
+}
+The last one is not used, just a limiter to signify that it's the end of the enumeration.
+
+int decision=random(wait, unknown_decision-1);
+And that, too. That is how characters think right now.
+The intelligence is an illusion. It is just a decision tree of mostly random decisions.
+Begin with waiting, walk or run towards the player, attack with randomly weak or strong attacks, more strong attacks when losing health, occasionally cast magic without stacking spells, more magic when health is lower, and when about to die, try to walk or run away. Oh, and while attacking, dodge or block incoming attacks, occasionally move around to force the player to follow, and on rare occasions, decide to run away before coming back to the player.
+Every decision is made of random chances. I call it aimless intelligence. You are smart because you are destroying the smartness of the player by being unpredictable.
+But true intelligence is being able to say this.
+
+Wait for the player because I know that they will find me anyway.
+Block attacks and charge magic power.
+Bless myself with all my mana.
+The player will try to attack me but fail because I am protected.
+Run away and do not attack often.
+When the player is tired, trap them and attack slowly, by that I mean attack without losing stamina or magic.
+And when the player is most likely feeling hopeless, I will defeat the player and dance.
+
+That is sequential intelligence! It is a decision made after considering the previous decision, while the first ever decision is made after considering the personality, environment, and opponent.
+Different characters should have different decision preferences. If everyone acts the same, it will be easy to win against everyone.
+There's just one problem stopping me from building that. I HAVE NO EXPERIENCE!
+
+How do you represent data points resembling those decisions? How do you generate those data points? How do you make a system that is stable enough?
+I am trying a different approach! I believe in my thinking skill. I believe in my adventurous spirit. I believe I can discover the solution to a problem when there are enough clues!
+Let's begin from the ground I have already walked on! The impulse-based aimless intelligence. Suppose we have a simple matter, no fighting, just a simple matter. We must make me come up with a system to solve the layers of this simple matter!
+Of course the first thing I will write is what happens when the creature wakes up.
+It is the first minute of decision making, the awareness starts gather in data and it starts to plan actions.
+This sounds like a foundational idea. There has to be a world recorder that exists in the creature managing world data, and an action decider based on the final recorded data.
+Based on human body knowledge, here is what I will do.
+sensery_channel food_distance=create_food_distance_calculator();
+sensery_channel hunger=create_hunger_statistic();
+sensery_channel stamina=create_stamina_statistic();
+sensery_channel bed_distance=create_bed_distance_calculator();
+Now here is what the world recorder does.
+situation_statement=hungry;
+situation_requirement=food;
+plan.insert(walk);
+
+Oh. I'm hinking like a programmer.
+This could work, but putting intelligence in conditional branches is not easy.
+I wish there's a way to teach the creature how to take care of itself.
+I'm not an expert in digital brains, but I feel like it's the only answer that will fit. Thinking in terms of brains is scary, because I don't know how to make one and I don't know how to handle one!
+But I might be able to extract one principle from the brain. The joy output! If the output of the decision is high, then remember that decision and make it more likely. Isn't that how brains work? Remember good, avoid bad?
+I can't imagine the strcuture yet, this is just speculation! I don't like that. I just want to make a brain already! My characters deserve a brain! It's so frustrating to know that something is needed without being able to make it.
+It's like knowing that electricity is beneficial, prefering that you install the wirings, and having no idea of how energy transfer and proper distribution works!
+Is it even possible to help me find a solution for a skellital brain structure? I refuse to believe otherwise! It is possible and I know it deep in my heart and mind. I have seen the impossible and I refuse to believe that a skellital brain is impossible!
+It's so easy to think with a brain and not easy to make a brain.
+Even the small variables we have right now feels like a big thing when I put them in code!
+How do I teach the creature that it should eat and it should eat next time?
+In basic perceptron, every input has weight and there's an activation height.
+Oh! Hold on, that sounds important.
+But then how do I move on from random to selective?
+
+random();
+record_decision_output;
+
+Really? It is like teaching a rain to be a river! The first decision is impulsive or given!
+Parents feed babies and babies learn that food is good. Babies don't end up in the wild teaching themselves that food is good.
+Oh! Parents! Oh no, I'm raising a digital brain!
+This is scary, but it makes ense. Maybe in my fighting game, I will make a baby brain and make it watch me fight, then I will put it in tests and it will learn.
+But how! Does it need to get awareness of every condition? Does it need to record my actions? Does it need to build a personality? Oh no!
+But I can fight with different personalities and build different brains recording those personalities! Oh no!
+Oh no! Oh nonononononononono!
+
+I scratched a very sensitive but important foundation!
+decision.favor;
+Yes, this is the thing. I think the outcome...
+
+Oh! Wait I think something happened just now.
+What if there is health and when it increases the last decision was good and when it decreases the last decision was bad!
+Health can be anything, the various sensery channels can provide a health total and when that increases then the last decision is good!
+But when that decreases the last decision is bad! Now slightly slightly increase the favor of good decisions and do the opposite on bad decisions.
+Oh ho ho ho ho ho ho ho ho ho ho!
+So the most basic form is  this.
+float decision=random;
+float[] decision_favors(total_decisions);
+float[] decision_consequences(total_decisions);
+Consequences are the values that increase or decrease well-being while favors are the biases that alters the likelyhood of decisions being chosen.
+That's functional in a vacuum, but it's not a vacuum, it's a living room with limited resources!
+So I somehow need a world to consequence collapse.
+Take EVERYTHING in the entire world and turn it into a decision consequence that will interact with the chosen decision.
+A sequence of action will then be collapsed in a chosen decision.
+Wait, but it's not a vacuum and we're not dealing with {decide, improve, decide again} loop.
+We're dealing with {comprehend the situation, make a list of plans to arrive at the solution, and repeat} loop.
+Aaaaah! Ok, I need to test what I can do in a 2-dimensional vacuum instead of jumping to the living room immediately!
+But how? The distance between those dimensions is large! It's so easy to make something isolated but combining it with another thing makes it fragile...
+Wait, what is the isolated brain doing in the vacuum anyway? Why does it need to improve?
+It's just a random decider with each decision having consequences and the decisions are gaining favors.
+No context, just numbers given importance, just watching a brain develop based on a non-situational set of numbers.
+Now it's beginning to learn how to think in a world! Waaaaa! My aimless intelligence was better than this!
+At least I can just scan for health, then distance, then more stats! It's a decision tree!
+But I'm tired of making decision trees! The larger the world becomes, the more I have to navigate that decision tree! I want out! I want the character to make up its own mind! I want to just worry about the world and not the people in it!
+Oh, look, we're trying to make a brain and we're discovering why I hate decision trees. That's... Free-flowing conversation?
+Oh but I really hate decision trees! I don't want to put layers of layers, I just want the character to learn by itself because layering the world is so hard! I wish I can teach them how to live in the world instead of me controlling their actions.
+Then I can just give them a healing spell and the general intelligence automatically knows that healing force is good because the general intelligence has learned that!
+But I can't even make a 1-dimensional brain with context, I can make 1-dimensional brains with no context.
+The distance is far but I can't give up! I just can't do it...
+
+So I am making a temperature creature.
+It has 2 directions. Colder and hotter.
+I think it needs some rules. It should not surpass a maximum value.
+It might even want to go along with the environmental value of temperature.
+This made me imagine another thing.
+
+The person has digital eyes. In the digital eyes, he will see player decisions. He will also see world statistics and how player decisions influence world statistics to increase their condition.
+So let's actually go back to that world with sensery channels.
+Large_array_of_sensery_channels_here;
+large_array_of_...
+
+Oops! Let's not program. Let's define the meaning of what I am programming!
+
+Baby person. Cry! Cry! Cry!
+Amazing. The baby person is working properly. But now, the condition changes. Hungry. Tired.
+Food decreases hunger. Food increases wellness. That's ok.
+Wound decreases wellness. Being excluded from games decreases wellness. Having low scores on tests decreases wellness.
+
+Eventually, depending on the parent.
+Person Iralshar: Be unpredictable! Be unpredictable and be smart!
+Person Hilsafarre: Be proud! Be proud and be smart!
+Person Saroor: Be gentle. Be gentle but forceful when necessary.
+
+My idea is that one day, I will stand in my fighting game with my baby brain, and I will change my fighting personality alongside my skillset. It is like I will temporarily control the avatar of this baby brain, and the baby brain will learn how I fight...
+
+Cool. Now sensery channels will follow.
+Somehow I must collapse all sensery channels into wellness. That's what I'm trying to improve and prevent from decreasing.
+In basic perceptron, every input has weight and there's an activation height.
+This must be what it means! Finally, finally, finally, finally, finally, finally...
+
+Hehehehehe! I'm carrying a solid small brain right now! Thanks to sensery channel importance factors!
+Oh but that's just one part of the equation...
+The wellness total dictates if the brain is on a good place or not, but the decision making is the one responsible for making decisions that influences total wellness.
+That is where random decision importance factors returns!
+So the brain has 2 sides?
+1 record the entire world!
+2 make favored decisions to influence the entire world!
+3 remember everything...
+
+Ahahahahahahahahaha! Writing this doesn't feel impossible anymore!
+The memory part is going to be challenging. Should I make a wellness calculous? An array is not enough. Somehow it must know where it began, where it ended and how it got there. Much like pathfinding, but for wellness.
+I think I should make a wellness vector. Z is wellness, y is the sensery channel that changed, and x is the last decision that lead to that...
+
+Wait, pathfinding envolves a graph of the entire world and I hate that because it's filling up memory! That's why I have never ever used pathfinding, it fills up memory and I hate that.
+Pathfinding is a different probme entirely and it's not going to help me right now, so let's focus on wellness memory!
+Someday I want a character log generating the experiences of a character, but that's a farther goal than simple intelligence.
+I don't think I can handle the thought of wellness vectors right now! But it sounds very useful.
+
+Oh! I remember content generating AI! It starts with a prompt, and that prompt determins the first result, the first result determins what follows, and it is given a limited amount of repetition so it does not run forever. It will stop if the result is considered done or the repetition ends.
+But sequential intelligence is only over when the game is over! To make a comprehensable and intelligence, it must remember what lead to the current situation, not just the current situation. It may remember decision patterns and their likelyhood of working.
+So, does that mean the brain can make decision chunks now? Ah! As if making one decision is not hard enough?
+Run! Attack! Attack! Block when hit! Attack! Attack! Powerful attack!
+
+Oh, decision tree, I just want to get rid of you, but you're proving to be smarter than me since I can't make a normal brain.
+What is the simplest...
+
+Oh! One sensery channel! Attack duration. I think I could make a character that memorizes my average attack duration and counter.
+It will add up the duration after my previous attack and add the average, and then it will begin attacking just when I was about to strike.
+I don't know what that will even do. I will attack 1 time per second and it will make a decision resembling that. Then I will change speed.
+What will an opponent like that even feel like? Because I'm considering building it!
+
+September 30, 2026.
+I am back! I cannot stop thinking about my dream brain!
+I realized that I need to stop being scared, get out of my comfort zone, and dip my fingers in a real neural network!
+I know it will be scary. I know it may even paralyze me! But as long as I have a guide, I will not get lost, and I may even find what I am looking for!
+I did not come unprepared, though. My imagination had a lot of time figuring out neural networks! But I am not sure I can call them neural networks yet, so I will call them perceptron trees instead. It feels more right, personally!
+The body of the character is the avatar. The mind of the character is responsible for observing, deciding, and remembering. The mind begins with aimless intelligence and would gradually transform into sequential intelligence.
+The mind will begin by observing the avatar, the world, and every object of importance. The object of importance can be characters, to items, to walls, to projectiles, and even things that would normally be invisible unless the avatar has the perception ability for those things. For example, magic spell perception.
+All observations will be given to their respective sensery channel. Each sensery channel has a perceptron attached. They are the sensery perceptrons.
+All sensery perceptrons will have their observations combined into one wellness total, and that wellness total will be given to the wellness perceptron.
+The wellness perceptron will provide the wellness total to a series of decision making perceptrons until they reach the ego perceptron. The ego perceptron will make the final decision.
+That final decision will travel through perceptrons and will be expanded into multiple actions if necessary.
+Every perceptron will be able to remember the past.
+Note! Everything I said just now is just theory! I actually have no idea what I am talking about!
+I am closing my palm and trying to catch air. I hope to catch water soon!
+
+I need to sit down with the idea and write them down. I will not use technical terms, I will let my mind do its own thing because it is better to let it run.
+So the prologue of a large language model.
+Giant number-based decision making machine!
+Then.
+Wiwiwawawiwiwawawiwiwawawiwiwawa corpus!
+Then.
+Tinker... Tinker... Tinker... Tinker... Tinker...
+A hundred tinkers.
+A thousand tinkers.
+Each tinker will make the giant number-based decision making machine notice that:
+0 1 0 2 0 3 0 4 0 5 0 6 0 7 0 8 09 0 10.
+A leads to b.
+Sometimes it leads to c.
+On rare occasions it leads to d.
+My prediction went wrong, make it right next time.
+Follow the adjustments according to learn speed.
+Learn...
+A million tinkers...
+A billion tinkers...
+A trillion tinkers...
+Then one day.
+Rise and shine! Here is the result of all that forging!
+And then.
+Hell-
+o.
+How ar-
+e you?
+Followed by.
+The quick brown fo-
+x jumps over the lazy dog.
+I feel like I am just touching water over here!
+I do not know everything.
+That should be better than absolutely no idea.
+I am happy with what I got!
+
+A large language model have one sensery channel. Text.
+People says files, but they are just 01, 01, 01 over there.
+But this one! This one has no text, this one has world!
+This one has everything and this one is much harder!
+If I drag a random empty giant number-based decision making machine, how will I trust it to make the best best decision?
+It's a giant plane!
+It's a giant empty-headed digital brain!
+Will it learn the relationship between var 1 through var 100 and make decisions based on their changes?
+What if the brain was made differently?
+Huhuhuhu!
+It is so easy to grab a random giant brain online.
+I can just do it right now and see where it goes!
+But I really like the idea of knowing what I'm holding and not just throwing it into the training simulation and understand when it is too late.
+It is much better for me, personally, to simply know it like it is the back of my own hand.
+But it's a brain!
+It's a large, strange, square, maybe uneven, ever-changing, blinking, deciding brain.
+It's the most complex structure! How did humans even manage to arrive at this?
+How did it begin?
+That's it! I need a digital brain history lesson!
+I must understand how in the universe they managed to import the brain into processing units.
+It must not appear in just one year...
+
+I do not want to solve anything right now. I have just read the history of neural networks, learned some new terms, and realized something.
+While learning, my imagination is running on the background, and it came up with an idea.
+Flasher.
+Suppose I unify every object in my game to have the same properties.
+For example, every object can have slicing damage, but not every object has it.
+My current force management system has this. It has an array of forces where the size of the array is unknown_force, and unknown_force will change while I am adding more forces.
+I can train a brain and give it the sensery channel for forces.
+For example, here is a man. Every world object will be perceived and it will look like the forces flashed before his eyes.
+
+Projectile detected. Stats > > > most powerful force: Slice.
+Enemy. Stats > > > actions...
+Oh, and every action will flash before his eyes too.
+Attack action detected at position > > > from enemy > > >.
+
+So, for him, the world is composed of signals...
+Hah!
+I made it!
+I went from scared to interested.
+Signals, huh? Interesting. Now I wonder if the signals can be categorized next.
+If this man can see everything...
+And his brain.
+His brain.
+His brain will receive training.
+Oh no! Oh big no! He needs a big big library of player data!
+Or at least, a way to expand the small library into something he can rely on.
+Oh big big no again! I need to play the game and let him watch me and I have no idea how many hours it will take!
+Oh wait wait! I can let him run passively...
+Oh big big no! I just realized how brains are trained!
+Oh waaaaaaaaaa!
+It's a huge, huge, huge, huge project that looks small on the surface.
+Oh no again!
+It's a huge...
+I was blown away by how large it is!
+Oh well, now that I have taken a look on this man and have seen just how much supervizing and care he needs...
+I still have not given up! He does not scare me! He is inviting me to teach him...
+Um.
+But he will begin with a square-shaped brain. Or maybe not a square-shaped brain, but he will begin with absolutely no idea and experience.
+And the flashes will begin appearing!
+I think I will call it the flasher system. Weird name, but ok.
+I'm calling things by how they make me feel and not their best technical term, because I am making them privately first.
+So we have this man who can see flashes and...
+He will learn from my guidance and...
+He will get out there and lose...
+Lose?
+He's going to lose!
+He's going to learn and lose and learn and lose...
+Waaaaaaaaaa?
+Oh no again!
+Well, suppose I make him, and he will lose, and he will lose, and he will lose.
+It will take a few months before he can win against me.
+But...
+But he will be smarter than the random impulsive aimless intelligence!
+He will be large in the memory but light on the feeling!
+He's alive! He's the first of his kind, the first flash-exposed student I ever had.
+I wish I can teach him handshakes too just so I could...
+Woooooooooo!
+If I ever get the time to work on that future, I can't wait to meet him.
+
+A brain cannot be completely empty. Emptiness means it has no experiences, but it should have instincts.
+Animals has it. Humans has it. That's why they can know something without being taught, and the experience portion of their brain will do the learning for them.
+But how do I possibly make instincts for a brain!
+Should I just say "do not let health go to 0?"
+But did I not say that I want to avoid decision trees?
+Maybe that is not avoidable, but then, I should not have to manually enlarge every brain in the world while the world is growing.
+
+After thinking, I realized something.
+Click clack connector.
+I don't know the most accurate term for that yet, but it's the brain's ability to form connections based on whatever.
+It can connect blocks to retreat and understand that combining them together can reduce the chances of getting hurt.
+It is the brain forming pathways...
+Oh?
+Ok, now this is getting stranger.
+I got from decision favors to decision connectiveness!
+How does that even form?
+Is the brain just a mass of ever-changing numbers and relationships?
+How does that even happen?
+One large square array.
+Flash.
+My actions are recorded and evaluated.
+More flash.
+The man trains more.
+Flashes.
+He will eventually make relationships in his mind.
+Ok?
+What if I just feed him training data and let him predict the most possible action afterwards?
+Then, once he is basically smart, I can leave him alone and let him wander.
+Then I will come back...
+Ok?
+If I remove all the words, Flasher's brain will connect 0 to 100 with enough training.
+0 could mean a particular spell and 100 could mean a particular condition where the spell is best useful.
+Maybe he can fall back to an impulsive mode of decision making.
+Yes, instinct is not bad when kept at a basic level.
+So my decision tree of aimless intelligence can remain as his irrational method?
+Then I must train his rational method and it will take an extremely long time!
+But that is how things work...
+
+I wonder if I can one day make a brain file.
+Then I will decode the brain file into a brain class, then encode the brain class into a brain file.
+Then I can train the brain class with data and save it.
+Then the brain file will grow larger and will be loaded again next time.
+Oh wow, that must look amazing.
+This means my characters will be much larger if they will have brains.
+Flasher could be the first character with stats and a brain.
+I should not assign a voice for him and let my mind fill in so that it will be more fun.
+I feel like making a tiny language model, just tiny enough for me to feed whatever into it and let it go run.
+The result does not have to be good, it can be very bad and very fun.
+That is a brain with one sensery channel.
+Then it will follow with more.
+And everything will improve, hopefully.
+Wow, what am I doing now!
+
+I want to entertain an idea.
+Maybe Flasher can write messages one day.
+I already feel so excited just by thinking about it!
+
+Hello.
+(Hello.)
+*Do nothing.*
+*(Walk slowly.)*
+Can you share me your plans?
+(Secret.)
+Please?
+(No.)
+Why not?
+(Because nothing.)
+Aww.
+*(Draw left hand weapon.)*That's not powerful enough.(Yes.)Do you know what you're doing?(Yes.)I certainly know what I'm doing.
+*Run forward, attack.*
+*(Block.)*
+(No.)
+*(Charge magic.)*
+*Sit down.*
+*(Pause.)*
+*Stand up.*
+**(Powerful attack!*)*
+*Surprised.*
+(You fell for it again.)
+*Impressed.*
+*(Trap.)*
+*Worried.*
+*(Combo attack!)*
+*Sad, lose.*
+(Victory.)
+I will do that again!
+
+\>>>
+
+*(Run away.)*
+*Chase.*
+*(Trap!)*
+(You fell for it again.)
+*Impressed, sad, worried.*
+*(Projectile!)*
+(Victory.)
+
+\>>>
+
+*(Stand.)*
+...
+*Attack.*
+*(Dodge.)*
+*(Random steps.)*
+*Trying to attack.*
+*(Sudden critical hit!)*
+*Surprised, impressed, worried.*
+*(Charge magic.)*
+*Waiting for defeat.*
+*(Pause.)*
+*Stand up.*
+*(Cast!)*
+(Victory.)
+
+\>>>
+
+How did you become so good?
+(I constantly train.)
+Will I ever win?
+(Use ruler's staff.)
+I want to win normally.
+(No.)
+
+I'm so proud of you?
+(Thank you.)
+Can I give you a reward?
+(Yes.)
+
+\>>>
+**(Activate reward spell.*)*
+*Surprised, impressed, worried.*
+*(Charge magic.)*
+*Surprised, worried.*
+*(Run!)*
+*Chase.*
+*(Long distant cast!)*
+*Critical hit!*
+(Victory again.)
+
+\>>>
+
+You used to be small.
+(Yes.)
+I will miss the small version.
+(I will not.)
+Why?
+(Because nothing.)
+I should have taught you more words.
+(No, thank you.)
+(I am fine with who I am.)
+Who are you?
+(I am Flasher.)
+I am Programmer.
+(Yes.)
+(I have defeated the programmer.)
+I know.
+Let's do it again!
+
+\>>>
+*(Left, right, left, right.)*
+*Chase, pauses.*
+*(Left, right, left, right.)*
+*Attack!*
+Ahahahah!
+*(Recover.)*
+*(Run!)*
+*Pause.*
+*(Stealth.)*
+*Worried.*
+*(Ball!)*
+*Surprised.*
+*(Long distance magic attack!)*
+*Critical hit!*
+(It happened again.)
+
+...
+
+Notice what happened in that story.
+He threw a ball at me!
+And just when I was recovering from surprise, he attacked with a spell.
+And he said: (It happened again.)
+Suddenly I wondered what could have possibly lead to that decision.
+Maybe I could have his decision log and see...
+
+He is easily surprised.
+
+
+And I will sit ther thinking how can I not be surprised?
+He will take advantage of surprise from that point onward.
+And for some reason, I will keep being worried and impressed!
+Then he will find a new player.
+Oh!
+Oh no!
+He's going to need to learn about different people...
+I wonder, if the player's identity is also a flash, how can he learn different players? This is amazing to think about...
+
+Strange idea!
+What if Flasher will observe aimless intelligence and a player, and he will focus on the player? Just passively observing.
+Then he will learn about the player and...
+A million things can happen.
+Honestly, this is the part where he starts being unpredictable in a very good way!
+That will be a dream come true.
+Suddenly I imagined cultural npcs that knows fighting.
+They have general expectations and experiences.
+That will transform the game into a brain-hosting world.
+Ok?
+A nice vision to have.
+My imaginative mind is not giving up on that dream.
+It imagines Flasher to be walking with me.
+Just walking.
+Then he understands what a door is.
+Those are just flashes but he knows something.
+Then because he has magic abilities my character doesn't have, he will pause and I will question why.
+Then he will message:
+(Illusion spell ahead.)
+I will both ask where it came from and also trust him.
+Wouldn't that be weird?
+But also good?
+And then I show him a flash of who he was on the first week.
+(Easy.)
+He might even message an entire plan of attack.
+(Walk first, with no particular plan, then throw something to hopefully get surprise, then before the enemy can recover, attack, and run again before attacking.)
+If Flasher ever gives me a plan.
+I promise I'm going to be so-
+

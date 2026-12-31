@@ -1,0 +1,7 @@
+Grand-plan AI.
+Qualities.
+-Able to communicate very well.
+-Able to analyze every present data.
+-Able to analyze all past data and use it to make conclusions about the present data.
+-Able to predict future events by analyzing every present data.
+-Able to learn a skill by observing it.

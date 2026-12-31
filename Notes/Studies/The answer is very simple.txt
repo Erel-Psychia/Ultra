@@ -1,0 +1,30 @@
+March 26, 2026.
+Thinking about Wonderscape, my dream game.
+Now, characters can fall. Enemies can track smartly. There are various weapons, like swords and guns, but I will focus on the melee combat first.
+There are several paths to choose from. My past experiences have allowed me to see where these paths will lead. Now, if I am to keep on updating my dream game, I must choose the best path.
+First goal of the path is melee combat. In the past, especially legacy version 2, I focused too much on ranged combat and magic spell mechanics. Melee combat does not feel solid, like it should be. That must change, even if it means putting projectiles and spells in reserve for a short time.
+Before I can move on to the next goal of the path, I must feel that the enemy is a master of fighting. I must now identify what makes an enemy a master of fighting.
+The enemy needs a fast reaction speed. Additionally, the enemy must know their weaknesses in order to fight effectively.
+The enemy must be skilled at directing my attention where it wants. For example, if the enemy drops a bomb, it is aware that I will run away, and the enemy can use that opportunity to hide.
+The enemy must know the difference between melee and ranged weapons, and how to operate them properly. My distance from the enemy must change the way they use their equipments.
+The enemy must be a master of evasion. In a real battle, stillness, while helpful in gathering strength, is deadly. The enemy must learn how to dance with no reason, other than to confuse.
+When I win against the enemy, it must feel rewarding, because I have defeated a master of fighting, not a simple program with a simple mind.
+Now that I have defined what makes a master of fighting, I must now pay attention to the split between several paths. This part is difficult to navigate, but I must keep on moving, for the sake of my dream game.
+There are two types of damage. The first type is created when you are hit by a force. The second type is created when your body is wounded, and health will keep decreasing.
+Poison is a special type of wound. It cannot be fixed with bandaids. It must be fixed with medicine. This brings me to discover a path I have not considered before.
+If wounds are basic level damages, while poisons are advanced level damages, what if each attack has a unique level of a certain type? The fist of a warrior may carry standard force, the blade of a sword may carry wounding force, the juice of a toxic flower may carry high wounding force, and the shock from an electric staff may carry high standard force.
+Yes, I have not explored this path. I will quickly focus on the other paths and why this one is different compared to them.
+The first path is simply assigning a name to a group of numbers. One number is called power, one number is called slice, and one number is called temperature. Together, they form the attack group.
+Power is responsible for storing standard force. Slice is for wounding, and temperature is special. It changes not just health, but the entire set of stats for a character. A very hot attack may cause tiredness, a very cold attack may cause slowness, and temperatures that are close to normal will have little to no effect.
+The second path is called an array of forces. Each force is special. It knows how long it is active. It knows how strong it is. And most importantly, it knows what kind of force it is.
+A healing force will stay active for some time, and it will increase the health of the character it is assigned to. It is the opposite of a wound. Additionally, a freezing force prevents a character from moving, as long as it is active.
+A force is more powerful than the attack group, but that power comes at a cost. As the world becomes more mature, this array of forces will begin to have more members. A force called curse, a force called blessing, a force called poison, a force called medicine, and so on.
+The attack group is too simple and cannot express more complex changes to a character's well being. The array of forces, while capable of starting simple, can grow to become hard to manage. This path is different.
+I believe that the right name for this path is the wise forces. It is composed of three things. The wisdom of the force, the strength, and an identifier specifying if this force is dealing with wounds or just standard contact.
+The wisdom of the sword required to cause a wound can be quantified as 0, while the wisdom of a poison required to deal its special damage can be set to 10. The wisdom of a bandaid to negate a wound can be 0 or 1, while the wisdom of a medicine to heal illness can range from 10 to 20.
+The names of these new numbers might change in the future. But for now, I do not need too complex names. I have accomplished my mission. I have discovered the path I must take in order to continue working on my dream game.
+What comes after the wise forces is a problem for the future. For now, I must savor this accomplishment by celebrating, resting, and planning ahead. The moment a force becomes wise is the moment the melee combat of wonderscape will begin to improve.
+I am happy with my uncommon solution. I am ready to face the challenges that comes with handling this system I am about to create. I will be strong, for the sake of my dream.
+There will be more paths to choose and systems to build, and I will see to it that Wonderscape, revised version 2, becomes an arena filled with masters of wise forces, an arena that I must defeat.
+Wait for us, spells. Soon, we will collect every last one of you. Soon, you will join us to spread fun to our players.
+Dear future self. Do not forget. The beauty of simplicity is a good source of strong foundations. Do not overthink. Do not get lost. Simply ask what your future forces will need, for the answer lies in their soul purpose.

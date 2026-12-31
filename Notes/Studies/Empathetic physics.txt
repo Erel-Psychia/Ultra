@@ -1,0 +1,54 @@
+May 29, 2026.
+I am both a game developer and a game player. The games I make and play are all audio games. I am blind, and I make games for the blind community.
+One of my projects is a racing game. I noticed that my racing game is missing something important that are not missing in other mainstream racing games.
+Every time I listen to racing video games, the cars sounded different.
+Maybe it is the way that the car accelerates or slow down. Maybe it is the way the cars have pops when their engines are stressed.
+Whatever I am missing, I need to find it so that the blind community will experience the wonders of a good racing game. It is the reason why I have downloaded a racing game for the blind called Top Speed Remastered.
+I have played it, and the car from that game felt heavy. The sounds are not realistic, but the way the car feels while I am driving it is heavy. It does not speed up quickly, so I must make it reach a certain speed before controlling it becomes easier.
+The game also has some problems, like how automatic cars do not slow down after reaching the end of the race track. But it does not matter. It managed to find what is missing in my own racing game.
+I made sure that my game has more variations when it comes to car sounds and crashing, but good sounds does not equal good design. Thankfully, I know a solution to hopefully solve this problem.
+Top Speed Remastered comes with a vehicle creation guide. After understanding it, players can make their own vehicles. All they have to do is understand the vehicle physics of the game and make their vehicles right. That guide is a very good place to learn more about car physics.
+But when I opened the page to read it, the language felt different. It is english, but the words are new in a way that reading a different language feels like.
+It says that it did not use advanced mathematics, but there is something about the words used and the way they are structured that made me feel like I am reading a different kind of english. It is not my kind, and that is a challenge for my brain.
+Thankfully, this challenge is not impossible to overcome. I have understood some of the physics being used in the game. And most importantly, I have understood the basics. But that is not enough.
+I need to actually improve my pre-existing vehicle physics for my own game. Unfortunately, my mind is not running at full power right now. I have fixed my broken car engines and have tried to understand a different kind of physics.
+All I can do right now is take note of a few useful things for me to read again tomorrow. This way, I will have plans for when I am ready to improve my vehicle physics for real. I will make sure to use my own kind of english so that I will understand it clearly.
+Writing my thoughts down does not produce the best ideas, so I will not just write. I will question what I write and make sure they are improved. I must put my mind into the page.
+Since I am not an academic or scientific person by nature, I will not try to be. Learning about the world has always been without words. I have realized that if I can understand something without knowing the words used to explain it, that is true understanding.
+I want to understand vehicle physics in my heart, not just in my mind. Only by doing that will I be able to code vehicle physics with full confidence. My hands may not know what it is saying, but as long as my heart knows that they are saying the right thing, I will have nothing to fear.
+Normally, this would be a dangerous thing to do. Thankfully, this is not my first time I have tried to understand car physics with my heart. It actually has a picture of car physics already. I can see that picture in my mind, and I want to add more details on it.
+
+A still car needs a starter. They call this starter a spark plug. It is a system that creates electricity.
+The electricity created by the spark plug will start a fire that will burn the gas. The burning gas will start the engine, and the starter will have completed its goal.
+The engine is a complex system that needs to enter a cycle. I do not fully understand what this cycle does, and I do not know all the words they use to describe it.
+The cycle will push unused air out of the engine to keep it from being full. The cycle is responsible for keeping the gas burning. The cycle is responsible for transforming the energy from the fire into the force that can spin the wheels of the car.
+They measure the speed of this cycle in units of rpm. An engine with 1000 rpm completes a thousand cycles in a single minute.
+Now that the engine is running, it is time to figure out what happens when the engine accelerate.
+
+There is a pedal called throttle, a pedal called break, and a pedal called cluch. The cluch pedal does not matter. It is simply responsible for controlling the gear mechanism on manually-operated cars.
+I am concerned with the pedal called throttle and the pedal called break. They are the ones responsible for providing and reducing the force needed to move the car wheels.
+The throttle speeds up the engine. This causes the engine to become hotter and the force sent to the wheels to increase. That force will not be effective unless the gear is set to anything other than neutral.
+On the first gear, the engine is at full power. After the top speed of this gear is reached, it is important to reach gear 2. If gear 2 is not reached, the engine will be stressed.
+Gear 2 decreases engine power but increases the efficiency of driving. Gear 2 relies on the momentum generated by the acceleration performed in gear 1.
+Gear 3 further reduces the engine power, increasing the driving efficiency, and relies on the momentum generated by gear 2. This goes on, until gear 5 is reached.
+Accelerating from stillness requires gear 1. Accelerating from fast movement requires gear 5. Not doing it properly will be ineffective.
+Moving to a higher gear when the engine is slow will cause stress. Moving to a lower gear when the engine is fast will cause stress.
+Now that the engine is moving, it is time to calculate the speed of the car, and the distance that can be traveled by the car per second.
+Top Speed Remastered takes the engine power, multiplies it using the current gear, multiplies the result using something they call drivetrain efficiency and final drive, devides the result using the car's mass, and reduces the result by resistances to get the speed of the car.
+I can understand the role of drivetrain efficiency, but not the role of final drive. Additionally, some of those words are not a part of my own kind of english. Since I am writing this for myself, I will use my own kind of english to come to an understanding about how to calculate the speed of a car.
+Engine power is taken, devided by gear power, and multiplied by car system health. The result of it will be devided by car weight, and all resistances will be subtracted from the result. The final result is the force of movement.
+Now that the speed of the car has been calculated, it is time to calculate how much stearing is allowed at any given amount of time.
+Rule of physics: Motion resists counter motion. Still objects are the easiest to move. Objects in motion requires a stronger force to change direction.
+2 things can happen, since this rule exists.
+1, turning slowly at high speeds will do little to nothing when it comes to adjusting the direction of the car.
+2, suddenly turning at high speeds would successfully move the stearing wheel, but the car will bend sideways because the body will want to keep moving in the last direction. This may flip the car over if the driver is not careful with the stearing wheel.
+It is best to turn around while the car is slow. The stearing wheel might be responsive, but high speeds can make it ineffective instantly.
+Now that acceleration, movement, and turning has been calculated, it is time to focus on the pedal called break.
+If the break is too gentle at high speeds, it may have little to no effect. If the break is sudden, it can either fail or slam the driver forward. It is best to break gently and avoid crashes.
+The engine will be stressed if the pedal called break is pushed too hard. Additionally, the tires will be stressed.
+This means that the pedal called throttle can also stress the engine, the gears, and the tires. That also applies on the stearing wheels.
+I believe I have written everything I needed to write about. Now, it is time to translate them into more formulas so that working on them would be easier in the future.
+Car speed formula: (((engine_power / current_gear) * car_system_health) / car_weight) - (floor_resistance + wind_resistance) #The result is motion_amount.
+Car turning formula: stearing wheel health / (velocity_x + velocity_y) #The result is called stearing_amount, used to adjust the rotation of the stearing wheel.
+Car flipping formula: (stearing_amount * car_speed) #-1 is swinging left, 1 is swinging right.
+There are no things left to write about. I have done what I can. It is time to save this document and let myself from tomorrow worry about it.

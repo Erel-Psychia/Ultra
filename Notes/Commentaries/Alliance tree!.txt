@@ -1,0 +1,46 @@
+Novemebr 29, 2026.
+Erel.
+
+Oh, it is so lonely here. There is no internet, no one to talk to, and no random pieces of knowledge to satisfy my adventurous spirit.
+There is no AI I can bother with my ideas. All I have is myself, my ideas, my uncertainty about my next steps, and my willingness to continue anyway.
+For the last few months, I have been using AI to write my creative ideas and letting it drop expert tips or random facts. Just the thought of being able to write my thoughts and having a response that might enlighten me is encouraging.
+But now, I am the only one available who can solve my problems. Normally, I would be completely hopeless, but I know myself, and I know my power.
+Whenever I turn my problems into stories, I find it easier to solve. When I stop treating programs, systems or concepts like pure ideas and start treating them like characters with desires interacting with a world, my life experiences naturally come to help me.
+So, I will do just that. Starting with my allies and enemies system for my fighting game, Wonderscape.
+
+2 days ago, november 27, I added a new assassin mage named Rogue, who can summon a dragon named Dragonshade. Yesterday, november 28, I made some tweeks about my character intelligence and stats.
+I watched multiple copies of Dragonshade get summoned. I was fighting as Rogue, and my enemy also happens to be Rogue.
+The spell to summon Dragonshade has a usage limit of 2. That made a total of 4 Dragonshades occupying the arena at a given time, but I did not see all 4, do to them getting defeated and my winning the fight with 2 Dragonshades near me.
+That felt cool, but it introduces a problem. Repeated character appearances.
+There is a cloning spell that should naturally allow this to happen, but the rest of the character management system must not. Additionally, when adding characters in the arena before the battle, I want them to only be added once.
+I already came up with a solution for that, and it is not the problem I am currently thinking about. That ons is much simpler.
+All I need to do is make an array of integers, and each integer is a character signiture ranging from 0 to the last character ID. They will be added in ascending order.
+Then, character signitures will randomly be chosen to spawn a character with that signiture in the arena, while also removing the same signiture from the integer array. This will keep happening until the total number of allies and enemies have been summoned into the arena.
+Next up is the more complicated problem, preventing multiple versions of non-cloned characters. I have an array for allies and enemies, so the summon spell happening on the ally or enemy group can check the respective array for the character.
+That is the simple approach, but I want to make the solution future-ready. It is not the only problem Wonderscape is currently facing.
+All enemies begin the battle with absolute trust on their leader. When the leader dies, every enemy will swarm the remaining allies.
+If I am the only player, I can kill them easily. If I am accompanied by allies, that introduces yet another problem aside from everyone just swarming each other randomly.
+If I am accompanied by allies and somehow gets defeated, I will lose sight of the battle, because allies will move away from the point where I got defeated. I will effectively have no idea what is going on, and who is winning.
+I would like the ability to watch the battle after I get defeated. The only way to do that is to pass the torch of the leader to the next ally in the array.
+The sound system of the game uses the leader's current coordinates when repositioning every sound. The player control system also controls the leader.
+This means that, after adding the ability to pass on the torch of the leader to another character, I will be able to control the same character. Enemies will also be able to pass the torch of their leader to someone else after getting defeated.
+Not just anyone should be allowed to be the leader. To ensure the maximum chance of survival, I decided that the character with the highest level will be chosen as a leader once the original leader disappears.
+This means that, in a battle where every ally is less than level 50, if an ally summons a character with a level of 50 or higher, that summon would have to be the next leader once the previous leader gets eliminated. So far, it looks like a solved problem.
+But then, of course, there is another problem. Army intelligence.
+I wanted to add force fields and group coordination. But if my allies cannot tell apart enemy barriers from ally barriers, they will not know what to do, and will revert to the old swarm tactics they use to randomly pick their opponents.
+This calls for the ability to send commands to near by allies, such as attack the chosen target, retreat, or aid the chosen ally. This seems easy enough.
+This means I have to devide every game object into 3 categories. For example, characters, ally characters, enemy characters, force fields, ally force fields, enemy force fields, projectiles, ally projectiles, enemy projectiles, and so on.
+I already have a game object tree. Each branch is an array, for example, characters, projectiles and walls.
+If I want to divide everything into 3 sections, that will cause problems that I still cannot imagine properly. Even so, I am aware that those problems can exist.
+One possible problem is a slower game loop. More active objects in the object tree means more time spent on cycling through things that already exist in one branch, and simply got added to another for convenient search purposes.
+It would be better if characters themselves are aware of what allies mean for them. It would be even better if somehow, characters has an ally higherarchy.
+The leader has a mage who can summon a servant, who can summon a lesser servant. The lesser servant listens to the servant, who listens to the mage, who listens to the leader.
+Suddenly, allies can disobey a leader, simply because it does not have their respect. The command must travel from the leader to the ally with the least authority in the higherarchy for everyone to follow the same command.
+This can also be useful in ally group spells. For example, a mage who can boost everyone they consider as loyal followers is using an ally group spell.
+Finally, this will also be useful for enemy group spells. If a mage is talented enough to wipe out, not the entire enemy army, but a set of characters belonging to a specific faction, the mage is using an enemy group spell.
+This means that I must add an alliance tree for every character. The function that would add new characters into the characters array must now add the character to the ally list of the leader.
+Meanwhile, if a mage summons a servant, the servant will be added, not just in the ally list of the mage, but also the ally list of the leader. This alliance tree will be made accessible, so that both allies and enemies can access it and influence near by characters through spells.
+At last, I have spoken about the complex problem. But before all is well, I must add another problem, just so I can read it and eventually fix it.
+The battle system needs to make battle rounds function. The battles must repeat, then victories and losses should be calculated once the required rounds are finished.
+Ah, my mind is now blank after writing such a long list of problems. This should be helpful, because it will give me the opportunity to rest.
+I knew writing down my problems was a good idea. Looks like I can still help myself after all.

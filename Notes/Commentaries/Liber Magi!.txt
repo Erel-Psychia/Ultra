@@ -1,0 +1,12 @@
+November 25, 2026.
+Erel.
+
+Good evening! Tonight, I am here to write about my thoughts and hopefully come up with a plan on how to deal with something I accidentally created, have been wanting to create for a while, and have no idea how to best deal with. And that thing is... A library!
+For a while, almost a few months, I have been thinking about a way for players to read about everything they have unlocked. The weapons, the magic spells and their branches, and the characters. I have been thinking about it so much I started wondering why I have not worked on it!
+That is a weird thing to think about, considering that I have not even built my progression system yet! So, without the progression system, there was no insentive to work on the library system. All is fine and well.
+But then, out of nowhere, my translation system broke! More and more keys became untranslated, and I do not know why. I had to investigate, so I went to work.
+I made a list of every important key in the game. It was just supposed to be an untranslated menu, with the soul purpose of helping me fix problems. One thing led to another, and before I knew it, I got convinced to make more translation entries.
+Now, the menu contains every character name, magic name and their branches, projectiles, weapons, and even the types of objects available in the game. And just like that, my goal of making a library got rushed into existence! I never imagined that it would come true so easily, and with such a simple reason too!
+So, how will I deal with this? Am I supposed to work on the progression system now, just because the library was here? Am I supposed to finally lock other features behind a certain level?
+Ah, never mind. I will work on it next month! For now, it is time to enjoy the beautiful appearance of my unexpected knowledge library!
+

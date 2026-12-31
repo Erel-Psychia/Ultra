@@ -1,0 +1,14 @@
+I have a very big dream.
+Make a world.
+I learned physics and spatial partitioning.
+I know the difference between making a game and making a world where the game can exist.
+The first road is the game and it is a small thing to build. It can be completed.
+The second road is very long and very far. It is the floor where a game can stand on, and it felt like a satisfying but long road.
+Something tells me to not build a world right now, but the knowledge keeps reminding me that they exist.
+What possible signs can I observe that shows I might be ready to make that world?
+I want to walk on a concrete floor and feel confident that any other floor will be have. I want to hear an ambience and feel confident that any other sound will be supported. Hear cars and be confident in their stability, hear NPCs and be confident that they will do their best to behave. Hear weather and be confident that they are following the rules. Things like that.
+What kind of instinct do I have? It says, "Ah, so satisfying to make a floor where things can stand on". I feel like most artists fall for this instinct and I would like to step out of it to study why.
+I made a small game a few days ago. It is done. No physics, no complex sound engine, and a code so simple it never needed an include outside of my shared game library. I can read the entire main game and hold everything in my mind. That was satisfying. I can recognize the value it has, even though it is small.
+I recognized the value of something small and accepted it. I knew when something is fully grown and does not need any more tinkering. I have a game that is like that. Any more features and it will become less beautiful.
+I tried to build a world several times and it felt like I fell downhill. I build something, fell down, and tried to build one more time. Now, I left the world and built a small settlement instead.
+I recognized what I can comfortably build now, but the knowledge in spatial partitioning and physics exist. I want to use them one day. I just need to watch for a day when the readiness is real and I have little to no reason to believe otherwise.

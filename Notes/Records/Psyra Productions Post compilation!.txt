@@ -1,0 +1,367 @@
+Psyra Productions Post from itch.io Compilation!
+The writer of those posts is awesome! I like how he speaks! You can hear his soul from his very words!
+
+Game Update!
+On september 11, 2024, The Tornado Chicken has been updated to version 1.8.
+In this version, I removed a bug that causes the computer voice to say "dot" every time it is asked to stop speaking!
+I have also shortened the sound of some plants and the pits. Now, the game is a bit smaller and faster to download.
+The learn game sounds menu is also improved. Pressing enter on a sound no longer makes the computer voice speak, and the sound no longer plays in loop mode.
+That is all. Feedbacks are very much appreciated. Enjoy!
+
+Game update and an experimental mac version!
+Hello everyone! Version 2 is finally out. I updated the car and wall sounds, and a mac version of the game will be tested as well. That is all, have a great day!
+
+Game Update: Late, yet exciting!
+Hello everyone! It has been a while since I last updated this project. But now I am back with a new post and an exciting game update!
+Recently, NVGT, the engine used for creating this game, received some updates. It took a while before I could update to that version, and it took a while to add the new bug fixes, features, and other updates of this game. But now, they are finished!
+The first and most exciting new update is... The game can now be played on linux! However, when a beta tester tried to run the linux version of this game, they said that the only voice available is the NVGT's built-in callback voice, and that the orca screen reader is not being detected by the game. Other than that, the game is fully functional, and your configuration even saves!
+The second update for this version of tornado chicken is... secret items! Ever since version 1.5, there has been secrets for players to discover, if they are willing to experiment with the game. And now, some of them has been made public! To learn more about these treasures, please consult the game's read me file. Hint: Most of them can be discovered after playing the game long enough.
+And the last but not the least update is... Thanks to the new changes in NVGT, a version for mac and even android may become available soon! That is all. Thank you for reading this post about today's late but awesome game update!
+
+Merry Game Update!
+Hello everyone! I am excited to not only complete my goal of releasing an android version of this game before christmas, but also announce to everyone that v3.0 of the tornado chicken is now available for download!
+There are reasons for skipping v2.9. Not only are there several major updates in the game, but I was also thinking about the new year when I made this version number. Personally, I think it would be cool to play v3.0 on an android phone next year, and v2.9 just doesn't feel as good as 3.0.
+So, here are the major updates of this version! First, I have updated information for mac users, as well as android users, ready on the game's main page. Someone gave me useful information about how to run an application on mac. The help is very much appreciated!
+Second, the documentation is now a part of the game's main menu itself! Not only is it great for android users, who does not have access to the read me file, but also, there is no need for the game's documentation to be a separate file. It is now built in!
+And last but not the least, a few small changes to make the game a little bit more fun, such as a new achievement that you can unlock, a new method of playing the achievement notification sound, and an update for one of the game's treasures. The treasure did not disappear, but the keyboard command to access it has changed. What is this new keyboard command? Play now to find out! :)
+That is all for today's update! And once again, advanced merry christmas, and advanced happy new year!
+
+New year's update!
+Hello everyone, and happy new year to you all!
+I was not expecting to upload a new version of the game today, but someone has informed me of a problem involving the settings menu displaying errors and the playing time misbehaving. I sincerely appologize for any annoyance caused by this problem, and I hope that the new features in this update can make up for this small error!
+But what are the new features? First, I have updated the main page, adding better instructions, and removing older versions of the game! No more scrolling to find the latest version!
+Second, for those people who played the old version of the game, you should be familiar with the old wall and old car sounds. I feel a bit sorry that they have to go, and I wanted to preserve them, somehow. So, I have added a new treasure in this update that summons them back for a limited amount of time!
+And third, you can now hold page up or down to continuously change the music volume! But what if you do not have page up or page down on your keyboard? No worries, the settings menu now has the option to change the music volume. To prevent any problems, page up and down are disabled in the settings menu.
+And that is all for today's updates! To celebrate the new year, as well as the happy ending of this game, I am publishing the game's change log! Let's appreciate the humble beginnings of this game, from a windows only game that is full of errors, to a cross-platform game that is full of fun!
+I also wish to take this moment and say thank you for enjoying this simple yet chaotic game. Thank you, beta testers, for reporting every problem that I have fixed in the game. The question is, what will I upload next year? I guess we will find out!
+
+Game update!
+Hello everyone! I am excited to announce that version 0.27 of wp is now available, with the following updates.
+The score system has been improved, as well as the performance of the cars. Racing on maximum difficulty should be significantly faster than before. Now, you can play the game with difficulty set to 10!
+Sounds have also been added, while others have been improved, making the race a little more exciting! The changes can be heard in the learn game sounds menu.
+After a race is won, difficulty will now increase. Additionally, the game will allow you to operate the car even after losing the race. You may want to take advantage of that, for the following reasons.
+The scores menu has been updated as well, adding a couple more things for you to read. One of them is the number of cars that are ahead and behind you. So, when you lose a race, you are encouraged to keep moving fast for the best results!
+As for the android version, I plan to hopefully improve the touch screen system in the future, allowing the game to recognize more complex gestures. And that is all the updates for today!
+Feedback and comments are appreciated. More updates could be added soon, but for now, have fun!
+
+Small updates.
+Hey everyone! Here is a small update that improves the touch screen system for android, and updates the learn game sounds menu to fix a broken sound. Car behaviors are also improved, making the stearing wheel and engine sound shake when running at high speeds. More will be added soon!
+
+Great update!
+Hello everyone! Today, I have an announcement. A happy and important announcement!
+When I made my first game, The Tornado chicken, I was working alone. I only had friends to help me test the game and offer some suggestions. Their help is very much appreciated!
+Then, when I started working on the second game, Wheels of Prio, we came up with an idea: Work together as a team! I am not the only programmer and content creator in my group of friends.
+Everyone is excited to work together, but it took a bit of convincing before I can agree. But now, I am ready to take the first step! And so, I began to write this post.
+Allow me to introduce who we are. I am Renzivan, a member of a team who loves creating fun projects. Together, we (Renzivan, Sadra Daraby) are Psyra Productions! Note: The list of members can change at any time as they come and go.
+To reflect this change, I will update my username from renzivan to Psyra-Productions. This announcement is here to 1, let everyone know that old links like renzivan.itch.io will still work, and 2, celebrate the change from solo-developer to small team!
+I will also update my main profile page. There, you will find the link for Psyra's youtube channel and discord server. We would like to get more feedback about our games and have a lovely chat, too!
+That is all for today's happy and important announcement! We are looking forward to a future where games are exciting and projects are fun. I am Renzivan, and we are Psyra!
+
+Clear update!
+Hello again! It has been a while since I last updated this game. I was able to make some new features, but the release got delayed do to a few problems encountered while testing. But they are fixed now, and can be enjoyed by people!
+This update introduces a nice feature that allows menues to support side scrolling! You can now choose between normal, side scrolling and mixed mode of navigation. Mixed mode means that all arrow keys will be used for navigation, which should be a nice optional feature.
+Next, the racing system has been updated, along with the game documentation. The conditions for winning has also been improved. The race will now be over if the player wins, the player completely crashes with no energy left, or all cars are ahead.
+For android users, the learn touch screen gestures menu has been improved! The screen is now devided into menu and game screens. The cool part is, the screen will now automatically switch between those modes! That means the gestures are a little different when you are playing or not. I hope that this will make gestures easier for android users!
+That is all for today's update. Wait, there's one last news! The side scrolling feature of menues and the screen mode switching for android will also be included in the tornado chicken! Now, these features can be enjoyed in both games!
+More exciting updates will be coming soon. Thank you for reading, and as always, feedback is very much appreciated! Happy racing!
+
+Feature update
+Hello! This update mostly mirrors the ones found in Wheels of Prio, but there are also important changes.
+First, menues can now use normal, side scrolling, and mixed mode of navigation. This can be changed in the settings menu. Additionally, one of the treasures in the game has also been updated.
+For android users, the game is now capable of switching between menu and game screens, each with their own set of gestures. The screens and their gestures can be viewed in the learn touch screen gestures menu.
+Please note. Do to the screen system in this version being different from the one used in version 3.2, diagonal swiping is no longer supported. Instead, swiping on the top or middle part of the screen can be used to scroll in menues, while swiping at the bottom of the screen can be used to change the music volume or jump to the first and last item of the menu.
+More information is available in the learn touch screen gestures menu. That is all for today's updates, and as always, feedback is very much appreciated. Thank you!
+
+Fixing an unexpected problem.
+Hello. I would like to appologize to those who have been trying to download the game for a few days now. I do not know what happened or how, but all the download links disappeared during an update! Fortunately, I was able to notice it this soon, and now, they are back. I will make sure that this never happens again as much as possible.
+
+Small updates
+Hello again! It has been a while. Just took a much needed break, got some new ideas for a third game, and some small experimental updates for pre-existing ones. And now, here we are! New month, new update for a game. These updates are small, but they are useful and exciting.
+First, you can now change the master volume in the settings menu. It has no keyboard shortcuts yet. There is a new item added in the game, and you can learn more about it in the learn game sounds menu. This item can be considered as a treasure, even when it is not.
+In addition to these, kids became a little more challenging. Escaping from them will recquire a bit more patience, because now, they will swing you around! Oh, did I mention that one of the treasures gained some new sounds? That makes the game more enjoyable.
+That is all. Feedback is appreciated! Have fun!
+
+Very long update
+Hello! Long time no update! Life became busy, and systems gained changes. Now, after some features are worked on, a new version of tornado chicken is available! If any of these updates has errors or can use some improvements, please let us know in the comments!
+First new feature, screen orientation for android! There is now a setting for android that allows you to specify a rotation. It was amazing!
+Then, game configuration. Just like in Wheels of Prio, you can now customize the game difficulty. You can even turn off the flying disks if you want!
+Other projects are also being updated. That is all for today's late but fun update! Thank you for reading, and have fun!
+
+Funny update
+Hello again, everyone! Here is another small update, and it's called funny for a good reason. This is what happened.
+While playing around with the game, I discovered an error that only has a 1 percent chance of being found. When you are in the air and your health reaches 0, the chicken will not die! Why is the chicken allowed to become immortal? Maybe someday, I will allow it, but not now. I am glad to have played around when I did!
+Thankfully, that error is now fixed, along with some other errors I have discovered. Sorry, chicken, no more immortality! But of course, this update will not be complete without some new features!
+The help documentation is improved. You can now learn more about the treasures you can unlock! In addition, some items and objects behave differently when playing the game with flying disks off. Prawn shields will now cause a lightning strike, which is easy to avoid, while motorbirds will automatically drop the chicken after a while.
+That is all for now. If you have any feedback or suggestion, write them down in the comments below! Oh, and I have a question for everyone. Should the chicken be allowed to have real immortality?
+
+Tiny update
+Hello again! Long time no post! After taking some break, getting inspired to make a new project, and looking back at some game systems, a small update is now ready. The learn touch screen gestures for android has been fixed. Menu sounds have also improved a little. And that is all! The update is small it can fit in one paragraph, but I am hoping for a much larger update in the future! As always, feedback is welcome and appreciated! Thank you for reading, and enjoy!
+
+Rolling update
+Hi! I was originally not going to post an update, but I found some errors that needed fixing, so even though this latest version has a feature I am not sure about including, I have decided to give it a try. It can still be fun!
+This update includes improvements for android support, and an experimental scoring system that allows you to upgrade your car with every race. The score system is still missing that feeling of winning something big. Hopefully, it will get that feeling in the new future!
+I will also post a change log for wheels of prio, so that everyone can see how it started, just like the tornado chicken has it's change log. Fun fact. Wheels of Prio was my third attempt at a racing game!
+That is all for now. As always, feedback is welcome and appreciated! Thank you!
+
+Fixing some bugs...
+Hello everyone! Since there are new features added, the version number did not change, but a few things became better. Here they are.
+I got informed that the command for shake it was not working with the letter h. After checking, I discovered that the command was letter k! I had to correct it, because the android version links the gesture for shake it to letter h! That was so embarrassing...
+I cannot imagine playing the game on android with extra moves on and having fun. But it is fixed now! Hopefully, your next game experience will be better.
+Also, I was checking the development of nvgt, the engine behind all psyra games. They are getting close to updating the stable version. Not close to completion, but not far either. That means we will soon have save files on android! We just need to wait. Hopefully, save files will be made available before new year!
+That is all! Enjoy the shake it command, thank you for reading, and have a blessed day.
+
+Progressive update!
+Hi everyone! After a while, the game finally received an update, and the title name is not enough to express how exciting the updates are. Let's start by listing the features!
+First, 2 new beats has been added to add some excitement to the game rhythm. The speed calculation has also been adjusted. Second, a new level! The game now has 7 levels in total! And lastly, list of high scores!
+The last update needs a little more explaining. Let's say you're playing the first level, and you get a score of 10. As long as you do not score higher than 10, your highest score will remain that way. You can also read the list of high scores in the gameplay options. Oh! It now has a reset game progress option, because...
+Yes! While it cannot work on android, it is now possible to save your progress on computers like windows, mac and linux! Finally! Progress can now be saved, and the game can be even more fun, with all the new beats and that new level waiting to be unlocked!
+While all of these new features are very exciting, there could still be errors hiding in plane sight! The progress saving has been tested, and nothing seems to be wrong with it. Feel free to enjoy your game saves, and if there are problems with these new features, let us know. As always, feedback is very much appreciated! Thank you for reading, and have fun!
+
+December 3, 2025 update!
+Note: A huge portion of this post can also be found in today's other update.
+Hello everyone, I am back! Long time no see! I have been wanting to post an update for some time now, but there are no new features to make a post about. Life went busy, because of hollidays happening. Not only did I manage to take a break from game development, but I also got distracted. Yea!
+But now, after getting inspired a while ago, I have managed to tweek a few things in all 3 psyra games including this one. These are small tweeks, but I hope they will do great!
+First, some sounds has been updated, like the turning notification and the shield. Difficulty settings are also adjusted. On difficulty level 1, you will be racing against 3 cars, and on level 10, you will be racing against 30 cars. Hopefully, the game will run fast even with the car engine adjustments!
+Yes, car engine sounds received some much needed attention. They still do not sound realistic, but they are better than ever! They might get more attention in the future, because I also wish for them to sound as realistic as possible, someday.
+Second, I have lengthened the names of the downloadable files. The android version of the game will now have a lengthened name as well after being installed. Goodbye, old WP!
+Lastly, while taking a break from game development, I played other audio games to find some inspiration, and it worked! I added one of their common feature in all psyra games, both as an exercise for programming skills, and an extra feature to enjoy.
+For those who loved playing audio games, you might have noticed that some of their menues have panning scroll sounds, where it will play anywhere on the left or right side of the speakers based on the position of the cursor in the menu. I thought, that sounds cool! So, starting from now, all psyra games will have an option to use panning scroll sounds. This setting can be toggled in the options menu, and is turned on by default. Have fun with the panning effect!
+Before I end this post, I would like to inform everyone that I may not post updates as often as I did before. I am planning to enjoy the end of 2025, so I will be ready for the journey next year. But I might post an update when I suddenly get inspired!
+That is all for now. Comments and feedback are always appreciated. Thank you for reading, and enjoy!
+
+December 3, 2025 update!
+Note: A huge portion of this post can also be found in today's other update.
+Hello everyone, I am back! Long time no see! I have been wanting to post an update for some time now, but there are no new features to make a post about. Life went busy, because of hollidays happening. Not only did I manage to take a break from game development, but I also got distracted. Yea!
+But now, after getting inspired a while ago, I have managed to tweek a few things in all 3 psyra games including this one. These are small tweeks, but I hope they will do great!
+First, some sounds has been updated, like the ones that play when the chicken is hit. The lightning strike chance is also made a little better.
+Second, I have lengthened the names of the downloadable files. The android version of the game will now have a lengthened name as well after being installed. Goodbye, old TTC!
+Lastly, while taking a break from game development, I played other audio games to find some inspiration, and it worked! I added one of their common feature in all psyra games, both as an exercise for programming skills, and an extra feature to enjoy.
+For those who loved playing audio games, you might have noticed that some of their menues have panning scroll sounds, where it will play anywhere on the left or right side of the speakers based on the position of the cursor in the menu. I thought, that sounds cool! So, starting from now, all psyra games will have an option to use panning scroll sounds. This setting can be toggled in the options menu, and is turned on by default. Have fun with the panning effect!
+Before I end this post, I would like to inform everyone that I may not post updates as often as I did before. I am planning to enjoy the end of 2025, so I will be ready for the journey next year. But I might post an update when I suddenly get inspired!
+That is all for now. Comments and feedback are always appreciated. Thank you for reading, and enjoy!
+
+December 3, 2025 update!
+Note: A huge portion of this post can also be found in today's other update.
+Hello everyone, I am back! Long time no see! I have been wanting to post an update for some time now, but there are no new features to make a post about. Life went busy, because of hollidays happening. Not only did I manage to take a break from game development, but I also got distracted. Yea!
+But now, after getting inspired a while ago, I have managed to tweek a few things in all 3 psyra games including this one. These are small tweeks, but I hope they will do great!
+First, I have lengthened the names of the downloadable files. The android version of the game will now have a lengthened name as well after being installed. Goodbye, old PB!
+Lastly, while taking a break from game development, I played other audio games to find some inspiration, and it worked! I added one of their common feature in all psyra games, both as an exercise for programming skills, and an extra feature to enjoy.
+For those who loved playing audio games, you might have noticed that some of their menues have panning scroll sounds, where it will play anywhere on the left or right side of the speakers based on the position of the cursor in the menu. I thought, that sounds cool! So, starting from now, all psyra games will have an option to use panning scroll sounds. This setting can be toggled in the options menu, and is turned on by default. Have fun with the panning effect!
+Before I end this post, I would like to inform everyone that I may not post updates as often as I did before. I am planning to enjoy the end of 2025, so I will be ready for the journey next year. But I might post an update when I suddenly get inspired!
+That is all for now. Comments and feedback are always appreciated. Thank you for reading, and enjoy!
+
+Fresh year update!
+Hello everyone, and delayed happy new year to all! To celebrate last year and to celebrate the beginning of 2026, here is an update! And not just any ordinary update. A happy one!
+Let's start by announcing that the saving dreams has come true! That is right! Android device users, celebrate, because the game can now save configuration!Which means the score of the game will now save! The game can now be played during travel!
+That is the big update. Second, you can now view the screen gestures for android on any platform. This is useful for when you need to read the screen gestures on the computer before you play the game on android. Looks like there's a problem with the gesture screen though! It will be fixed shortly.
+Other updates includes updating several sounds, and adding a new rhythm! That is all. Thank you for reading, and have fun!
+
+Fresh year update!
+Hello everyone, and delayed happy new year to all! To celebrate last year and to celebrate the beginning of 2026, here is an update! And not just any ordinary update. A happy one!
+Let's start by announcing that the saving dreams has come true! That is right! Android device users, celebrate, because the game can now save configuration!
+That is the big update. Second, you can now view the screen gestures for android on any platform. This is useful for when you need to read the screen gestures on the computer before you play the game on android. Looks like there's a problem with the gesture screen though! It will be fixed shortly.
+Other updates includes improving several sounds and adding new cars! That is all. Thank you for reading, and have fun!
+
+Fresh year update!
+Hello everyone, and delayed happy new year to all! To celebrate last year and to celebrate the beginning of 2026, here is an update! And not just any ordinary update. A happy one!
+Let's start by announcing that the saving dreams has come true! That is right! Android device users, celebrate, because the game can now save configuration!
+That is the big update. Second, you can now view the screen gestures for android on any platform. This is useful for when you need to read the screen gestures on the computer before you play the game on android. Looks like there's a problem with the gesture screen though! It will be fixed shortly.
+Other updates includes improving several sounds and adding new walls. That is all. Thank you for reading, and have fun
+Get The Tornado Chicken
+
+Utility update
+Hello everyone! I am excited to announce today's porta-bop update. It comes with problem fixes and some new features.
+You can now reset your settings from the options menu! Additionally, the music volume control from the settings menu has been updated. With page up or down, it works just fine, but the control behaves strangely in the settings. It has been fixed!
+For android users, the touch screen gestures are working again, and screen orientation changes are now saved in the configuration! Let's celebrate those achievements along with the 2 new rhythms! That is all, and have fun!
+
+Utility update
+Hello everyone! Finally, the tornado chicken got an update. Several things has been fixed, like the landmines not working. Additionally, there are now 10 difficulty levels!
+The following are the updates for the game system that all psyra games use. You can now reset settings from the configure options menu, and touch screen gestures are now working again. Screen orientation now saves, and the music volume control from the settings menu has been updated. That is all, thank you for reading!
+Get The Tornado Chicken
+
+Screen update
+Hello! After some testing, the android screen gestures are now fixed completely! I have also updated the download instructions. That is all for this small but important update. Thank you, and have fun!
+
+Happy screen update
+Hello! After some testing, android screen gestures are now properly working, just like in tornado chicken. I have updated some notes on the installation instructions, and of course, there is a new rhythm to enjoy in the game! That is all. Thank you, and have fun!
+
+Cars and Screen Update!
+Hello everyone! Finally, after some time of trying to fix a problem that I thought will not go away, we now have an update for Wheels of Prio! I will just paste the change log entries and let them describe what's new!
+This reminds me, the change log of all 3 games needs to be updated. Or I should just package the change log into the game themselves. That idea is for another update! For now, here are the changes.
+
+Added the ability to reset game settings.
+Fixed screen orientation not saving.
+Fixed music volume acting strange when modified in game settings.
+Added keyboard commands to check racing information like how much time have passed, how much cars are ahead or behind, and more.
+Note: The keyboard commands are from 1 to 4 on windows. Unfortunately, they have not been added on android yet, because the screen gestures for the game screen is a little behind the updates. This will be fixed soon!
+Added the ability to choose a race track!
+Added a new race track called testing ground for testing the cars and track system for any errors.
+Added another race track called sliding lanes.
+Fixed the remaining screen gesture problems.
+Added a small reverb on the car engines!
+The player's car engine has a lower volume while the other cars are in full volume.
+Improved the sound system. This fixes an error that causes a game to crash when there are many sounds playing.
+
+That is all for now! Finally, the cars are behaving again. I am hoping that the next update will be much better! Thank you for reading, and have fun!
+
+Organized Settings Updates!
+Hello everyone! There has been an awesome update to the game system. The features below will apply for all 3 psyra games!
+The settings menu now has catigories and additional options! No more scrolling through a long list!
+The menues can now use the system settings for the hardware keyboard, or optionally, a custom configuration that allows for keyboard repeat acceleration. Explore the new settings menu to test and enjoy it!
+The menues now support multi-letter navigation! You can now press the letter h and the main menu, for example, will jump to help. This does not crash on android when tested.
+When multi-letter navigation is previously used, space acts as an additional character for the search string. Otherwise, space repeats the currently selected item. No need to worry about space not working!
+That is all for today's update of tornado chicken! The game is open for suggestions. I feel like it has reached a point where the only thing that can improve it is more feedback and ideas. Thank you for reading, and have fun!
+
+Proper bang update.
+Hello everyone! Wheels of Prio received some nice changes today. The crash sounds for cars has been improved, the help menu has been updated with the latest information, and the difficulty settings has been adjusted!
+Additionally, there has been an awesome update to the game system. The features below will apply for all 3 psyra games! 
+The settings menu now has catigories and additional options! No more scrolling through a long list! 
+The menues can now use the system settings for the hardware keyboard, or optionally, a custom configuration that allows for keyboard repeat acceleration. Explore the new settings menu to test and enjoy it! 
+The menues now support multi-letter navigation! You can now press the letter h and the main menu, for example, will jump to help. This does not crash on android when tested. 
+When multi-letter navigation is previously used, space acts as an additional character for the search string. Otherwise, space repeats the currently selected item. No need to worry about space not working! 
+That is all for today's update. Thank you for reading, and as always, have fun!
+
+Organized settings updates!
+Hello everyone! Usually, when there is an update for porta-bop, a new rhythm would be included. But today, there is only the shared changes for all psyra games! As always, ideas and feedback is appreciated. I feel like porta-bop has grown up. It needs a fresh dose of excitement! But first, here are the updates.
+The settings menu now has catigories and additional options! No more scrolling through a long list! 
+The menues can now use the system settings for the hardware keyboard, or optionally, a custom configuration that allows for keyboard repeat acceleration. Explore the new settings menu to test and enjoy it! 
+The menues now support multi-letter navigation! You can now press the letter h and the main menu, for example, will jump to help. This does not crash on android when tested. 
+When multi-letter navigation is previously used, space acts as an additional character for the search string. Otherwise, space repeats the currently selected item. No need to worry about space not working! 
+That is all for today's update. Thank you for reading, and have a lot of fun!
+
+Automated update
+Hello everyone! I am both excited and happy to announce today's update! This applies for all 3 games, so their announcements will be similar. Let's see what we have!
+Bug fixes? Check! Less problems and more fun! The ability to spell menu the current item by pressing f2? Big check! Please help me find spelling errors! And most importantly, the ability to check for updates automatically? Big big check!
+That's right! Thanks to a tiny git-hub repository that can update it's information when needed, the games can now check if there are any updates for them with a 99 percent chance of success! Please let me know if the updater is having problems. You can toggle automatic update checking on startup in the slightly improved settings menu!
+That is all! Thank you for reading, and have fun!
+
+Focuseable updates
+Hello everyone! I am both excited and happy to announce today's update! This applies for all 3 games, so their announcements will be similar. Let's see what we have! 
+For this game, the configure gameplay option now has a new feature. You can toggle the external point of view switch. When turned off, it will muffle the car sounds to make you feel like you are driving from inside! Suggestions to improve the name of this feature is very welcome. Now, here are the other updates!
+Bug fixes? Check! Less problems and more fun! The ability to spell menu the current item by pressing f2? Big check! Please help me find spelling errors! And most importantly, the ability to check for updates automatically? Big big check! 
+That's right! Thanks to a tiny git-hub repository that can update it's information when needed, the games can now check if there are any updates for them with a 99 percent chance of success! Please let me know if the updater is having problems. You can toggle automatic update checking on startup in the slightly improved settings menu! 
+That is all! Thank you for reading, and have fun!
+
+Melodic updates
+Hello everyone! I am both excited and happy to announce today's update! This applies for all 3 games, so their announcements will be similar. Let's see what we have! 
+New rhythms? Check! I finally got inspired to add some new additions! Bug fixes? Check! Less problems and more fun! The ability to spell menu the current item by pressing f2? Big check! Please help me find spelling errors! And most importantly, the ability to check for updates automatically? Big big check! 
+That's right! Thanks to a tiny git-hub repository that can update it's information when needed, the games can now check if there are any updates for them with a 99 percent chance of success! Please let me know if the updater is having problems. You can toggle automatic update checking on startup in the slightly improved settings menu! 
+That is all! Thank you for reading, and have fun!
+
+Purposeful update!
+Hello everyone! I am happy to announce that Wheels of Prio has been updated 2 days ago! Yes, 2 days ago. The reason why I was not able to post a blog about it sooner is because I tested the auto updater, and I have to deal with normal life.
+Thankfully, the waiting was productive, and the auto updater is proven to be working! So, while I would still continue to post blogs about changes to come, you can now expect update notifications from the games themselves!
+With that said, here are the list of changes as they appeared in the auto updater whenit was tested. As always, feedback is always appreciated! That is all, and enjoy!
+Added the ability to save the game!
+Added a menu in the gameplay settings for viewing car stats.
+Updated the help menu and added some more details, please read it after updating.
+Updated car sizes and lengths.
+Updated the car driving system and made it a bit better.
+Added the ability to toggle car sound enhancements on or off from the gameplay settings menu.
+Updated all cars. There are now 26 types of cars!
+Added car horns for all types of cars!
+Added the ability for automatic cars to use car horns.
+Car engine sounds are even more realistic!
+Maximum difficulty level is now 20.
+Maximum number of laps is now 100.
+The gameplay stats and scores menu now displays the points gained for each achievement.
+The point counting sounds can now speed up as more points are counted.
+Decreased points are now counted.
+
+Singing updates.
+Hello again! I am excited to inform everyone that Wheels of Prio has been updated once again, and this time, the updates both involve sounds and features.
+Notice: Saved games in 5.2 will be reset, do to some new options added in the game configuration. Right now, it is not the biggest problem, since building up stats is not hard, but it is important to update the saving system in the future.
+With that said, here are the list of changes in this new update. As always, feedback is appreciated!
+Added music for each race track.
+Added a progress sound that indicates the percentage of your car health. For example, if your maximum car health is 200 and your current health is 100, a progress bar at 50 percent pitch will play every time your car is hit without a shield.
+The health progress sound can now be toggled in gameplay settings.
+Updated the song that plays when you win the race. It is the same song, but with better instruments.
+Different songs will now play, depending if you have won or lost the race.
+Added an option to randomly choose a race track.
+Added coin sounds that play while counting points. At first, the volume of the coin sounds are consistent. Since counting points will speed up the counter, the volume of coin sounds will be more randomized to avoid causing noise.
+Added the ability to distribute points to defense, health and speed. Distributing requires at least 3 points. The remainder is stored for later use.
+The number of points can now be viewed in car stats.
+Added an option to lock the current difficulty, preventing it from increasing when you win a race.
+Fixed some small errors found in the points assignment menu.
+Added a few extra sounds for the speed boost.
+Added sounds that play when difficulty level is increased.
+That is all, and have fun!
+
+Invisible update.
+Hello everyone! Today, porta-bop has been updated, and the only invisible thing about this update is that the entire game system is improved in small ways. Aside from that, a lot of things has been added.
+Notice: Old save files will not work in this version, do to some additional options in the gameplay settings.
+The tricky rhythm mode is made a bit more difficult.
+Added 5 more beats! Additionally, you can now choose your favorite beat in the gameplay settings. It will have a 50 percent chance of being chosen when set to something other than random.
+Added a passable mode option in the gameplay settings menu. When turned on, the game will occasionally give a pass it command. This blocks all command for one bar, allowing the game to be played by someone else when the next series of commands are given!
+Passable mode is ensured to not happen at the start of every game or transition. The chance of it activating increases as the current series of commands is being executed.
+That is all for today's updates! Next step, shorten the delay of text to speech when word, noise, color or number commands are being used. It is possible, but a bit tricky. Even so, it will be worked on. For now, please enjoy!
+
+Hopeful Update
+Hello! This update is a mix of bug fixes and feature additions, and out of all the new features, one stands out. Let's see what the changes has to say!
+Updated sounds for sequence mode. Sounds will now play when a sequence command starts or ends.
+Fixed a bug that causes all command types to be spoken even on lower levels of the game.
+Using the built in computer voice for speaking commands is now faster! As a result, the commands needed to be loaded at every start of the game.
+Fixed the sound system error that causes the music to keep playing at a very low volume.
+Added variations on spoken commands.
+Fixed pause mode not working.
+Updated the sounds for trick commands and pause.
+Fixed an error in the list of features menu that causes word commands to appear twice.
+Added extra button sounds that play when a command is executed and while the spoken commands are loading.
+That is all. Comments and feedback is always appreciated! Please let me know if the new way of speaking commands is much faster on android. Thank you for reading, and have fun!
+
+Hexagonal Update
+Hello everyone! After what felt like forever, Wheels of Prio got updated once again! Before listing all the changes, allow me to announce that the auto updater for Wheels of Prio is now working properly. The last update, 5.7, was using an updator that does not know what to do. I am glad it is fixed now! And with that out of the way, here are the changes in this new version.
+Improved the entire game system and made it better.
+A long awaited update has been made! The turn alert sound will now pan from left to center if you are near the left wall, or right to center if you are near the right wall.
+The testing ground is renamed to straight track. A new track has been added, and it is assigned the name testing ground. There are now 4 race tracks in total!
+Improved car healing sounds and made them more exciting!
+Added explosion warnings that will play while the explosion chance increases.
+Improved the explosion system and made it better.
+Added more sounds for floors, walls, car hits, and car crashes.
+Car track sections can now have their own floors and walls.
+Updated car explosion sounds and made them better.
+Another long awaited request. Adjusted car gear shifting calculations. No matter what the top speed may be, the car will shift between 5 gears at increments of exactly 20 percent of top speed. At 100 percent of top speed, the gear is set to highest.
+Yet another long awaited request! Adjusted engine pitch calculations. The pitch will no longer get very high when the car speed is very high.
+That is all for now. As you can see, this version certainly brought some important fixes and suggestions! To those who have given their comments, I hope that you will like these changes! Feel free to submit more feedback. They are always appreciated! Thank you for reading, and have fun!
+
+Feature-Ritch Update!
+Good day everyone! I am very happy and excited to announce that Porta-Bop has been updated once again! Yes, this update feels like it came with a lot of changes, so the title fits perfectly!
+Please note. Because of the new contents, save files from version 2.4 are not compatible with the latest update. With that said, here are the new features in this very surprizing update!
+First, changes to the gameplay options menu. Some items are now grouped into 3 catigories. Commands, features, and others. If you want to change the game level or adjust the winning score, you can do so in the others catigory.
+Because of this improvement, scrolling through those options will now takes less time! And that is just the first. Next, more control over commands and features. This has been requested by someone a while ago. Thank you, Dreamburguer, and I hope you will enjoy these!
+In the commands menu, you can now toggle a specific command on or off! Want to play with only noise commands? That is possible! Want to try the new ones to get yourself familiarized with them? Also possible! Only one thing is not allowed in this menu, that is, having no commands remaining to play with. No disabling the word command at level 1!
+The same goes for the features menu. Aside from reports, like the current game level, winning score, or extra lives, all the items in the features menu can be switched on or off! You can now play with trick commands at level 1, which was previously impossible!
+The last update we have in this version is the most exciting one for me. Earlier, I mentioned about having the ability to try out the newer commands. Yes! The game now has 10 levels in total, all with rewards after unlocking them! This means that after unlocking all levels, both the commands and features menu will have 10 items, and almost all of them can be switched on or off! This would make for a very exciting game with different command and feature combinations!
+For those who have been following this project for a while now, you will notice that new updates often come with new rhythms for the game. Today, I have, and do not have, a new rhythm! What does that mean exactly? 
+For the last few versions of Porta-Bop, level 7 has always been the final level. What comes after that? Let me give a hint. One of them is musical, one of them is surprising, and one of them involves listening to the response that comes after a command.
+While there are no rhythms that got added in this update, that musical level I am talking about is more than enough! Plus, one of the last level has an unlockable feature that involves rotating words. I will not reveal what that does exactly, but it will be fun to discover!
+That is all the changes! While they are exciting and very good, having so many things introduced to the game comes with hard to find bugs. I fixed everything I can, but if you found something I may have missed, please let me know. Comments and feedback is always appreciated!
+I always say this at the end of every post, but the amount of new features in this update makes saying it more special, and doing this is highly encouraged. Have fun! Have a lot of fun!
+
+24 hours update
+Hi everyone! I know that I came back too soon, but I just wanted to take care of the bugs that appears in yesterday's update. That update was the best one in my opinion! I do not wish to leave those problems to exist longer than they have to.
+Before I continue, I would like to add a short reminder. Save files from version 2.4 is incompatible with this release. If the game is acting weird, try to reset your progress. With that out of the way, lets talk about the bugs that was fixed and some new features as well!
+Change 1. In version 2.6, the level up system became confused on how to properly unlock new commands and features. I made sure to fix it! Your modifications on commands and features from lower levels should no longer be touched by the level up system.
+Change 2. In version 2.6, optional features such as extra moves and fluid rhythm are being forcefully enabled. That is not allowed, and that has been fixed too! They should no longer enable themselves. They will wait for you to turn them on!
+Change 3. The commands and features menu will now report how many commands or features are turned on. It will increase or decrease when you toggle a command or feature.
+Change 4. The game will now warn you when you try to disable a feature that is meant to stay working. For example, once unlocked, you cannot disable the ability to change the game's level, or gain extra lives. Or maybe you could disable them, in the future?
+Change 5. The gameplay stats and scores will now display the state of new unlocked features. You will be able to hear if they are enabled or not. Originally, it was meant to help me check if my bug fixes are working properly, but I have decided that it could be a nice reward for the players too!
+Other than that, I also tried to fix the silent commands I heard about. I am not 100 percent sure if it is gone or still there. I also updated the memory mode feature. It was supposed to only work 100 percent when you are at level 8, but I have decided to improve it. For now, you can turn it on or off. In the future, you might be able to make it so that the memory feature only activates occasionally.
+That is all for now! Please let me know if you have found any other problems so that I can fix them too. And this time, hopefully, I can properly say this. Have fun!
+
+Sky-reaching update
+Hello hello, everyone! I hope that all is doing well. Before I announce what is new in this update, I would like to say sorry for taking so long to make another post. I will explain the reasons later. For now, here are the new things on this version of porta-bop.
+First, the game is now using the latest version of nvgt! Linux and mac support has improved. The file format have changed too, with the linux version now using tarball, and the mac version using a disk image.
+The game menues has been updated too! Some errors in multi-letter navigation has been fixed. It is ensured to work as intended, so hopefully there are no more problems while using the feature.
+Some menu sounds has been updated, the settings menu have gained some new options,and most importantly, there is now a credits section in the game's main menu! Thank you again, everyone, both named and unnamed, for helping this game become what it is today.
+That is all! Thank you for waiting this long, and as always, feedback is appreciated! Let me know if anything breaks or does not work. And remember, have fun!
+
+Silent update.
+Good day everyone! It has been a very long time since my last post. 57 days ago, to be exact. That is more than a month and a half! And according to my last post, there are reasons for me not updating as much as I did before. I mentioned then that I would explain those reasons, but sadly, the explanation was not written! Aww...
+Unfortunately, I can no longer remember the exact reasons I had in mind while writing that post. But now, there are new reasons, and I would be more than glad to explain them here. Before that, I would like to appologize again, both for not writing that explanation in the last post, and also for this very late update. Even so, thank you very much to all who are still following and supporting our projects!
+To make up for this long silence, I will not only explain the reasons for not being active recently, but also share some of the changes and plans I and other members of Psyra have for our projects. Without further ado, let's get started!
+First, let's talk about the exciting and important reason for being inactive. College! Yes, after waiting for several years, I have finally become a college student! That is exciting, because I will get to learn new skills, meet new people, and gain new experiences! While this means that updates will certainly become less frequent, there is no need to worry! Rest assured that projects will not be abandoned. After all, they are all part of the psyra family!
+Next, a minor change in the profile page. We now have a new telegram link! The old one would send a join request to the group, and an admin must approve it before someone can join. With a limitted number of admins, that will not do, so I have updated the profile page with a link that will allow new members immediately. To all who will join us, welcome!
+Lastly, any new projects? Yes, we do have a new project that we will soon talk about, so make sure to keep an eye out for that. Additionally, I have also made a small puzzle game more than 5 months ago. It is just a simple game, like the tornado chicken. I was originally going to add more features into it, but with me becoming a student, I have decided that releasing it now is better than nothing. Just let me know in the comments if you would like to try it out!
+That is all for today's update! Thank you again for still being here despite the recent silence. And no matter how serious life may become, like what happened to me when I became a student, always remember. Have fun!
+

@@ -1,0 +1,419 @@
+Latest character plan for Wonderscape.
+
+City 1, Leeseh.
+Meriya Sachi, Light, level 1.
+Earth. Leaf rain, plant rope.
+Water. Water spray, water blast, tidal blade.
+Nature. Restore human form, air animal form, land animal form, water animal form.
+Telepathy. Mind reading.
+Traits. Inner strength.
+Equipments. Gold ring.
+Description. Just a friendly mage.
+
+Ramcon Laurel, Glory, level 3.
+Nature. Blessing of energy, blessing of fire, blessing of light, blessing of lightning.
+Space. Teleport.
+Skill. Projectile scatter.
+Trait. Inner strength.
+Equipment. Glorious Bow.
+Description. Archer of intellect and accuracy.
+
+Winny Vennes, Order, level 5.
+Energy. Blessing of energy.
+Space. Teleport.
+Law. Declaration.
+Skill. Floating.
+Trait. Inner strength.
+Equipment. Silver whip.
+Description. Unpredictable mage.
+
+Samuel Guio, Crystal, level 7.
+Light. Eye laser, invisible.
+Sound. Sonic scream.
+Time. Time stop.
+Trait. Inner strength, trained focus.
+Equipment. Rainbow necklace.
+Description. Happy and determined mage.
+
+Calir Jeristeva, Fatal, level 9.
+Air. Wind blade.
+Space. Teleport.
+Nature. Weather change.
+Skill. Power replication.
+Trait. Inner strength, trained focus.
+Equipment. Slate.
+Description. Wise mage and scollar.
+
+Maral Okurosa, Replica, level 11.
+Law. Cloning, material phasing.
+Energy. Energy ball, energy platformming.
+Telekinesis. Mental throw.
+Skill. Floating.
+Trait. Inner strength, trained focus.
+Equipment. Sword, machine gun.
+Description. Trusted mage for keeping undesired magical powers safe.
+
+Solin Coware, Space, level 13.
+Nature. Wind gust, enhanced vision, cold wind, heat vision.
+Trait. Trained focus.
+Equipment. Sunglasses.
+Description. Very strong wizard.
+
+Agent Orb, Silent, level 15.
+Space. Teleport.
+Nature. Possession.
+Law. Temporal restart.
+Trait. Silent type, trained focus.
+Equipment. Pistol, sunglasses.
+Description. Every time he teleports, he regenerates.
+
+Eresh Crysaun, Trial, level 20.
+Energy. Blessing of energy, Energy ball, energy sword, energy strings.
+Nature. Heal, force field, force wall.
+Skill. Attack shield.
+Trait. Inner strength.
+Equipment. Iron staff.
+Description. One who fights with purpose.
+
+City 2, Glerihalle.
+Serim Mardina, Stone, level 2.
+Energy. Energy ball, blessing of energy.
+Space. Teleport.
+Earth. Pebble shot, pebble cloud, earth wall.
+Water. Water spray, water blast, tidal wave.
+Skill. Projectile scatter.
+Trait. Inner strength, trained focus.
+Equipment. Iron pole.
+Description. Collector of treasures.
+
+Charls Nill, Glyph, level 4.
+Space. Teleport.
+Air. Wind gust, sonic scream.
+Nature. Matter phasing, shapeshifting, call for frogs.
+Skill. Power replication.
+Trait. Inner strength.
+Equipment. Wooden staff.
+Description. Lover of harmony.
+
+Ozyller Imarra, Forge, level 6.
+Telekinesis. Mental throw, mental hold.
+Light. Blinding flash, invisible.
+Nature. Shapeshifting.
+Skill. Floating.
+Trait. Inner strength, trained focus.
+Equipment. Sword.
+Description. Trickster of the mind.
+
+Richard Varieme, Sage, level 8.
+Energy. Energy wave, energy shield.
+Nature. Heart strings.
+Space. Teleport.
+Light. Palm laser.
+Skill. floating.
+Trait. Inner strength.
+Equipment. Bird feather.
+Description. The angelic soul who protects what is precious.
+
+Camion Somara, Article, level 10.
+Frost. Ice shard, snow ball, ice wave, ice jar.
+Trait. Inner strength, trained focus.
+Description. Lover of wisdom.
+
+Jial Vercaba, Arcane, level 12.
+Lightning. Blessing of lightning, lightning bolt, lightning stream, lightning shield.
+Space. Teleporting.
+Law. Blessing removal, curse removal.
+Skill. Floating, predicting, watching.
+Trait. Inner strength, trained focus.
+Equipment. Clay wand.
+Description. Mysterious occultist.
+
+Raveson Audarsha, Shine, level 14.
+Nature. Healing.
+Time. Time stop, temporal restart.
+Flame. Blessing of fire, fire ball, flame barrier, fire calling.
+Skill. Attack reflection.
+Trait. Inner strength.
+Equipment. Sword.
+Description. Rare as gold.
+
+Arthur Vordell, Passer, level 16.
+Nature. Hyper speed.
+Trait. Inner strength.
+Description. One who's quest is survival in the wilderness.
+
+Matthew Hensarre, Field, level 20.
+Flame. Fire ball.
+Lightning. Lightning bolt, lightning shield.
+Telekinesis. Mental throw, mental hold.
+Skill. Floating.
+Inner strength.
+Description. Positive as the sun.
+
+Jerome Araztar, Lether, level 25.
+Telepathy. Illusions.
+Nature. Earth wall, earth shatter, material phase, Paper swarm.
+Skill. Mind reading.
+Description. A narrator who loves the art of story telling.
+
+City 3, Cypro.
+Hemmy Solth, Flower, level 4.
+Energy. Energy ball.
+Frost. Ice shard, ice wave.
+Time. Time stop.
+Trait. Inner strength.
+Equipment. Flower sword.
+Description. His sword can grow stronger with every hit.
+
+Mac Vicarath, Bell, level 8.
+Space. Teleporting.
+Flame. Fire ball, fire stream.
+Telepathy. Mental scream.
+Skill. Attack reflection.
+Trait. Inner strength.
+Equipment. Black chain.
+Description. A counceller fighting for fun.
+
+Eric Calsinon, Cookie, level 12.
+Flame. Blessing of fire, fire ball, fire wave.
+Lightning. Blessing of lightning, lightning bolt, thunder clap, lightning curses.
+Nature. True fire, pizza cutter, true lightning, french fries laser.
+Law. Cooky monster, call for Elsa Ravel.
+Trait. Inner strength.
+Equipment. French fries sword.
+Description. Master of food and night.
+
+Elsa Ravel, Shadow, level 36.
+Darkness. Shadow control, black wave, black wall, black moon.
+Nature. Blessing of darkness, call for friend, call for Servant.
+Skill. Physical attack resistence.
+Description. The spirit of dark and shadows.
+
+Witch, Servant, level 36.
+Darkness. Shadow control.
+Description. The servant of Elsa Ravel.
+
+Pharsyl Ramterz, Wizard, level 16.
+Telekinesis. Mental throw, mental blast.
+Energy. Energy shield.
+Equipment. Crystal staff.
+Description. An alchemist and a fighter.
+
+(Unnamed), Rogue, level 20.
+Darkness. Invisible, dark circle, dark ball, shadow control.
+Nature. Call for Devark.
+Trait. Silent type, rage.
+Equipment. Iron dagger.
+Description. Mysterious warrior.
+
+Devark, dragon, level 60.
+Darkness. Shadow control, dark ball, dark breath, dark gaze.
+Skill. Floating.
+Description. An angry dragon that only listens to its rightful summoner.
+
+Crey Orsectine, Hero, level 24.
+Flame. Fire ball.
+Telekinesis. Mental hold.
+Water. Rain calling.
+Skill. Attack shield.
+Trait. Inner strength.
+Equipment. Glorious shield.
+Description. The champion who overcame impulsiveness.
+
+Nova Davosca, Elemental, level 27.
+Earth. Pebble shot, pebble cloud.
+Flame. Fire stream, fire wave.
+Nature. Animal form, call for friend.
+Equipment. Wooden dagger.
+Description. A very angry mage.
+
+Lero Orshiaba, Crown, level 30.
+Space. Teleporting, space blocking, spatial blade, spatial wall.
+Telepathy. Mind reading, watching.
+Trait. Inner strength.
+Equipment. Stone hook.
+Description. The mayor of the city.
+
+City 4, Jomyse.
+Magazo, Tree, level 6.
+Earth. Plant rope, wooden cage.
+Description. A tree who loves children.
+
+Selero Philgree, Radion, level 12.
+Light. Bright flash, light ball, light barrier, light field.
+Description. An old alchemist who loves food.
+
+Manken Parcos, Guard, level 18.
+Nature. Loyalty.
+Skill. Wolfe form.
+Description. A werewolfe who loves dogs.
+
+Nisiore, Singer, level 24.
+Sound. Deadly song.
+Equipment. Guitar.
+Description. A mage who believes in the power of sound.
+
+Egorene Rikste, Principal, level 30.
+Space. Teleporting.
+Light. Palm laser, light absorb.
+Description. A teacher who loves to share knowledge.
+
+Resarr Cendenara, Tomb, level 35.
+Darkness. Curse of darkness, black wave, black wall, black moon.
+Nature. Healing, great healing, resurrect, great resurrect.
+Skill. Giant form.
+Trait. Inner strength.
+Equipment. Ring of gravestones.
+Description. A necromancer who teaches the importance of life.
+
+City 5, Avla.
+Chicken, Windmaster, level 4.
+Nature. Wind gust, healing, hyper speed, Prawn shield.
+Description. The proud rooster of storms.
+
+Magenta, Silver, level 8.
+Frost. Winter calling, ice shard, snow ball, ice wave.
+Nature. Hyper speed.
+Description. Intelligent silver golem.
+
+Par, Papyrus, level 12.
+Space. Teleporting.
+Telekinesis. Mental throw, mental hold.
+Description. A paper golem who loves circles.
+
+Nir, Iron, level 16.
+Nature. Healing.
+Description. A metal golem that can heal others.
+
+Dune, Rubber, level 20.
+Nature. Target transforming.
+Description. A rubber golem who loves cooking.
+
+Iantor, Ice, level 25.
+Frost. Ice shard, snow ball, ice wave, ice jar.
+Equipment. Warm jacket.
+Description. An ice golem that loves crafting.
+
+Shull, Wheels, level 30.
+Space. Teleporting.
+Lightning. Blessing of lightning, lightning bolt, electromagnetic pulse.
+Nature. Call for motorbird.
+Description. A tire golem who studies technology.
+
+Bowl, Cotton, level 25.
+Nature. Weather change, explosion chance.
+Description. A cotton golem who loves analysing.
+
+Jiyar, Clay, level 40.
+Gravity. Blessing of gravity, heavy impact, heavy collapse.
+Description. A clay golem who loves teaching.
+
+City 6, Flon.
+Hannah, Dancer, level 5.
+Nature. Call for spirit, Dance of Haka.
+Equipment. Deadly spoon.
+Description. Her judgement is unusual, her spirits are unpredictable, and her dance is deadly.
+
+Cartoff, Honey, level 10.
+Nature. Call for painful aunts, call for biting insects, call for weaving spiders, call for deadly bees.
+Equipment. Electric bat.
+Description. The kind leader of a dangerous swarm.
+
+Destiny, General, level 15.
+Nature. Call for adventurer.
+Description. Always fight with followers.
+
+Shaman, Pure, level 20.
+Nature. Blessing removal, curse removal, healing, earth wall.
+Equipment. Plastic staff.
+Description. One who causes balance to spread.
+
+Fortune, Weaver, level 25.
+Earth. Thread weaver.
+Description. The messenger of chaos and fun.
+
+Phobus, Courage, level 30.
+Telekinesis. Mental throw.
+Telepathy. Shapeshift.
+Skill. Fear reading.
+Description. The one who represents courage through overcoming fear.
+
+Hyroglyph, Mediator, level 35.
+Energy. Energy ball, energy wave, blessing of energy, energy drawing.
+Nature. Mind reading, blessing of morale, power of morale, call for spirit.
+Law. Rune of healing, rune of shielding, rune of barriers, rune of nature.
+Equipment. Red Axe.
+One who fights for justice.
+
+Laze, Fighter, level 40.
+Energy. Energy beam, energy ball, energy blast, energy wave.
+Nature. Force field, blessing of energy.
+Skill. Floating.
+Equipment. Sword.
+Description. A warrior who understands the battlefield.
+
+Jelarre, Warm, level 45.
+Space. Teleporting.
+Flame. Fire ball, flame barrier, flame sword, impatient flame.
+Nature. Healing.
+Description. A friend of fire and nature.
+
+City 7, Cosale.
+Saroor, Mirror, level 7.
+Water. Water spray, water blast, tidal blade, water transforming.
+Light. Illusion.
+Skill. Troll form.
+Equipment. Book.
+Description. The master of illusions.
+
+Lintero, Traveler, level 14.
+Nature. Blessing of fire, fire ball, blessing of lightning, lightning bolt.
+Darkness. Blessing of darkness, shadow control, dream swallowing, black moon.
+Earth. Blessing of earth, pebble shot, pebble cloud, earth wall.
+Water. Blessing of water, water spray, water blast, tidal wave.
+Equipment. Wooden staff, sword.
+Description. Explorer of dungions, collector of treasures, and keeper of skills.
+
+Rogpoor, Potential, level 21.
+Space. Teleporting.
+Telekinesis. Mental throw, mental hold.
+Flame. Fire ball, flame string, fire blast, cold fire.
+Description. Potential shaped by guiding force.
+
+Flerous, River, level 28.
+Time. Time stop, temporal restarting, hyper speed.
+Skill. Prediction.
+Equipment. dagger.
+Description. Commander of time.
+
+Rogatam, Spirit, level 35.
+Energy. Energy ball, energy wave.
+Lightning. Lightning bolt, thunder clap.
+Skill. Power replication.
+Description. The spirit of depth and outcome.
+
+Komi Parlush, Leader, level 40.
+Energy. Energy ball, energy drawing, force field, expanding energy ball.
+Telekinesis. Mental throw, mental hold.
+Sound. Sonic scream, deadly song, sleepy song, mental scream.
+Skill. Prediction.
+Trait. Inner strength.
+Description. Trusted manager of adventurers.
+
+Hilsafarre, Star, level 45.
+Space. Teleporting.
+Earth. Mental transforming.
+Nature. Energy absorb.
+Energy. Energy ball, energy ring, attack seal, attack unseal.
+Description. The celestial power.
+
+Aralshar, Flasher, level 50.
+Nature. Blessing of nature, event creation, event change, event block.
+Trait. Inner strength.
+Equipment. Adventurer cannon.
+Description. Strong through wisdom, not power.
+
+Post game, Yin Stone Dungeon.
+Infinite number of randomly generated opponents, with random skills, equipments and traits.
+
+Monsters in the Yin Stone Dungeon.

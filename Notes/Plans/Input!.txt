@@ -1,0 +1,39 @@
+Plans for input.
+In the ancient days of bgt, there was a program library called audio form.
+It allows a programmer to make audio forms. By using spoken messages, you can interact with buttons, check boxes, lists, edit fields, progress bars, text, and more.
+But then came the day when bgt became abandoned. And so, nvgt was born.
+Nvgt seeks to continue the legacy that is left behind by bgt.
+Many have complained about the old libraries included in nvgt. The audio form is no exception.
+I, having known about the limitations of the audio form, wanted to write my own version of it.
+I have done that a couple years ago, but now, I struggle to even start on a new one.
+The version I came up with is bad and difficult to maintain. But it all changed one day.
+I made a simple note taker app using the old form. And I got inspired.
+I want to make a complex note taker app using my own form, full of features that I worked hard on.
+And so begins the legend of new form. And it's name is... Input.
+
+Plans.
+The screen is a tree. The window is the root, the tabs are the larger branches, the controls are the smaller branches, and the sub-controls are the even smaller branches.
+First, finish work on the roots. Then, make progress towards completing this tree.
+List of things that are already done.
+Text. The computer will read it when you scroll to it.
+Check box. You can turn it on or off.
+Lists. You can add items on the list. Unlike the original form, it has a setting that allows it to speak list index information.
+For example: Apple, 1 of 10. Banana, 2 of 10. Juicey orange, 10 of 10.
+Edit box. It is still basic, with no ability to select text, and do operations like cut, copy, and paste. But it is good enough.
+You can scroll through characters, type or erase characters, and it also has settings to specify how much of the things you type will be spoken.
+The options are: Letters, words, and all.
+Sliders and progress bars are easy to implement.
+Radio buttons will be a bit tricky. The original form does not have it, but I want to know how I might write one, and I also want to make radio buttons.
+The radio buttons are a part of a group. Only one of them must be checked. All other radio buttons will uncheck themselves when a member of their group gets chosen.
+Then, we have tables. In file explorer for windows, we have headers like name, date modified, and size.
+You can choose a different header to display different informations of a file. I want to implement that behavior, and as far as I know, it is not a feature of the old form.
+I also want tree views. Again, in file explorer for windows, we can see the disk drives and devices connected to our computer, then the folders, then the sub-folders, and the countless sub-folders.
+Changing the cursor position of the tree view will also change the folders and files displayed on the list next to it.
+I also need to work on the multi-line edit box. And finally, I need to work on tabs.
+Tabs hold their own set of controls. Outside the tabs, there are controls that will never change. They are often on the top and the bottom.
+I need to figure out how to make certain things change in the new form without making the other things change along with them.
+Edit boxes also need a maximum character limit setting. There are also different types of edit boxes. There is a password box, a number box, and even a combo box.
+And the most exciting but hard idea is context menues. It is definitely not a feature of the old form, and no one has attempted to make something like it yet.
+But I believe it is possible. And someday, I will make it happen. Then, I will share the new form with people.
+They will have a form that they can have fun with. They can at least say goodbye to the old form. It is the parent that has given birth to a much greater child.
+We will remember you, old form. Rest in peace...

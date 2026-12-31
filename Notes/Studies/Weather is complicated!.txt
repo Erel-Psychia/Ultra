@@ -1,0 +1,85 @@
+October 25, 2026.
+I asked for help on making a new weather system for my game. While reading halfway through their responses, my mind ignored everything and started making it's own weather system.
+The idea is this. I learned that sound is often the soul of systems, so this weather system does not need to repeatedly pole the world. It can simply do small things occasionally, and the sound will do the work.
+It's an invisible traveler with a round? It's a box where the center of this box is most powerful. Clouds travel and lose energy, but weather parts can merge when interactions allow.
+I'm not a weather expert and I won't pretend to be, but there are cases where wind can merge with one another and that will cause everything around them to react. Electrons (at least I know what those are on a basic level) would jump from place to place, causing ionization and soon, thunder.
+The world has a sun, the sun spins around, the spinning sun would cause winds to float and fall, the float and fall would create empty space where the rest of the wind can fill in, and enough of filling in can create unrest, and enough unrest can create a storm.
+I have learned that this is not the most accurate way to describe the weather, but it is a useful starting point to understand how weather works.
+Oh, updraft. Updrafts can rise up and make contact with water vapor. Actually, that is not the case. Water vapor will condence and expell heat, and it will make more warm air that might go elsewhere, then help condence water vapor nearby. It depends.
+The changes in wind might stack up as the filling in on one area increases, and that might travel to near by areas until they stack enough. Add water vapor condencing and expelling heat would cause even more filling in. That may repeat in many ways until it forms a storm.
+Then it will sustain itself by continuing everything that it has been doing until it can't keep going and dispurse.
+What an interesting way to see the storm.
+I can do the following.
+1 cheat and make the simplest weather system imagineable!
+2 do it the hard way because weather magic exists and weather mages are in need of some realism.
+3 I don't know.
+2 is the best choice because what if you decide to be friends with the weather someday?
+If wind does not exist but a single number called storm chance does, that's all you can do, and it's gonna be sad. Weather mages should be able to perform both small and big weather feats!
+I know that this system is hard but I value experience. A weather system is useless for me if it cannot handle the thought of small things, like blowing out a candle.
+
+I got more scientifically-researched responses! But once again, I started ignoring their responses halfway through. Why is that?
+They failed to spot the center of the problem. If I am a weather mage, what do I need to use my magic properly?
+1 I need to be sensitive to wind so I need to know why they rise, fall, and move sideways.
+2 I need to understand fire. Heat energy can move air, burn others by combustion, make things softer by forging, and transform others by cooking or other means.
+3 I need to understand how lightning works. Charge travels, ionizing air particles and allow discharging to take place.
+Why are they important? A weather mage is connected to their elements. They are not scientists. I am trying to approach the problem from that angle, but unfortunately, people threw science terms at me! Guhuhu.
+While learning that is very useful for communicating with scientists, a weather mage does not learn by word first. They learn by experience.
+So, what will I do now? Simple! It is time to close my eyes, enter the fantasy town, and become a weather mage! Hehehehehe!
+
+Ah. What is this thing I feel during a wind gust? What will happen if I move it? How can I make my own gusts?
+Oh, finally made my wind gusts more useful.
+What are those on the sky? People call them clouds, but they have something more. They see it, not understand it.
+Their so called clouds, what made them gather? Why do they feel like...
+The clouds...
+
+It's raining. It's raining it's raining it's raining!
+My head...
+My poor little head...
+
+The rain is growing weaker.
+
+The rain stopped.
+
+Are those... Rainbows? They're not rainbows. They can't be rainbows after what I just felt.
+It's a clear sky. I don't believe them. Anything can happen under a clear sky.
+
+What is this? It's going to rain. 2 weeks later.
+
+Look at those. Wait, no one can see those. They're unsettled. Reminds me of thunder.
+Oh no.
+
+What is this thing with the air?
+
+There's a lightning strike right at the place I just saw change. It was so strong.
+My head...
+
+I'm being called by weather services. They're offering me training. Under a clear sky.
+Let's hope they don't ask me for anything more grand.
+
+They gave me a sandbox. Or a laboratory. I could train there.
+
+A candle flame needs this kind of gust.
+Leaves could be moved around with this one.
+Fallen bowls react and fly around with that one.
+I think I'm getting the hang of gusty wind now.
+
+It's something they call an electric field.
+I should be able to catch them off guard. The jumpy electrons.
+I finally redirected a discharge on purpose...
+
+The world never looked the same again.
+Anything can go wrong with weather.
+Why did I become a weather mage in the first place if I can't even hold one city's sky?
+
+Oh, I remember now.
+My friend told me that he wanted to play this game on his birthday and have a thunderclap mark another year of his life.
+And for a gust of wind to blow his candle.
+And to look at one member of his party and be amazed at what was possible.
+I have been through so much headache to make it where I am today.
+Oh well! Let's make sure that my headaches don't destroy his childish dreams then. Off to the forest to study more clouds.
+
+LOOK AT WHAT I'VE DONE! I WAS NOT TRYING TO, I PROMISE...
+
+Wahahaha! What an incredible experience! That's one of the things I would like my players to have one day. And of course, that includes accidentally making something extremely scary! Life is not simply complete without that kind of scary.
+It is time to save this entire journey and work on the variables later! And there is a lot of variables! Oh great now the headache is real...
+

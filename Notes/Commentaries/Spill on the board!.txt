@@ -1,0 +1,45 @@
+December 11, 2026.
+Erel.
+
+Is this the end? Was my problem hunting cut short? Will my victory be incomplete because I could not work on the adventure mode of Wonderscape?
+The goal is clear. The ideas that can help me get there are also clear. But should I give up on it, or work on it?
+The complexity of the steps are making me freeze, again. How long will I let this happen? I froze in front of the cities, and now, I am frozen in front of adventure itself.
+I told myself that I will not run, that I will give the game a worthy celebration. I have 4 days left before the game's 4th year anniversary. Unwavering determination is more important than ever.
+
+Wonderscape battle plans.
+
+When the battle begins, a list of unlocked characters will be made. This list is called the master queue. Every character who will participate in the battle will have their signiture removed from the master queue.
+If story mode is chosen, characters from the current city will be added in the master queue along with the city champion. The first signiture to be taken away from the master queue belongs to the character chosen by the player. The game will then randomly choose a signiture for the duration of the story, avoiding the city champion's signiture until it is the only one left.
+If battle mode is chosen, there is only one match. The player is allowed to choose a character and opponent. Just like in story mode, the same character cannot fight against itself.
+A battle can have multiple rounds. The player must win or lose a certain number of times before the battle is completed. Time outs and draws will not be counted.
+Every defeated opponent will be included in the player's roster. When a city champion is defeated for the first time, the next city will be unlocked. Previous cities can be visitted again in story mode.
+Every city unlocked will grant additional permissions for the player. These include the ability to use weapons, magic, or teams. The number of team members will also depend on the number of cities unlocked.
+Permissions can be configured in the options menu. All unlocked permissions are enabled by default in story mode. They are only customized in battle mode.
+When multiple characters are chosen as allies, they will either fight one by one in story mode, or engage in battle together in battle mode. Multiple characters as opponents is only allowed in battle mode. Just like in story and single-character battles, the same character cannot have their signiture removed twice from the master queue.
+
+Strategy.
+Write down every passing thought with no filter applied. Trust that doing so will spill out both known and hidden ideas from my mind. Once all thoughts are written and the mind is clear, read what was written and find an aswer, or at the very least, a clue that could lead to the answer.
+
+So my score class acts as a save data and game configuration manager. Variablesare divided into 2 sections, the first one for the save data, and the second one for the game configuration.
+The master queue belongs to the game configuration. It should be easy to write a preparation function that would obtain all unlocked characters, as well as the draw function that will remove a signiture and use it for battle.
+The reason why I cannot think about what to do next is the structure of my game system. The game system expects the following structure.
+Load game.
+If the player chooses to start the game, play game.
+While the game is running, game loop. When the pause button is pressed, pause game. When the resume option is chosen, resume game. When the game is canceled, reset game.
+Every game loop, game winning. When game winning is true, finish game. Afterwards, reset game.
+The problem? Wonderscape has multiple rounds and battles. I am weaving a complicated thread to make the game restart itself as long as all battles and rounds are not completed.
+My game winning conditions for Wonderscape are the following. Rounds won equal to total rounds, or round lost is equal to total rounds, and story mode is false.
+My play game function for Wonderscape does the following. Display a menu with different battle options. The preparation for the game changes based on the option chosen.
+For story mode, only the player character is chosen and should be removed from the master queue. The opponents should not be chosen by the player and also be removed from the master queue.
+For battle mode, both player and opponent characters can be chosen and must be removed from the master queue. For battle options where allies, opponents, or both are randomized, do not ask the player to choose what is randomized. Instead, randomly choose character signitures and remove them from the master queue.
+The vision is starting to appear in my mind. Finally! Looks like my strategy is working.
+That is just the signiture drawing logic. I still have to figure out how to manage all battles and rounds for story and battle modes. They both handle every encounter differently.
+For story mode, draw one signiture and set it as the opponent, repeat the battle a certain number of times depending on the number of rounds required. Draw another signiture and continue to the next battle, until the city champion is found, at which story mode will be set to false, fulfilling all the game winning conditions and unlocking the next city.
+In battle mode, story mode is false by default, so simply completing the number of rounds by victory or loss will fulfill the game winning conditions.
+The vision is clearer. I reviewed the battle plans and updated a few paragraphs. I just added that the story mode will add the characters from the current city into the master queue.
+I realized a problem. If a few characters got unlocked in city 1, having all characters from city 1 added to the master queue will cause them to appear multiple times accross the battle. It is important to make sure that both adding and removing only happen once per character.
+Looks like I need to improve the preparation function for the master queue. No matter what, do not allow the same character to appear twice.
+Suddenly, more part of the vision became clear. The remaining problem belongs to the character creation function. There are 2 ways to make a character. Using a menu, and using a summoning spell.
+All summoning spells are expected to create characters that are already unlocked, or characters that cannot be played. Summoned characters should have a way of preventing themselves from appearing in the master queue. They should not be unlocked.
+Cloning spells are also considered summoning, so defeating a clone should not unlock the original. Thankfully, the game already stores the player and enemy signitures, so all summons will be ignored. The only character that can be unlocked is the enemy's signiture.
+Finally! The mind is clear, and all ideas are written. The vision is most clear as well. The strategy was successful!

@@ -1,0 +1,38 @@
+Hi. I just recently completed a scary task, making my entire fighting game translateable. Now I have 3 variations of english and watching everything change is so cool!
+By watching I mean the screen reader is reading different text depending on the language and I would imagine the text in my mind too.
+But now an even more scary challenge is ahead.
+Long ago, which is not exactly that long ago but it felt like it was long ago, I did not know about the legendary cast method! That method that can extract another data type from an existing data type. That is a mystery, but I understood the purpose.
+If you hand over a data type to cast and it has a connection to another data type, for example, double, you might be able to convert it into int.
+But now? Now that I have made an interface for every game concept, that game concept can be anything. It can be an item, a projectile, a character, or a spell. Most importantly, the cast method supports it!
+This caused an earthquake in my entire system. Why have I not learned of this sooner? If I did, I would have a stronger foundation! But because I have not, I learned just how important the cast method is. Maybe it is not all bad that I went through the struggle first.
+But now! Now with the cast method in my possession, this solves another problem. Too many arrays!
+In my fighting game, I have several arrays of objects. I have a character array, an ally array, an enemy array, a projectile array, and a wall array.
+I run loops on each array every time I need to check for collisions. But over time, I have realized that I might add more arrays and managing the loops for each one will be difficult.
+So, I decided that I need a tree instead. Since every game object shares a common interface called a game concept, I can make a game concept tree.
+The tree contains branches, and each branch holds an array of a certain type. For example, an ally branch, an enemy branch, a projectile branch, and a wall branch.
+Right now, looping through an array starts from 0, but I realized that starting from the last element of the array is better. Every element is removed when its health reaches 0, and restarting a loop just because an element is removed will waste the opportunity for other elements to be removed as well.
+This means that each branch of the game concept tree needs to know its number of elements. While calling the length method on an array is possible, storing the length in memory saves time, especially since many functionalities of the game needs to know the total elements of a branch.
+The functionalities includes collision checking, tracking, and looping through the elements. This means that I should make a branch object, which can track the element count by itself, as well as loop through them to remove any element with 0 health.
+Simply making a game concept tree is fine, but I can see the possibilities that can result from a successful implementation. Characters will be able to track projectiles and walls as easily as allies and enemies, potentially influencing them, just like how a mage can cast a spell on an enemy.
+If a mage can cast a spell on a wall, this means that the tree can handle the wall loop. I will only need to worry about how the wall should react to the spell and what the spell itself should do.
+This game concept tree will solve so many problems and open so many opportunities. It is the reason why thoughts are filling my mind right now.
+I feel like I can see so many things and I need to be careful, because my next actions to build this tree could make or break the entire game.
+My plan right now is to copy the original code of the system, while working on the new version. This way, I can restore the original version if something goes wrong, and I will have a reference of the original code that needs further improvements.
+One more reason why I am hesitant is because there are systems relying on the old list of arrays, like the score system itself. Suddenly transforming them into a tree could cause unpredictable results. I need to slowly transform the system.
+What a complicated subject to think about.
+
+To challenge my idea, I entertained a possibility. Adding traps!
+Traps does not sound that hard to make. If the system allows, it is just a matter of collision checking, and since I already have a force system, the trap can apply a hold force to anyone that will step on it and even spawn several projectiles somewhere.
+I even have a spell right now that flies and spawns a projectile above the place where it hits a character, making a double hit for that character if both of them connects.
+The system is already strong, but I need it to be stronger.
+
+We always tart with a blank slate where we put pieces and we discover how to make the pieces make new pictures by letting them connect with other pieces without specifying too many restrictions. Reminds me of puzzles. I used to be a puzzle player before being a programmer. I realize that ideas can belong in a big puzzle set if I change their shape enough for them to be compatible. We begin with a fighting game where characters and weapons are their own thing, but since they are like puzzle pieces, they must eventually get a common shape where every other piece can connect. That sounds like an amazing idea to work on.
+
+Back in may this year, I did a mental experiment. I pretended to be a warrior. I made myself forget programming and wrote things down, then I spoke to the programmer and gave him advice, then looked back and forgot about the advice.
+But now that I am starting to build a more connectable system, I remembered the advice. The warrior said that I should give my characters a bag so that they can throw things at their opponents like wires, knives, sand, or a grenade.
+That would be special, right? Suddenly, we have resources. The game will begin to feel even more real if someone can pull out something out of nowhere. No more relying on what you can see on their hands or what they can cast as a mage.
+Mana potions will exist and that will be a very special thing to have if you use magic.
+There might even be an item store and suddenly the point system I am planning to one day build might turn into a cash system.
+The idea is just growing up to become a very wonderful thing to imagine, but if I cannot even mine this ground in front of me and make a strong system using the game concept tree, I may never get there.
+But I want to get there too...
+

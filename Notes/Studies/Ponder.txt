@@ -1,0 +1,56 @@
+March 30, 2026.
+My mind is full again, so I need to write down my thoughts. I am thinking about my dream game, Wonderscape. I cannot continue development, because I have not decided on the damage system yet.
+If the game only needed a certain number of damage types, it will not be hard to implement them. The most basic types of damage I can imagine are power and slice.
+Power will simply reduce your health once it becomes stronger than your defense. Slice, after overpowering your defense, will cause a wound.
+Sadly, Wonderscape is going to evolve. I just want to prepare a strong system before that evolution. It is hard to do that when I can clearly imagine the future, that I am falling into a trap.
+I can see a list of damage types that can grow forever. I will write healing medicines for each. Then, I will need to account for multiple damage types sharing a common trait. Power and slice damage types can be healed by the same medicine, while a certain poison can only be healed by a certain medicine.
+That is not the only thing that can happen. The character can react to attack. Being stunned is one of the reactions. A punch can do that, a sword can do it, an electric shock can do it.
+What are the common traits of all attacks? I need to figure out just that. Then, all my problems will be solved. If I treat them as different things sharing some traits, they will be easier to manage.
+Effects are related to attacks. All of them must have something in common, and medicines for effects as well.
+Ice can stun and freeze. Fire can stun and burn. Freeze and burn can be combined to become temperature. The temperature of a character can influence all stats and actions.
+But what about lightning? It can stun, burn, and slice. It will have effects on metal. Making a game is hard.
+Will I settle for a simple fighting game? If I can do that, I will have an output. A simple, but fun, output. No need for a complex damage system, and no need to plan. Power and slice are easy to implement systems.
+But even then, poison exists. Poison will have variations, and each variation will need a medicine. And once poison is solved, every attack type is solved.
+Planning now will head to a future where my problems are solved. Not planning now will head to the same future, eventually. Maybe the second choice will have better outcomes. But I cannot get rid of my thoughts about the future. I need to prepare for it.
+I can see a list of wounds in the left side of my mind, and a list of medicines on the right side. Maybe, the wounds and medicines must interact. The wound must ask the medicine if the requirements to heal it are met. If the requirements are met, the wound will weaken and disappear. If the requirements are not met, the wound may do nothing, or become worse.
+Is that the common trait? Wounds and medicines interacting with each other? Then that makes things easier for me. Now, I just need to figure out the identifier for all wounds.
+I can use an enumeration. The first entry is called general wound. The second entry, and the following entries, can be anything else. It can be special wound, general poison, special poison, general curse, or special curse.
+The medicines can use the same enumeration. When evaluating medicines, wounds will just have to check if a medicine shares the same enumeration value. And of course, specific wounds can have more than one effects and conditions on the character, just like medicines.
+Maybe I will need a wound and medicine database. I just need to make a system that can handle the database. That sounds like a future problem. But I am writing these thoughts now, so that I will not have to start from scratch again.
+A list of shields can do the same against attacks that are not wounds. Power is not a wound, but there might be different types of power. There might be general power, special power, and more.
+The shield just have to ask the attack if they have opposing natures. If the answer is no, the shield will reduce the attack power. So, there are 4 lists in total. Shields, attacks, wounds, and medicines.
+Now the wounds are dealt with, the stun follows. When I think about it, being stunned is just the inability to move. It is like setting speed to 0. Does this mean there is a speed up effect? Or an effect that sets speed to infinity?
+If that is the case, then everything I have been thinking about is basically just a stat modifier. Power for decreasing health, wound for decreasing health over time. But what about a health dividing curse? It is a permanent modifier for health until it is removed.
+This changes the lists I have. Wounds, medicines, attacks, shields, temporary stat modifiers, and permanent stat modifiers.
+All of those things can be classified as good and bad effects. That is important. In the future, there might be a spell that can erase all good effects, or all bad effects. But what if there is a spell that erases all fire effects?
+The world I am creating is very complex. I need a very complex system to handle the entire world. Will I make a rune system? This sounds like a good idea. Maybe, players can learn all the runes, and they can make their own spells.
+I would like to see that, someday. Spells I did not make. Maybe spells that can break the game rules.
+How did real video games handle this kind of problem? A list that goes on forever? How did they make a foundation for that list? What was their secret?
+A list is a container for items that share a common trait. That is why I need to figure out what attacks and effects in my dream game has in common. I know that it will evolve, and I must prepare. How do I prepare a foundation for an entire universe?
+I know games that did not answer this question, but they still managed to be enjoyable. One of them is a survival game. Simply sitting down on a waterfall is enough for me. The crafting system there was enough. The hunger and thirst management is enough.
+The other game is an adventure game with magic elements. It is complex, but the foundation is simple. It is not realistic, but it has so much content. Once you explore a single content, there would be more to discover.
+Those games know what they want. Does Wonderscape know what it wanted? Without the complexity, what is it? What is it about?
+Wonderscape is about a world where magic became accessible, turning all dreams and nightmares into reality. You can either join a guild to fight against nightmares, or become the creator of nightmares. Becoming a creator of nightmares is a difficult path to walk. There will be restrictions if you do that.
+If players are allowed to make their own nightmares, the game is more interesting. They dictate what happens. The game from the last year will not be the same on the next. They will also gain knowledge about the game systems that are hard to find.
+The game is just about building a place where players can have a lot of fun. And what is fun? It is using the tools around you to enjoy yourself. Even when the tools are broken.
+Yes, wonderscape will evolve, but is it possible to keep it simple while it grows? The survival game did not have realistic physics, but the sound of rushing river was enough. The food and thirst system did not take consumeable and liquid variations into account, but managing them was enough.
+Is it possible to have a single type of wounds, and a single type of medicines, while fighting nightmares with their own set of skills? Maybe. Maybe, that is all I needed. The purpose of the game.
+Aside from the game purpose, something else came to mind. The force trading system I have created.
+
+March 31, 2026.
+Law 3. Every force has a counter force. With this law, I created a force trading system. It is fun to play with.
+I can imagine a fire spell hitting a magic barrier. The magic barrier not only withstands the fire damage, but it reflects the fire damage back at the attack. Eventually, the fire spell will run out of health and disappear.
+Another ice spell hits a much weaker earth barrier. 1 percent of the ice damage affects the earth barrier, while the remaining 99 percent of it is reflected back at the ice spell. After the ice spell disappears, the earth barrier will have less health, but it does not mean anything.
+A lightning bolt hits a ball of fire. They have equal power and defense, so they cancel out each other. A gust of wind hits a very weak plant wall, and not only does the gust destroy the plant wall, it also gets to continue attacking until it runs out of power.
+But the best part is when 2 players actively power their attacks in the middle of a struggle. Fire ball hits earth spikes. Earth spikes begins to overpower fire ball. Player 1 charges fire ball further. It begins to overpower earth spikes. Player 2 charges earth spikes further. This struggle will continue until one of them wins.
+Maybe, I do not need to have a lot of poison variations, when the joy of playing lies somewhere else. Poison variations can wait. After all, Wonderscape knows what it wants. No other game in my community has done this before.
+Yes, this sounds like a very good solution. I have the force trading and the nightmare fighting. I may even allow players to carry each other. There is so much more to Wonderscape than just poison variations. Maybe, that is all I needed.
+Now, back to the foundation. Before all of those complex systems can be built, what foundation will I need for the damage types? Maybe I will start simple. I must identify the stats of a character, because different damage types will just modify them.
+There is health, power and defense. There is also speed, mental power, and mental defense. Last is wisdom.
+After those 7 stats, there are 3 lists. A list of protections, a list of conditions, and a list of traits.
+Protections will be scanned whenever the character is hit by an attack. The protection will evaluate the attack to decide if the character is protected or not.
+Conditions will modify the 7 stats. Conditions can be identified as good or bad. Spells can add or remove conditions.
+Traits are like conditions, but they are built in. There might be a trait that makes a character afraid of fire. Another one may cause a character to be happy when seeing food.
+This feels solid. No power, no slice, no temperature. The upcoming poison, medicine, curse and blessing variation feels more manageable. All they do is change 7 stats. The interaction between healing and suffering feels more manageable as well.
+Finally, I can stop thinking. Finally, the future is clear. The fortress will stand strong. I made a list that is small enough to manage and big enough to be flexible.
+Wonderscape will achieve so many things. I can see it. All thanks to a stable foundation. And I have created this foundation after a long time.

@@ -1,0 +1,35 @@
+I am a blind music composer. I use fl studio. It is not accessible to screen readers, but I have memorized the keyboard commands and the interface.
+Since I cannot modify the song tempo settings in fl studio, I would use a program (little piano) to make a midi file that uses my desired tempo. Specfiying the instruments and drum I would like to use is always a bonus.
+It has become my habit to save my musical scores in midi files so that they can be reused. Playing a midi file version of the song is always a nice bonus.
+There was a time when fl studio's export to midi feature was easy to use, but it has become complex after having introduced its own midi synthesizer. On one hand, little piano would allow me to influence the instruments of fl studio by making its midi synthesizer choose the instruments I wanted. On the other hand, exporting to midi requires me to use the system synthesizer, which is impossible do to the settings interface being inaccessible.
+The best thing I can do is save the midi notes of one instrument and combine them using an online midi merger (ofoct.com). Since every midi file saved would use the first channel and instrument (qr1 piano1.mid), I have to use 2 separate programs to move them to a different channel (midi editor) and then modify the instrument (piano role composer).
+Now, ofoct.com is down. I have realized that I can no longer rely on it. This gives me an opportunity to come up with a solution that would solve all 3 problems at once. Tempo control, instrument control, and merging, all in one place. Adding more features is always a bonus.
+I want an html webpage that uses javascript and does not need any libraries to be downloaded. I will specify the design of the webpage.
+
+Main section.
+On the top is a heading that says Little Composer. Below this heading is the following buttons.
+Import. This button will open the file browser so that I can import up to 10 midi files. The webpage must not allow more than 10 files to be imported and will warn me if I try doing that. Format 0 and format 1 midi files can be recognized by the parser.
+Edit. This button will show the global edit controls to edit the master tempo and other settings.
+Export. This button will cause the merged midi file to be downloaded as a format 0 midi file, and it always has the file name "Composed.mid".
+
+Control section.
+This is below the main section. Here, 3 possible set of controls will appear. The track controls, the global edit controls, and the local edit controls.
+This section always begin with a heading with the name of the controls currently in display.
+
+The track controls will list the imported files and below each file name is a list of action buttons.
+Up. Move the file up when it is not the first item.
+Edit. Open the local edit controls with this file as parameter.
+Down. Move the file when it is not the last item.
+Delete. Remove the file in the list with a confirmation message to prevent accidental deletion.
+
+Global edit controls.
+This solves problem 1, the tempo of the song, plus some additional features. Here are the controls.
+Bpm. A slider ranging from 60 to 300. The default is the specified speed in the file.
+Transpose. A slider ranging from -12 to 12. The default value is 0, and it will shift all the notes by a certain number of semitones.
+Save and cancel. These buttons will bring back the track controls and one of them will save the changes, the other will not.
+
+The edit controls will take one file and modify the following parameters.
+Chosen instrument. When the channel is not the drum channel, it will display all the 127 midi instruments, otherwise it will display the drum instruments. By default, it is the instrument specified in the midi file.
+Channel. Moves the channel. By default, it is the channel specified in the midi file.
+Save and cancel. These buttons will bring back the track controls and one of them will save the changes, the other will not.
+

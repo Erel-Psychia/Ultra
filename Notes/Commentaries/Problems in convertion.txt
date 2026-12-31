@@ -1,0 +1,20 @@
+Problems of my library right now.
+I started working on making audio games back in 2019. I have written code libraries. They are reusable pieces of code with their own purpose, such as speaking a given text, playing a given sound, and controlling the laws of physics in a game.
+It took several years to publish my first audio game. I have made some, but they got abandoned. It is not until 2024 that I would publish my first audio game, followed by the second and third in 2025.
+Back then, I shorten my variable and function names. I memorized them all. I know what something meant, and when I find errors, they are easy to fix and improve, because I made them.
+Recently, some people suggested that I write clearer code. I started to write longer variable and function names. When I read the code, I liked how I don't have to search my memories to know what something does.
+I want that. I want to use the rest of my mind in making more games instead of memorizing a dictionary of variable and function names. So, I created code library version 2.
+The goal is to slowly convert code library version 1 and make it easier to read and understand. Starting the process was not hard. I already know what I wanted to add and improve. Here are the following things I have already done.
+1. Switches can be called on or off in display, while they are 1 and 0 in data. 1 and 0 is smaller than on or off. Converting functions for these values are also added.
+If I have a settings file, loading and reading it would take less time, because the data is smaller. Saving a settings file is also easy when converting on or off to data.
+2. Since my games share a common system, that common system must be inclusive when it comes to the different needs of my games. An example of this is the idle loop, or what the program does when the game is running in the background. It might check for touch screen gestures, stop speech when a control key is pressed, turn off all sounds if the window is not in focus, exit the game on alt plus f4, or make sure that the memory usage of the game is low.
+It is also possible to prevent an instance of the game from running if the game has been ran. This way, players can only use one instance of the game. They cannot play 2 copies at the same time.
+3. I made a better keyboard system. It is possible to hold down a key, and after 1000 milliseconds, the key press will repeat. After 700 milliseconds, it will repeat again, and the next 500 milliseconds, and the next 300 milliseconds, until it reaches 50 milliseconds.
+Of course, I do not know how exactly the repeat speed acceleration works, but the idea is to allow acceleration while holding down keys. It is not a necessary feature, but an additional one that adds an extra touch of awesomeness to games.
+4. An easier to understand code for keycode to key name translations. Programs use key codes to recognize keyboard input, such as 13 for enter. On display, they are translated from 39 to backspace, for example.
+It is also possible to translate key names back to keycodes, thanks to the dictionaries in the code. There are 2 types of key names. System names, like KEY_1, and friendly names, like 1.
+
+Right now, I am facing problems. As long as I cannot solve these problems, the rest of code library version 1 will not be converted, and game development will be much slower than I wanted it to be. Because of that, I will now write every problem I am facing and the ways I imagine for them to be solved.
+In programming, we have floating point numbers, used for storing decimal values. In code library version 1, specifying the location and size of a sound or object is done with floating point numbers. But I want to improve on that in code library version 2.
+Instead of just floating point numbers, I want to make an entire position structure, complete with size information. It will be used by both sounds and objects. But the process of that is so complex, it is giving me a headache.
+

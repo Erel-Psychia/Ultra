@@ -1,0 +1,10 @@
+Clipboard tips.
+The clipboard is a temporary storage for text, files, and images, as long as the files are offline.
+Here are the things you can do with your clipboard.
+You can copy a selected text to your clipboard by pressing control plus c. You can then paste it into another document by pressing control plus v.
+To select a specific text, use shift plus arrow keys. Additionally, use control plus left or right arrow to select words.
+Tip: Control plus left or right arrow will scroll by word without selecting any text.
+You can select all the text in the entire document by pressing control plus a.
+In an edittable document, you can cut the selected text using control plus x. Cutting means the text will be removed from the document, but will remain in your clipboard for later pasting.
+If you have clipboard history enabled, you can press windows plus v to view all the things you have copied to your clipboard and paste one of them.
+Keep in mind that there might be more secrets to your clipboard.

@@ -1,0 +1,95 @@
+Library list for my game systems.
+This document is about my shared game library that all my games use.
+
+System center.
+1. Callback.
+Common function signitures, used for making function callbacks.
+2. Translator.
+A translator class that can turn a given key into a translated result. The result can be direct (static), context (formatted), and expressive (dynamic).
+
+System basic.
+1. Runtime. Includes callback.
+Check if an instance of the game is already running. If not, display a window that can be used to interact with the game.
+Display an error message with the option of automatically closing a game after the message is displayed. More information is given when the game is ran in debug mode.
+
+2. Keyboard.
+Used for managing key press configurations such as custom repeat time, repeat speed, and repeat speed acceleration.
+Providing shortcuts for most-commonly used keyboard commands.
+
+3. Speech.
+Used for providing text reading functions that respects the user's screen reader preference.
+Providing easy ways to configure voice settings.
+
+4. Screen.
+Used for translating touch screen gestures into keyboard commands for the game to interpret.
+
+Function basic.
+5. Clock.
+The ability to convert milliseconds into user-friendly time, complete with years, weeks, days, hours, minutes and seconds.
+
+6. Chance.
+Providing an easy way of checking for probabilities of actions, for example, 1 out of a hundred chance of allowing an action to be performed.
+
+7. Invert.
+Gives the ability to invert a number, once minimum and maximum values has been specified along with the number to be inverted.
+
+8. Join.
+Gives the ability to join switches and numbers for easy management.
+
+9. Mathematics.
+Provides the ability to get the percentage of a number based on the current and total amounts.
+Provides the ability to obtain the multiplicative inverse of a given number.
+
+10. Rotation.
+The ability to rotate coordinates and convert rotation values into friendly text.
+
+11. Words.
+The ability to create a dictionary, where words can have multiple pronunciations.
+
+System compound.
+12. Handle.
+Combining the functionality of Runtime, Keyboard, Speech and Screen.
+Providing a regular loop function to monitor for interaction events, like keyboard presses or screen gestures.
+The ability to use the profiler and monitor the game's performance.
+
+13. Sound.
+The functionality of Handle.
+Functions for loading, playing, and manipulating sounds in different methods.
+
+14. Window.
+Combining the functionality of Handle and Sound.
+Providing the ability to create messages and menues for user interaction.
+
+Function compound.
+15. Game.
+The functionality of Window.
+Providing the ability to convert switch indicators into switches and back.
+The ability to check for game updates.
+Loading and saving of configuration files for a game.
+Menu presets for common actions, such as the main menu and modifying game configuration.
+A game manager that uses common signitures to run flexible games.
+
+16. Stereo.
+Combining the functionality of Sound with the ability to rotate coordinates and position sounds in a 3d environment.
+
+17. Audio.
+The functionality of stereo.
+Providing the ability to manage sounds for a particular group.
+
+World basic.
+18. Item.
+Common properties for game items such as defense, health, and position.
+
+19. Universe.
+Provides the ability to specify gravity and time factors.
+
+Tools.
+20. Data player.
+Used for playing sound package content.
+
+21. Pack file manager.
+Used for making packages that contain game assets.
+
+22. Text assistant.
+An all in one tool where I can reformat text, combine libraries into one for greater analysis, count the characters in multiple files and more.
+

@@ -1,0 +1,15 @@
+Red health Ruby
+Dark blue mana Sapphire
+Brown yellow physical attack Tiger Eye Stone
+Honey yellow magical attack opal
+Pink physical defense Spinel
+Blue magical defense Aquamarine
+Dark purple hit chance Garnet
+Dark yellow dodge chance Blond Jade
+Blue purple defense break chance Grape Stone
+Dark green defense break damage Olivine
+Golden yellow toughness Topaz
+Black critical hit chance Obsidian
+Orange critical hit damage Sunlight stone
+White critical hit resistence Moonstone
+Emerald green speed Turquoise

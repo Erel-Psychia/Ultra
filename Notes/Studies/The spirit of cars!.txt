@@ -1,0 +1,86 @@
+February 28, 2026.
+Main idea.
+I am blind. One of my dreams is to drive and race. Because it is impossible, I made a game out of it.
+I need to learn everything I can about cars. Lack of sight must not stop me from dreaming.
+Cars are rounded rectangles that can take us where we need to go.
+A car has many parts, and each part has a role to play.
+If I am going to improve my racing game, I need to learn at least the important parts and how they can affect the player experience.
+
+Present situation.
+The following is the information that my game cars can hold.
+Acceleration, deceleration, top speed, health, full health, shielding amount, speed boost amount.
+In my game, cars can use stored energy to repair themselves after a crash.
+The same stored energy can be used to create a shield that will protect them against bumps until the power of the shield runs out.
+The same stored energy can be used to temporarily boost the car's speed until the energy runs out.
+Based on my description of what cars are, I know that I am not good with memorizing vocabulary. But I will do everything I can for my racing game.
+I cannot learn complex vocabulary, but I can learn what cars truly are. I will not use my brain to learn, I will use my heart.
+
+Goal.
+Focus on the purpose of cars and come up with stats later. Write down every passing thought.
+
+Thinking.
+Behind every object is a purpose. Focusing on that purpose will help us understand what the object needs to be, and how the purpose can be achieved with the fewest worries possible.
+In the far away history, humans would use their feet, the water waves, and the help of animal legs to move from one place to another.
+Then, they made a round rectangle that would carry themselves, and their belongings, to where they need to go.
+They understood a purpose. An object must make contact with the ground. This object must make contact with the ground as long as travel is needed. The contact must not be stopped.
+They made a circle. As long as the object is moving forward, the circle will stay on the ground. The force of motion will move the round rectangle, and the circle will make sure that the object will stay on the ground properly.
+They called the circle a wheel. They called the round rectangle a vehicle. Then, motion with animal legs and vehicles started.
+Time passed by. Special air is discovered, the kind of air that can make flames. They call it gas. Then, the rounded rectangle left the animal legs and moved on to walking on ground.
+They need to make a way for gas to move the vehicle as long as motion is needed. They have the wheel, they have the vehicle, but they do not have the aid.
+They understood a purpose. The aid must turn the gas into flames. The flames must call outside air in, and the outside air will make the flame stronger. While doing this, the flames must send force to the vehicle. This will last until gas runs out.
+They made this aid, a box with many parts, and called it an engine. The vehicles that uses engines are called by many names. Out of all the vehicles, one of the smallest kind became popular, because people can bring it home, ready for moving. This vehicle is called a car.
+Humans will find fun in anything, and cars are no exception. They found fun in moving quickly. And so, racing existed. Vehicle masters will adjust car parts, and vehicle drivers will do their best to win the race.
+While cars are becoming known, flat rectangles called computers are also spreading. If there is something real in the world, there is also something real in the screen. Racing began to be seen on the screen, as films and as games.
+Time passed by. I learned how to program in the computer. I wanted to make a racing game for the blind. They will race with their ears.
+In the blind community, there are no good racing games, and I want to make a difference. They deserve to drive, even if just behind the computer.
+Now that the history of cars and my goal has been written, it is time to focus on the car parts that fulfill the purpose of moving.
+
+Thinking 2.
+Almost everything in the world is a level that can rise and fall, like water on a rectangle pool. The speed of a car is no exception. The time needed to reach full speed, and the time needed to reach stillness after motion, is also no exception.
+From what I have learned, these are known as acceleration and deceleration. The full speed is called top speed.
+I have also learned that car engines can be placed in three positions. Ahead, behind, and the center. I have difficulties in understanding why placement matters, but I know that it can change the speed of cars in some ways.
+Right now, it is time to solve that very problem. I imagine myself as a car. I am the round rectangle, and there is a box sending power through me.
+If the box is behind, speeding up is harder. If the box is ahead, speeding down is easier. For a good race, the levels of speed changes must be in the driver's control. It is best to put the engine at the center.
+Engine position is not the only thing that can change the speed of a car. Different engines perform in their own ways. Some will send their force to all the wheels, and others will send their force to only two of the four wheels.
+If only the back wheels are moving, the front wheels are encouraged by the back wheels. If the front wheels are turned, the car will spin out of control, because the front wheels cannot direct the car properly.
+If only the front wheels are moving, the back wheels are encouraged by the front wheels. They will only move when the front wheels are straight. Turning is slow and hard.
+All the wheels must move to make a car prepared for a good race. While turning is harder when the car is moving fast or the turn is big, it is easier than it should be, compared 	against a car where all the wheels are not working together.
+The engine is the creator of force that can make the car move, and the driver is the one controlling this force. The engine parts must work properly, and a substance that can help it work is oil.
+If two engine parts rub against each other without oil, the very small rough parts of their surfaces will make it hard to move. Oil makes the surface slippery. Special oil can also make it hard for flames to heat up the engine, making it last long in the race.
+The force created is also important. Powerful engines will make more force, but they will use more gas. After all, for one to exist, another one must provide. The engine will trade gas for power.
+The following stats has been discovered so far. Top speed, acceleration, deceleration, engine position, driving type, engine health, and engine power.
+These are simple words for a game screen, but simple is easy to consume for the mind. They do not need hard to consume words to enjoy a game. All they need is to understand the purpose of the car, and why they are driving it.
+The engine knows its purpose, so it is time for the other parts to know their purpose. I have learned that there is a system called suspension. It is the system keeping hold of the wheels, most likely. That system, I do not fully understand.
+One part of suspension I do understand is the pedals named clutch and brake. Clutch allows force to move the wheels, brake disallows force. If the system is broken, force is out of control, and the car will crash.
+One more part of the system I can understand is the gear. It is a head connected to the floor, secured by a soft material, like the material used on car chairs.
+Depending on its level, the gear will control the transmission of the force. Ah, transmission. One big word finally made its way into my proper understanding.
+The first level is used after starting the car. The second level is used when driving gently. The third level is used for driving fast on a road where there is not much obstacles. The fourth and fifth level is used for very straight roads where top speeds are safe to use.
+The two last levels of the gear are neutral and reverse. Neutral will let the momentum of the car and the wheels do the motion, while reverse is like the first level of the gear, but transmitted backwards.
+The last part I can find on the system is the hand brake. A raised hand brake does not allow the wheels to move even a centimeter. A lowered hand brake allows movement. There is a button on the end of a hand brake, for allowing a change of level.
+These are the discovered stats so far. System health controls how well the system is, when it comes to controlling the force transmitted from the engine to the wheels. Automatic or manual transmission makes the pedals or the gear available or hidden. And the hand brake simply specifies if the wheels are allowed to move.
+There are 10 stats in total. It is already plenty. Thankfully, the concept of idea separation exists. I will separate them later once they are all discovered.
+It is time to focus on the body of the car. There are obvious stats, like the strength of the body. A stronger body can take more bumps without losing health easily.
+Cars also have length, height, width, and weight. A heavy car is not easily moved away from its path of motion, but it is harder to move. A heavier car will also have more power when it bumps against another car.
+There are seven stats alone for the body of the car. Strength, health, full health, width, length, height, and weight.
+Interestingly, there are seven stats for the car engine alone. Top speed, acceleration, deceleration, engine position, driving type, engine health, and engine power.
+Only three stats are found in the car system. System health, transmission type, and hand brake status. It will be interesting to make them all seven, but I will see what else I can find.
+From what I have learned, and experienced in life, wind can resist motion. Water can also resist motion. Race cars are made with special shapes, to make wind resistance low enough for movement to remain fast.
+Aside from wind resistance, wind will also blow along with fast motion. When this blow is directed above the car, it becomes downforce. Race cars will use their special shape to have downforce increase. A strong downforce will keep the car on the ground, and motion will be easier.
+The opposite of downforce is lift. I have learned that race cars will have wings to lower the amount of lift that a car experiences. I have also learned that the speed of racing is similar to the speed of space exploring vehicles when they are sent to leave the earth.
+To leave the earth, vehicles will need a very high amount of force, and a very high amount of force will cause the wind to blow. It is like swimming in the wind. Cars must find a way to go with the flow of the wind, and change the flow, so that it will move without resistance.
+Ah, I see. I have never imagined that the wind can have a flow that we can follow. Then again, in the far away history, sailors that use boats must sense wind currents and river waves to find their way out of the water. It is interesting.
+Two stats has been discovered about the air. Wind resistance and downforce. Wind resistance includes lift and going against the flow of air. Lower wind resistance and higher downforce makes a better race car.
+One way of decreasing wind resistance is covering the underside of the car. If not much wind can blow under the car, there is no wind to resist. This shows how an extra equipment can change the stats of a car.
+Engine health and power can also be changed when wind is directed well enough to it. One more stat for the engine is needed thanks to this knowledge, and it is called wind skill. It is an unusual stat, but it exists in the real world in a form of unusual engine parts.
+Now, the engine has 8 stats, the car body has 7 stats, the car system has 4 stats, and the interaction with air has 2 stats. If I combine the stats for a car system, air interaction, and the engine wind skill, this creates the performance stats section with 7 stats.
+This is very delightful. I have at last discovered what my cars needed. Those are only the basic parts. Since my game uses the stored energy, a new section is needed, called the battery stats.
+The battery stats are battery capacity, current charge, charging speed, shielding amount, speed boost amount, lift amount, and explosion chance.
+Someday, cars in my game may encounter hazards on the ground, and they will have no choice but to use the stored energy to float. Flying cars is the dream of science fiction. There are more dreams, like cars that can pass through matter, but I will keep the rule of 7 for stats until more can be added.
+Despite my cars being basic, I can say that to my knowledge, only my game possess exploding cars when they are unhealthy or overused. It is also the only game that allows a player to win points that they can use for upgrading their car stats.
+In the future, these points may become known as gold, and the shop may include car parts, car improving services, and gas.
+I have also learned that gas has an octane level. A high level of octane makes a faster car, but a lower amount can damage the car.
+A new section of stats is needed, called resources. Current amount of gas, gas capacity, current amount of oil, oil capacity, current amount of cash, amount of equipments used, and number of equipments stored for use.
+Engine, body, performance, battery, and resources, for a total of 35 stats. I find it a happy event. Now, I have a goal for the future. All 35 stats must make it into the game.
+I know that the goal will take a long time, so I will start one by one. Since I have most stats for the car body, I will start by making a stats screen for the car body. I will think about the other stats later, but the first screen of the other stats will be the battery.
+Wait for me, cars. Soon, all of you will receive proper names and stats. Soon, all of you will make players happy, because I am preparing to change everything.
+

@@ -1,0 +1,18 @@
+Wonderscape digital items.
+Note: The original version of this document has been lost. This rewritten version attempts to present the original document in a much better form.
+I imagine 3 numbers, each representing the 3 dimensions. X, Y and Z.
+X is the dimension for the width, y is the dimension for the length, and z is the dimension for the height.
+Then, what will the fourth dimension be? It is commonly refered to as w. W will be another world.
+If x, y and z can represent a room, then w represents another room. If the 3 dimensions can represent a world, the fourth dimension will contain other worlds.
+While x, y and z can be used to measure the width, length and height of everything, w can represent the world address of everything.
+If an object has a w of 1, an x of 10, a y of 10, and a z of 10, the object is a 10 feet squareresiding in world 1.
+If a person has a w of 2, an x of 2, a y of 1, and a z of 5, it is a person who is 5 feet tall, 1 feet long and 2 feet wide, residing in world 2.
+What is music? Why is music so beautiful? Are the sounds responsible for making the music beautiful?
+What are the systems I have already created? Attack and defense systems are done. Character tracking system is complete. There is an item that gains momentum when punched.
+What do I have to do now? I have to teach enemies to destroy obstacles.
+I have to work on a new teleportation skill. It depends on the energy used. The more energy is used, the farther the teleportation is.
+How do I simulate escelators and elevators? I can used booleans to control where they are going. Is it up and down? I can also use item handlers so that they can carry people. It is also important to look for sounds.
+I want to add a smell class in the game. Each smell has their own value and word translations.
+Characters must constantly scan their surroundings to maintain awareness. Additionally, if a character has sixth sense, it will give them special information. Characters can also remember memories from the past based on what they observe in the present.
+Time for clothing stats! Clothes has fragrance, presentability, and size.
+Last but not least, item decay. All items must have timers that specify how long they can last before they decompose.

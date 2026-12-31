@@ -1,0 +1,24 @@
+Plans for the future.
+Once college has slowed down, here are the plans I would like to work on.
+
+Rule.
+The plans must be easy.
+
+1. Make an auditory user interface for my audio games.
+I hope to add everything from labels, buttons, check boxes, combo boxes, single or multi-select lists, radio buttons, sliders, edit boxes, progress bars, groupings, tables, tree-views, item-views, tabs, links, context menues, and so much more!
+The easy way to think about it is every control has common operations and you can interact with one using an interface. A control can have a parent and children.
+
+2. Make a rope string for my edit box.
+Rope strings are useful because they can make text editing faster, but the word rope string is not easy enough. I discovered something easier than rope string.
+We will use book instead. Every paper has a size, and the size will determine how many characters can fit in one line. Every paper has a length, and it will determine how many lines can fit in one paper. Every book has a capacity, and it will determine the number of papers that can fit.
+
+4. Make octrees for my game world.
+Octrees are very good because it can make searching for objects easier. But again, the word octree is not easy. I found a phrase that is easier than octree.
+A self-dividing square world that can increase and decrease in sections.
+
+5. Make an adventure game.
+That is the last goal. It is a multi-player world with so many requirements, but thinking like that will make game design go off track. I found something that will keep the goal in mind.
+Adventurers are allowed to prank the masters, cause trouble, grow stronger, explore the world, and build friendships.
+
+That is all for my future plans. More can be added at any time.
+

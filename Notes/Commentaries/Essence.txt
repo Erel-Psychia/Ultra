@@ -1,0 +1,23 @@
+So I have made several games and they have something in common, objects with stats. I realized that stats has a rule and I can summarize them like this.
+
+Essence is the total of something or someone. Stats are expressions of essence.
+For example, health might be essence x 0.3, stamina is essence x 0.4, and speed might be essence x 0.2.
+There should be an unused value called potential and it holds everything that was not multiplied. The total multipliers when added together is always 1.
+This means I need to make a flexible stat array. I might make a game with 2 stats, 20, or 200 if that seemingly impossible day ever comes!
+The point is the game will not know what each stat is called, but the master stat system must know that they are expressions of essence. The plan is for the game to hold an enumeration of stats and the master stat system will have unnamed arrays of floating point variables.
+The total multipliers are always 1, increasing or decreasing a multiplier on one stat will change everything else, and adding a unit to a stat will also influence the multiplier.
+Oh, I'm making something. It feels like a ball of semi-solid liquid that can remain itself and change shape.
+
+I realized something.
+Increasing health by 1 unit will decrease stats, which is fine, but potential is the only one that must decrease. No stat can increase past potential point without sacrificing other stats.
+Well, this calls for arranging the stats.
+White stats are the positive values. Positive health, positive stamina. Dark stats are mostly invisible and they are the inverse of the positive stats when they decrease.
+Let's say a character has 100 health originally, and then it decreases, that goes into the dark stat for health.
+Potential is a room for growth, but the dark stats express what was taken away. Increasing the level of a character, which is to say increasing the essence, would not restore the stats that got reduced.
+Increasing or decreasing the essence would affect every stat. Increasing or decreasing an individual stat would put and take values into the dark stats. Unlocking the potential would increase the stats that has received deditation.
+For example, a level up might increase stats by a few amount and increase potential by a bit larger amount.
+
+Now multiple factors are coming out of a stat, it calls for a stat class that can hold all the values and an array of them to make the essence structure.
+White factor, black factor, grey factor. The grey one is the rate of growth when essence increases.
+
+Oh wow, this is becoming complex, I don't know how to best do what I'm doing.

@@ -1,0 +1,477 @@
+SETS AND SUBSETS
+The Language of Sets
+Use of the word “set” as a formal mathematical term was introduced in 1879 by Georg Cantor. For most mathematical purposes we can think of a set intuitively, as Cantor did, simply as a collection of elements. So, by definition: A set is a collection of well-defined objects.
+Illustration:
+1. A set of counting numbers from 1 to 10.
+2. A set of an English alphabet from a to e.
+3. A set of even numbers
+4. A set of an integers
+
+Element of a Set
+Each member of the set is called an element and the ∈ notation means that an item belongs to a set.
+
+Two Ways of Describing a Set
+1. Roster or Tabular Method
+It is done by listing or tabulating the elements of the set.
+2. Rule or Set-builder Method
+It is done by stating or describing the common characteristics of the elements of the set. We use the notation A = { x / x … }
+
+Subsets
+A subset, A ⊆ B, means that every element of A is also an element of B.
+If x ∈ A, then x ∈ B.
+In particular, every set is a subset of itself, A ⊆ A.
+A subset is called a proper subset, A is a proper subset of B, if A ⊂ B and there is at least one element of B that is not in A:
+If x ⊂ A, then x ⊂ B and there is an element b such that b ∈ B and b ∉ A.
+NOTE1: The empty set, or { } has no elements and is a subset of every set for every set A, A ⊂ A.
+The number of subsets of a given set is given by 2ⁿ, where n is the number of elements of the given set.
+
+Illustration: How many subsets are there in a set A = {1, 2, 3 }? List down all the subsets of set A.
+Number of subsets = 2ⁿ = 2³ = 8 subsets
+With one element: { 1 } ; { 2 } ; { 3 }
+With two elements: { 1, 2 } ; { 1, 3 } ; { 2, 3 }
+With three elements: { 1, 2, 3 }
+With no elements: { }
+
+Ordered Pair
+Given elements a and b, the symbol (a, b) denotes the ordered pair consisting of a and b together with the specification that “a” is the first element of the pair and “b” is the second element. Two ordered pairs (a,b) and (c,d) are equal iff a = c and b = d. Symbolically;
+(a, b) = (c, d) means that a = c and b = d
+
+Illustration:
+a) If (a, b) = (3, 2), what would be the value of a and b.
+Here, by definition that two ordered pairs (a,b) and (c,d) are equal iff a = c and b = d.
+Hence, a = 3 and b = 2.
+
+b) Find x and y if (4x + 3, y) = (3x + 5, -2).
+Solution:
+Since (4x + 3, y) = (3x + 5, -2), so
+4x + 3 = 3x + 5
+Solving for x, we got x = 2 and obviously y = -2.
+
+Terminologies of Sets
+1. Unit Set
+Unit set is a set that contains only one element.
+Illustration: A = { 1 }; B = { c }; C = { banana }
+
+2. Empty set or Null set;
+Empty or null set is a set that has no element.
+Illustration: A = { } (A set of seven yellow carabaos)
+
+3. Finite set
+A finite set is a set that the elements in a given set is countable.
+Illustration: A = { 1, 2, 3, 4, 5, 6 }; B = { a, b, c, d }
+
+4. Infinite set
+An infinite set is a set that elements in a given set has no end or not countable.
+Illustration: A set of counting numbers A = { …-2, -1, 0, 1, 2, 3, 4, … }
+
+5. Cardinal Number
+Cardinal number are numbers that used to measure the number of elements in a given set. It is just similar in counting the total number of element in a set.
+Illustration: A = { 2, 4, 6, 8 } n = 4 ; B = { a, c, e } n = 3
+
+6. Equal set
+Two sets, say A and B, are said to be equal if and only if they have equal number of cardinality and the element/s are identical. There is a 1 -1 correspondence.
+Illustration: A = { 1, 2, 3, 4, 5} ; B = { 3, 5, 2, 4, 1}
+
+7. Equivalent set
+Two sets, say A and B, are said to be equivalent if and only if they have the exact number of element. There is a 1 – 1 correspondence.
+Illustration: A = { 1, 2, 3, 4, 5 } ; B = { a, b, c, d, e }
+
+8. Universal set
+The universal set U is the set of all elements under discussion.
+Illustration: A set of an English alphabet U = {a, b, c, d, …, z}
+
+9. Joint Sets
+Two sets, say A and B, are said to be joint sets if and only if they have common element/s.
+A = { 1, 2, 3}; B = { 2, 4, 6 }
+
+10. Disjoint Sets
+Two sets, say A and B, are said to be disjoint if and only if they are mutually exclusive or if they don’t have common element/s.
+
+OPERATION ON SETS
+Sets can be combined in a number of different ways to produce another set. Here are the basic operations on sets:
+Union of sets
+Intersection of sets
+Difference of two sets
+Complement of a set
+
+A. Union of Sets
+1. Union of sets A and B, written A ∪ B, is the set containing the elements that are in A, or in B or both A and B. Combined element/s A ∪ B =
+
+Food Set Illustration:
+A = {spaghetti, burger, pizza, pancit canton, chao pan}
+B = {spaghetti, pizza, siopao, pancit palabok, sopas}
+A ∪ B = {spaghetti, burger, pizza, pancit canton, chao pan, siopao, pancit palabok, sopas}
+
+Operations on Sets Example 1:
+A = { 0, 2, 3, 4, 5, 6}
+B = { 1, 2, 3, 7, 8 }
+A ∪ B = { 0, 1, 2, 3, 4, 5, 6, 7, 8 }
+
+Operations on Sets Example 2:
+A = { b, e, l, l }
+B = { y, e, l, l }
+A ∪ B = { b, e, l, y }
+
+2. Intersection of sets A and B, written A ∩ B, is the set containing the elements that are in both A and B. Common element/s A ∩ B =
+Food Set Illustration:
+A = {spaghetti, burger, pizza, pancit canton, chao pan}
+B = {spaghetti, pizza, siopao, pancit palabok, sopas}
+A ∩ B = {spaghetti, pizza}
+
+Operations on Sets Example 1:
+A = { 0, 2, 3, 4, 5, 6}
+B = { 1, 2, 3, 7, 8 }
+A ∩ B = { 2, 3 }
+
+Operations on Sets Example 2:
+A = { b, e, l, l }
+B = { y, e, l, l }
+A ∩ B = { e, l }
+
+3. Difference of Sets
+Difference of set B from set A, denoted as A - B, is the set of elements in A, but not in B. Missing element/s A - B =
+Food Set Illustration:
+A = {spaghetti, burger, pizza, pancit canton, chao pan}
+B = {spaghetti, pizza, siopao, pancit palabok, sopas}
+A - B = {burger, pancit canton, chao pan}
+
+Operations on Sets Example 1:
+A = { 0, 2, 3, 4, 5, 6}
+B = { 1, 2, 3, 7, 8 }
+A - B = { 0, 4, 5, 6 }
+
+Operations on Sets Example 2:
+A = { b, e, l, l }
+B = { y, e, l, l }
+A - B = { b }
+
+Difference of set A from set B, denoted as B - A, is the set of elements in B, but not in A. Missing element/s B - A =
+Food Set Illustration:
+A = {spaghetti, burger, pizza, pancit canton, chao pan}
+B = {spaghetti, pizza, siopao, pancit palabok, sopas}
+B - A = {siopao, pancit palabok, sopas}
+
+Operations on Sets Example 1:
+A = { 0, 2, 3, 4, 5, 6}
+B = { 1, 2, 3, 7, 8 }
+B - A = { 1, 7, 8 }
+
+Operations on Sets Example 2:
+A = { b, e, l, l }
+B = { y, e, l, l }
+B - A = { y }
+
+4. Complement of a set
+Complement of a set A, written A', is the set of elements in the universal set U that are not in A. Missing element/s that are in U.
+For a set A, the difference U - A, where U is the universe, is called the complement of A and it is denoted by Aᶜ. Thus Aᶜ is the set of everything that is not in A.
+Example:
+Let U = { a, e, i, o, u } and A = { a, e }, then Aᶜ = { i, o, u }
+
+CARTESIAN PRODUCT
+Cartesian Product
+Given sets A and B, the Cartesian product of A and B, denoted by A x B and read as “A cross B”, is the set of all ordered pair (a,b) where a is in A and b is in B. Symbolically:
+A x B = {(a, b) | a ∈ A and b ∈ B}
+
+Illustration:
+If A = { 1, 2} and B = {a, b}, what is A x B?
+A x B = {(1, a), (1, b), (2, a), (2, b)}.
+How many elements in a A x B?
+
+Example 1: Let A = {1, 2, 3} and B = {a, b}. Then
+A x B = {(1, a), (1, b), (2, a), (2, b), (3, a), (3, b)} .
+
+List down all the subsets of a set A = { a, b, c, d }
+If A = {1, 2, 3} and B={i, o, u}, find A x B.
+Let U = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}; A = {1, 3, 5, 7}, B = {2, 4, 6, 8}, C = {3, 6, 9, 0}. Find the following:
+
+FUNCTIONS AND RELATIONS
+=======================
+
+--------------------------------------------------------------------------------
+1. RELATION DEFINITIONS & NOTATION
+--------------------------------------------------------------------------------
+
+Relation Definition 1:
+A relation from set X to Y is the set of ordered pairs of real numbers (x, y) such that to each element x of the set X there corresponds at least one element of the set Y.
+
+Relation Definition 2:
+Let A and B be sets. A relation R from A to B is a subset of A x B. Given an ordered pair (x, y) in A x B, x is related to y by R, written x R y, if and only if, (x, y) is in R. The set A is called the domain of R and the set B is called its co-domain.
+
+Notation:
+The notation for a relation R may be written symbolically as follows:
+  x R y  meaning  (x, y) ∈ R.
+
+The notation x R̸ y (or x R_ y) means that x is not related to y by R;
+  x R̸ y  meaning  (x, y) ∉ R.
+
+Given a set of ordered pairs:
+  {(0, -5), (1, -4), (2, -3), (3, -2), (4, -1), (5, 0)}
+  x = {0, 1, 2, 3, 4, 5}
+  y = {-5, -4, -3, -2, -1, 0}
+  [Handwritten annotation: (x, y)]
+
+
+--------------------------------------------------------------------------------
+2. ARROW DIAGRAM OF A RELATION
+--------------------------------------------------------------------------------
+
+Definition:
+Suppose R is a relation from a set A to a set B. The arrow diagram for R is obtained as follows: Represent the elements of A as points in one region and the elements of B as points in another region. For each x in A and y in B, draw an arrow from x to y, if and only if, x is related to y by R.
+
+Rule:
+  Draw an arrow from x to y
+  If and only if, x R y
+  If and only if, (x, y) ∈ R.
+
+Example 1:
+  Given a relation {(1, 2), (0, 1), (3, 4), (2, 1), (0, -2)}. Illustrate the given relation into an arrow diagram.
+
+  Domain (Set A): {0, 1, 2, 3}
+  Codomain (Set B): {-2, 1, 2, 4}
+
+  Arrow Mappings:
+    0 -> -2
+    0 -> 1
+    1 -> 2
+    2 -> 1
+    3 -> 4
+
+
+--------------------------------------------------------------------------------
+3. PROPERTIES OF A RELATION
+--------------------------------------------------------------------------------
+
+When a relation R is defined from a set A into the same set A, three properties are very useful: reflexive, symmetric, and transitive.
+
+A. REFLEXIVE
+  A relation R on A is said to be reflexive if every element of A is related to itself.
+  In notation, a R a for all a ∈ A.
+
+  Examples of reflexive relations include:
+    - "is equal to" (equality)
+    - "is a subset of" (set inclusion)
+    - "is less than or equal to" and "is greater than or equal to" (inequality)
+    - "divides" (divisibility)
+
+  [Diagram Example - Divisibility on {2, 4, 5, 6, 8, 10}: Self-loops at 2, 4, 5, 6, 8, 10; edges 2->4, 4->8, 2->6, 2->10, 5->10]
+
+B. SYMMETRIC
+  A relation R on A is symmetric if given a R b, then b R a.
+
+  For example, "is married to" is a symmetric relation, while "is less than" is not.
+  The relation "is the sister of" is not symmetric on a set that contains a brother and sister, but would be symmetric on a set of females.
+  The arrow diagram of a symmetric relation has the property that whenever there is a directed arrow from a to b, there is also a directed arrow from b to a.
+
+  [Diagram: symmetric (a <---> b) vs. nonsymmetric (a ---> b)]
+  [Handwritten Example: 2 < 3, but 3 < 2 is false]
+
+C. TRANSITIVE
+  A relation R on A is transitive if given a R b and b R c, then a R c.
+
+  Examples include:
+    - "is equal to" (equality)
+    - "is a subset of" (set inclusion)
+    - "is less than or equal to" and "is greater than or equal to" (inequality)
+    - "divides" (divisibility)
+
+  [Diagram: Transitive (a -> b, b -> c, a -> c) vs. Nontransitive (a -> b, b -> c, no direct arrow a -> c)]
+
+D. EQUIVALENCE RELATIONS
+  Examples of equivalence relations include:
+    - The equality ("=") relation between real numbers or sets.
+    - The relation "is similar to" on the set of all triangles.
+    - The relation "has the same birthday as" on the set of all human beings.
+
+  Note: The relation "⊆" is not an equivalence relation on the set of all subsets of a set A since this relation is not symmetric.
+
+
+--------------------------------------------------------------------------------
+4. FUNCTIONS
+--------------------------------------------------------------------------------
+
+Definitions:
+- A function is a relation in which every input is paired with exactly one output.
+- A function from set X to Y is the set of ordered pairs of real numbers (x, y) in which no two distinct ordered pairs have the same first component. Similar to a relation, the values of x are called the domain of the function and the set of all resulting values of y is called the range of the function.
+
+Formal Definition:
+A function F from a set A to a set B is a relation with domain A and co-domain B that satisfies the following two properties:
+  1. For every element x in A, there is an element y in B such that (x, y) ∈ F.
+  2. For all elements x in A and y, z in B, if (x, y) ∈ F and (x, z) ∈ F, then y = z.
+
+Less Formal Statement:
+  1. Every element of A is the first element of an ordered pair of F.
+  2. No two distinct ordered pairs in F have the same first element.
+
+Is a function a relation?
+Focus on the x-coordinates when given a relation:
+  • If the set of ordered pairs have different x-coordinates, it is a function.
+  • If the set of ordered pairs have the same x-coordinates, it is NOT a function but can still be called a relation.
+  • Y-coordinates have no bearing in determining functions.
+  • A function is always a relation, but a relation is not necessarily a function.
+
+Comparison Table: RELATIONS vs. FUNCTIONS
+----------------------------------------------------------------------------------------------------
+RELATIONS                                           | FUNCTIONS
+----------------------------------------------------+-----------------------------------------------
+A relation is a rule that relates values from a set | A function is a relation where each element
+of values (called the domain) to a second set of    | in the domain is related to only one value
+values (called the range).                          | in the range by some rule.
+----------------------------------------------------+-----------------------------------------------
+The elements of the domain can be imagined as input | The elements of the domain can be imagined as
+to a machine that applies a rule to these inputs to | input to a machine that applies a rule so that
+generate one or more outputs.                       | each input corresponds to only one output.
+----------------------------------------------------+-----------------------------------------------
+A relation is also a set of ordered pairs (x, y).   | A function is a set of ordered pairs (x, y)
+                                                    | such that no two ordered pairs have the same
+                                                    | x-value but different y-values.
+----------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+5. REPRESENTATIONS OF FUNCTIONS
+--------------------------------------------------------------------------------
+
+A. Function as an Ordered Pair
+  A function is a relation defined as a set of ordered pairs (x, y) where no two or more distinct ordered pairs have the same first element x; that is, every value of x corresponds to a unique value of y.
+  A function can be named using any letter of the English alphabet.
+
+  Examples:
+    f = {(0, -1), (2, -5), (4, -9), (6, 13)}
+    R = {(a, 0), (b, -1), (c, 0), (d, -1)}
+    g = {(5, -10), (25, -75), (50, -100)}
+    T = {(-2, 0), (-1, 1), (0, 1), (-2, 2)}
+
+B. Function as a Table of Values
+  A table of values shows the correspondence between a set of values of x and a set of values of y in tabular form.
+
+  Example 1:
+    x |  0 |  1 |  4 |  9 | 16
+    y | -5 | -4 | -1 |  4 | 11
+
+  Example 2:
+    x | -1 | -1/4 | 0 | 1/4 | 1
+    y | -1 | -1/2 | 0 | 1/2 | 1
+
+C. Function as a Concept Map
+  A function can also be expressed as a correspondence or mapping of two non-empty sets.
+
+  Example F:
+    Set x: {-3, 1, 5}
+    Set y: {0, 2, 8}
+    Mappings: -3 -> 0, 1 -> 2, 5 -> 8
+
+  Example G:
+    Set x: {-4, 2}
+    Set y: {-3, -2, 4}
+    Mappings: -4 -> -2, 2 -> -3, 2 -> 4
+
+D. Function as a Graph
+  Any vertical line drawn through the graph of a function must intersect the graph at exactly one point. This is known as the Vertical Line Test for a function.
+
+  Examples:
+    a. Linear line graph -> Passes vertical line test (Function)
+    b. S-curve graph -> Passes vertical line test (Function)
+    c. Multi-valued curve graph -> Fails vertical line test (Not a function)
+
+E. Function in Real-Life
+  The idea of a function can be extended to real-life situations:
+    - Plants rely on the amount of sunlight and rainfall for growth.
+    - The area of a square is defined by the length of its side.
+    - A jeepney and its plate number.
+    - A student and his ID number.
+    - A teacher and his cellular phone.
+    - A pen and the color of its ink.
+
+F. Function as an Equation
+  The relationship between the variables x and y can be denoted by the equation y = f(x). This rule allows us to determine the unique value of y for every given value of x. The variable x is the independent variable, while the variable y is the dependent variable.
+
+  Process Flow:
+    [Input: value of x] ---> [Process: equation or rule] ---> [Output: value of y]
+
+  Example 1:
+    Find the value of y in the equation y = 3x - 2 if x = -1
+    y = 3x - 2
+    y = 3(-1) - 2
+    y = -3 - 2
+    y = -5
+
+  More Examples:
+    1. Find the value of y in the equation y = 3x - 2 if x = -1
+    2. The volume of a cube is defined by the function V = e^3, where e is the length of an edge. What must be the length of an edge of a cube if its volume is 2197 mm^3?
+       Solution:
+         V = e^3
+         ∛(2197) = ∛(e^3)
+         e = 13 mm
+    3. A car has traveled a distance of 42 kilometers in 3 hours. Find the speed of the car.
+       Solution:
+         S_c = d / t
+         S_c = 42 km / 3 h = 14 km/h
+
+
+--------------------------------------------------------------------------------
+6. DOMAIN AND RANGE
+--------------------------------------------------------------------------------
+
+Two important sets of elements in every function:
+
+Domain (D):
+The domain D of a function can be defined as the set of all x-coordinates in the set of ordered pairs. The elements of the domain of a function are usually written in increasing or decreasing manner.
+
+Range (R):
+The set of all y-coordinates of a function is referred to as range R. Like domain, range is written in increasing or decreasing manner.
+
+Examples:
+  Determine the domain and range of the following given functions:
+    A = {(1, 2), (2, 3), (3, 4)}
+        Domain: {1, 2, 3}
+        Range: {2, 3, 4}
+
+    S = {(6, 2), (4, 2), (2, 2)}
+        Domain: {2, 4, 6}
+        Range: {2}
+
+  Table 1:
+    x | -4 | -1 | 3 |  6 |  9
+    y | 16 |  1 | 9 | 36 | 81
+        Domain: {-4, -1, 3, 6, 9}
+        Range: {1, 9, 16, 36, 81}
+
+  Table 2:
+    x | -4 |  5 | 2
+    y | -3 | -2 | 4
+        Domain: {-4, 2, 5}
+        Range: {-3, -2, 4}
+
+Domain and Range from Rule/Equation:
+The domain and range of a function can also be identified based on a given rule or equation. All admissible values of the independent variable in the given equation determine the domain of the function, while the set of resulting values constitutes the range.
+
+Examples without Restrictions:
+  1. y = 2x - 3
+  2. f(x) = x^2
+  3. f(x) = -2x
+  4. f(x) = 2
+
+Functions with Restrictions:
+There are instances in which not all values of the independent variable are permissible. That is, some functions have restrictions.
+
+Examples with Restrictions:
+  1. f(x) = 5 / (x + 2)
+  2. f(x) = (x + 3) / (x + 2)
+  3. g(x) = √(x^2 - 25)
+
+Detailed Example (#7):
+  Equation: 2x - y = 5
+
+  To find the domain, solve for y:
+    -y = -2x + 5
+     y = 2x - 5
+    Since y is a polynomial,
+    Domain: {x | x ∈ ℝ}
+
+  To find the range, solve for x:
+    2x = 5 + y
+    2x / 2 = (y + 5) / 2
+    x = (1/2)y + 5/2
+    Since y is a polynomial without restriction,
+    Range: {y | y ∈ ℝ}
+

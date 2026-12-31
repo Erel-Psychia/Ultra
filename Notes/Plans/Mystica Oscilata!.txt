@@ -1,0 +1,31 @@
+November 9, 2026.
+Erel.
+
+Hello! I was thinking about how I can make magic feel special for my players, and I came up with an idea. Instead of a charge button, I wondered if an active magic balancing system would make it more engaging.
+I don't mean making elements powerful and weak at the same time, in their own ways. It literally means balancing the magic so it does not go out of control.
+Here is my idea. I was imagining the sound of magic. It would have an oscilator, starting slow, increasing in speed, and reaching a peak. It is a volume oscilator. A gentle oscilation means the magic is balanced. A sudden oscilation, like a brief noise and a period of silence followed by another brief noise, suggests difficulties in control.
+You cannot always make magic too smooth. Make it too smooth and you risk deforming the spell. Make it too disturbed will also explode the spell.
+It is like crushing the magic and letting it expand. If you make it too smooth, allow it to exist, and allow it to do as it pleases, it will expand and you will have no choice but to make it disappear before it transforms into an out of control spell. That is deforming, because you are forced to cancel the magic before it becomes deformed.
+Crushing the magic will have you pressing too much on a particular part of it to make it well controlled, causing pressure to build and it will make the spell explode.
+But I don't want magic to feel like an energy that reacts to physics. I want it to be a universe-altering force. This force was given to a mage, so the mage must handle it with care.
+Pure mana with no spell in it is mostly harmless. Mostly, because deforming pure mana will not be good for a mage. Casting more spells after deformation happened is risky, because similar to a used muscle, the casting itself needs to rest.
+Exploding pure mana is also mostly harmless, for the same reason. Then spell-powered mana is even more dangerous. From freezing the surroundings, to causing an explosion, to other things.
+That is why starting small is good, because you would do better if you learn small spells and how to prevent them from deforming or exploding.
+I have imagined that space will loosen the concentration on the magic while alt plus space will increase it. Space too much and it might cause deformation, and alt space too much then it may cause an explosion.
+When the spell is ready, simply activate the spell, and the mage can lean towards smooth and rough forms. The smooth form is more accurate, while the rough form is more destructive.
+A naturally powerful mage will get plenty of both even with a balanced mana, but beginner mages must often choose between the two.
+As magic builds up, oscilation speed will increase. Just like a vehicle, faster speed means slower control over magic. If you balance on the beginning before the build up, you will have an easier time balancing near the release of the spell.
+Advanced mages can hold the spell and keep it balanced, but they must maintain mana as much as possible.
+I imagined a barrier spell. There are stages in the spell. It will begin with pure mana. The mage will gather the right amount of mana for the kind of barrier they will need. Then, they will impose the concept of the barrier.
+The mana will begin to act according to the concept and the mage must not allow the mana to go out of control. They must keep it steady until the entire barrier forms.
+There is just one problem. For the duration of the barrier, they might need to keep the mana under control. Strong mages don't need to worry about this kind of limitation.
+Cast once, dispell later. That is the phrase that would best describe them. It does not include regulating whatever spell was cast.
+A strong mage can fight while keeping a barrier up. How is this even possible? Do they have a slot that they can use to put a spell on, and it will automatically be regulated as long as the mage is alive and is not being mentally attacked?
+That sounds too convenient, but it does not sound like a good enough explanation. Expert mages can somehow find a way to make the spell work outside of themselves.
+They are able to somehow make the spell self-maintaining without much guidance. It is like telling clay to keep itself in shape. That is only possible once the clay has hardened.
+Oh! One of my ideas finally has room to sit. I think once a mage has learned enough balancing, they might be able to achieve a state for spells called the forged state.
+Allowing a spell to be free, but adding a wall around it. The spell will want to be free, but the wall will prevent it from being too free. The desire of the spell and the wall will spread evenly in a way that makes the spell free enough, but regulated enough.
+I have no idea how players can manage this. Maybe the mage will get experience for the spell, and all players need to do is balance the spell in the beginning. Achieving a forged state suddenly became a goal, rather than a skill.
+If a barrier can become so good that it will protect the mage from everything including allies, that is not good. The mage will then need to impose the concept of allies. That is just that, imposing and maintenance.
+This is starting to look like a spell crafting system getting built. If concepts can be imposed, the impossible literally becomes something that a player can hold. All they need to do is properly hold the spell.
+But that is a future problem! Oscilation already gave me a lot to think about. It's an extra ordinary feature for an extra ordinary system!

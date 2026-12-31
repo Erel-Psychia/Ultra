@@ -1,0 +1,13 @@
+July 11, 2025.
+Item vectors are the vectors that define the properties of a physical existence. These properties influence how the item interacts with the physical world. The vectors are the following.
+Coordinates: X, Y, Z.
+Size: Width, length, height.
+Rotation: Bending left / fully upright / bending right for x, facing north / east / south / west for y, facing upward / straight ahead / downward for z.
+Weight: Left / right side pressure for x, rear body / front body pressure for y, lift / downward force for z.
+Momentum: Amount of motion for X, Y, Z coordinates.
+Health: Attack defense for x, maximum health for y, current health for z.
+Surface properties: Solidity / flexibility for x, hardness / softness for y, roughness / smoothness for z.
+These 7 vectors makes a total of 21 properties that, when manipulate in certain ways, can define various physical items with their unique properties that can interact with each other in the physical world in interesting ways.
+Additionally, a physical existence may contain force vectors that define how a physical existence resists and reflects a certain force.
+For example: A thermal force vector might define the ID of heat force for x, the physical existence's heat reflection / storage for y, and heat resistence / vulnerability for z.
+More could be added and plans could change.

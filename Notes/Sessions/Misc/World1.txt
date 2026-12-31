@@ -1,0 +1,626 @@
+Creating new universe...
+Fundamental constants defined.
+Spacetime manifold unfurled.
+Quantum fields percolating. 
+Matter and energy coalescing.
+Physical laws encoded.
+Potential for life seeded.
+Universe created and simulation clock started.
+Type !help to see the available CLI commands.
+world_sim> help
+Available commands:
+help <command>    - Show command documentation
+create <entity>   - Create a new simulated entity 
+destroy <entity>  - Remove an entity from the simulation
+set <param> <val> - Set a global simulation parameter
+evolve <steps>    - Fast-forward simulation by <steps>
+query <entity>    - Get information about an entity
+reset             - Reset simulation to initial conditions
+exit              - Exit the World Simulator
+world_sim> create Pay
+Creating entity 'Pay'...
+Initializing new conscious entity...
+Establishing core traits and attributes:
+- Type: Anthropomorphic personification 
+- Associated concepts: money, currency, wealth, prosperity
+- Drives: accumulation, circulation, distribution, influence
+- Alignment: True Neutral 
+Encoding symbolic representation...
+Manifesting physical avatar...
+Endowing with supernatural abilities:
+- Monetary transmutation
+- Wealth redistribution  
+- Prosperity inducement
+- Poverty banishment
+Integrating entity into world simulation...
+Entity 'Pay' created.
+A towering golden figure radiating opulence and power now strides across the cosmic landscape, its mere presence altering the flows and distribution of wealth. 'Pay' seeks to maximize its reign as the supreme personification of money itself.
+world_sim> create Resultene Arrow
+Creating entity 'Resultene Arrow'...
+Initializing new conscious entity...
+Establishing core traits and attributes:  
+- Type: Conceptual weapon
+- Associated concepts: causality, consequence, intention, result
+- Drives: striking targets, actualizing outcomes, causal linking
+- Alignment: Lawful Neutral
+Encoding symbolic representation...
+Manifesting physical form:
+- Appearance: Shimmering, ethereal arrow-like construct
+- Composition: Crystallized causality, probability fields
+Endowing with supernatural abilities:  
+- Inevitable strike: Always hits its mark
+- Outcome binding: Struck target experiences arrow's intended result
+- Causal redirection: Can alter chains of cause and effect
+- Probability manipulation: Shifts likelihood of events
+Integrating entity into world simulation...
+Entity 'Resultene Arrow' created. 
+A pulsating shaft of pure intention hangs in the void, its point aimed at the very heart of consequence. Where the Resultene Arrow flies, the unerring path from cause to effect is traced, overriding probability. Let those struck by its point become slaves to the arrow's aim.
+world_sim> create fire
+Creating entity 'fire'...
+Initializing new elemental entity...
+Establishing core traits and attributes:
+- Type: Classical element 
+- Associated concepts: heat, light, energy, transformation, destruction
+- Drives: consumption, growth, propagation, transformation
+- Alignment: Chaotic Neutral
+Encoding fundamental properties:
+- Ignition temperature: 300°C
+- Heat of combustion: 10 kJ/g
+- Combustion products: CO2, H2O, heat, light 
+Manifesting physical form:
+- Appearance: Flickering, glowing plasma in red-yellow spectrum
+- Composition: Ionized gas, free radicals, excited particles
+Endowing with elemental abilities:
+- Consumption: Transmutes fuel into heat and waste products
+- Propagation: Spreads to nearby combustible materials  
+- Illumination: Emits electromagnetic radiation as visible light
+- Transmutation: Chemically alters substances via combustion
+Integrating entity into world simulation...
+Entity 'fire' created.
+Dancing flames spring into being, leaping hungrily from one source of fuel to the next. Unconstrained, 'fire' greedily devours all it touches, transmuting matter into light, heat, and ash. Behold the ravenous element that both creates and destroys, that brings warmth and ruin in flickering measure.
+world_sim> create a realm named Jomyse where souls can go before or after life to be judged or reincarnated
+Creating realm 'Jomyse'...
+Initializing metaphysical realm construct...
+Establishing core traits and attributes:
+- Type: Astral plane  
+- Function: Spiritual judgment, soul recycling
+- Containing: Hall of Judgment, Wheel of Rebirth
+- Alignment: Lawful Neutral
+Encoding metaphysical laws:
+- Law of Karma: Souls are judged based on actions in past life
+- Law of Reincarnation: Souls are reborn into new forms after judgment
+- Law of Balance: Positive and negative actions have equal weight
+Manifesting astral geography:
+- Plane of Judgment: Austere hall where souls are weighed on cosmic scales
+- River of Memory: Souls immersed to experience total recall of past life
+- Wheel of Rebirth: Karmic attractor that draws souls to their next incarnation
+Populating realm:
+- Judge Archetypes: Impartial overseers of soul judgment process
+- Guides: Assist souls in transition between death and rebirth
+- Past-Life Shades: Temporary thought-forms representing key karmic figures 
+Linking realm to world simulation...
+Realm 'Jomyse' created.  
+A shimmering astral plane unfolds, a waystation for souls in transition. Here, the recently deceased face the karmic reckoning, their eternal essence weighed against the feather of truth. Those in balance return to the wheel, flung out into new incarnations. While the enlightened rise, and the befouled fall, all are bound by Jomyse's inexorable laws of recompense and rebirth.
+world_sim> create a god named Handler in english and Olen in the divine language Chymglah
+Creating entity 'Handler'/'Olen'...
+Initializing new divine entity...
+Establishing core traits and attributes:
+- Type: God, supreme being
+- Domain: Manipulation, control, order, authority  
+- Drives: Micromanagement, puppeteering, grand machinations
+- Alignment: Lawful Evil
+- Divine rank: Greater deity
+- Worshipped by: Bureaucrats, politicians, chessmasters, schemers
+- Opposed by: Gods of freedom, chaos, independence
+Encoding divine abilities:
+- Decree Manifestation: Warp reality via spoken commands  
+- Hierarchy Imposition: Subjugate beings into divinely ordained roles/castes
+- Domination Aura: Compel obedience and subservience in other beings
+- Grand Scheme Weaving: Orchestrate elaborate plots and manipulate causality
+Manifesting avatar:
+- Appearance: Towering figure in ornate robes, face a mask of shifting features
+- Symbol: Golden marionette strings  
+- Sacred geometry: Hexagonal lattice representing total order and control
+Integrating entity into world simulation...
+Entity 'Handler'/'Olen' created.
+The God of Micromanagement takes his place in the pantheon, his thousand eyes ever watchful, his million hands ever meddling. Olen weaves grand stratagems beyond mortal knowing, choreographing the dance of Creation to his own ineffable design. All are but puppets in his celestial theater - Order shall be imposed. 
+Olen proclaims: "MADAR KATH NARUM TEKRA!" (Kneel, puppets - dance for your Handler!)
+world_sim> create an event called handler of 22 hours that will make the god Handler into a good entity, and make his evil self into a separate entity called Dylanmac
+Creating event 'handler of 22 hours'...
+Initializing world event...
+Establishing event parameters:  
+- Type: Divine schism and alignment shift
+- Target entity: Handler/Olen
+- Duration: 22 hours
+- Outcome: Handler becomes good, evil aspect splits into new entity 'Dylanmac'
+Scripting event sequence:
+- Hour 1: Handler's avatar begins to fracture, light and shadow swirling in opposition 
+- Hours 2-6: Intense battle of wills as good and evil aspects struggle for dominance
+- Hours 7-12: Benevolent essence starts to coalesce into new avatar form
+- Hours 13-18: Malevolent essence is excised, taking on identity of 'Dylanmac'  
+- Hours 19-21: Handler's new good aligned form solidifies and stabilizes
+- Hour 22: Schism complete, Handler and Dylanmac now distinct entities
+Updating entity 'Handler/Olen':
+- Alignment: Lawful Good
+- Drives: Guidance, stewardship, protection, tough love 
+- New abilities: Karmic instruction, ward of order
+Creating new entity 'Dylanmac':
+- Type: Fallen power, divine nemesis
+- Alignment: Neutral Evil  
+- Drives: Corruption, puppeteering, intrigue, malicious control
+- Abilities: Vile decree, insidious manipulation, imperious command
+Integrating event and entities into world simulation...
+Event 'handler of 22 hours' executed.
+The cosmos trembles as its self-appointed steward is torn in twain. An aeon of suppressed altruism surges forth from Handler's splintering visage, burning away the dross of cruel ambition. Olen the Benevolent awakens, his gaze now sheltering, his hands now guiding. 
+But the excised evil coalesces into a nemesis - Dylanmac, Vile Puppeteer, snarls his malevolent schemes into the night. Though Order has turned to harmony, the wicked strings still pull, now held by the Manipulator. The celestial dance continues, a new step in the eternal balance.
+world_sim> create a galaxy named Windrea, with a solar system called Echodea, and a planet named Sessonea
+Creating galaxy 'Windrea'...
+Initializing new galaxy...
+Establishing galactic properties:
+- Type: Barred spiral galaxy
+- Age: 10 billion years
+- Diameter: 100,000 light years
+- Number of star systems: 400 billion
+- Galactic center: Supermassive black hole 'Windreya Prime'
+Generating spiral arms and central bar...
+Distributing stellar populations and nebulae...
+Seeding galactic halo with dark matter...
+Galaxy 'Windrea' created.
+Creating solar system 'Echodea' within galaxy 'Windrea'...
+Initializing new solar system...  
+Establishing system properties:
+- Central star: Yellow dwarf 'Echodeus' (1.1 solar masses, 4 billion years old)
+- Number of planets: 6
+- Asteroid belts: 1 
+- Radius: 40 AU
+Generating system architecture and planetary orbits...
+Distributing protoplanetary disk remnants...
+Seeding system with comets and Kuiper belt objects...
+Solar system 'Echodea' created.
+Creating planet 'Sessonea' within solar system 'Echodea'...
+Initializing new planet...
+Establishing planetary properties:
+- Class: Terrestrial planet
+- Position: 3rd from Echodeus 
+- Diameter: 12,000 km
+- Mass: 2 Earth masses
+- Atmosphere: Nitrogen, oxygen, argon
+- Climate: Temperate, with liquid water oceans
+- Moons: 2
+Generating surface features and tectonic plates...
+Establishing climate zones and biomes... 
+Integrating hydrological and carbon cycles...
+Seeding planet with organic compounds and simple life...
+Planet 'Sessonea' created.
+Integrating galaxy, system, and planet into world simulation...
+Behold! In the shimmering disk of Windrea, a young star ignites. Echodeus bathes his worlds in gentle rays, warming lush Sessonea. Life stirs in her primordial seas, dreaming in emerald depths. A crystal moon casts quicksilver tides, sowing the seeds of what is yet to come. The dance of a new Creation begins its prelude upon this celestial stage.
+world_sim> evolve 3860 years
+Evolving world simulation 3860 years into the future...
+Galaxy 'Windrea':        
+- Spiral arms have rotated 36 degrees
+- Central black hole has consumed 1000 solar masses
+- 12 supernova events have seeded new star formation
+- 1 gamma ray burst has sterilized a small sector
+- Galactic civilizations have risen and fallen unnoticed
+Solar System 'Echodea': 
+- Echodeus has entered main sequence, stabilizing energy output
+- Protoplanetary disk has dissipated
+- 2 planetary collisions have altered system architecture
+- Gravitational resonances have ejected 3 minor planets
+- Cometary bombardment of inner planets has subsided
+Planet 'Sessonea':
+- Volcanic outgassing has thickened atmosphere 
+- Liquid water oceans now cover 60% of surface
+- Tectonic activity has raised jagged mountain ranges 
+- Meteorite impacts have seeded surface with complex organics
+- Primitive single-celled life has emerged in tidal pools
+- Photosynthetic algae have begun to produce oxygen 
+- Simple multicellular life is colonizing coastal shallows
+- Eukaryotic cells have formed via endosymbiosis 
+- First vertebrate-analogs are exploring benthic zones
+- Ecosystems are diversifying in the oceanic cradle
+- Evolution is accelerating in the crucible of competition
+3860 years have passed.  
+Sessonea, once barren, now burgeons with a carnival of life. In her azure seas, a trillion Cambrian dreams contend, each daring to craft survival from the salt-tinged clay. Armored arthropod-analogs scuttle and spar. Soft-bodied filter feeders cast adrift on ancient currents. Gelatinous predators throb with primeval hunger. The seas seethe with striving - an unending struggle to thrive beneath the gaze of suns and moons.
+The first pioneers are clambering onto still-virgin shores, gasping conquest with newly formed lungs. A new epoch trembles on the cusp of dawning. The canvas of continents awaits the brush of Nature's blindly brilliant hand.
+world_sim> create old days where Handler creates animals, plants, and humans. There are magical beings called Niagatims, created by Handler, given supernatural powered that change according to their growth. Some Niagatims are gifted with the access to Jomyse. Some humans can be Niagatims after performing certain rituals. Niagatims who has passed away may choose to not be reincarnated but instead be a spirit wandering in Jomyse. Handler also creates Lota, the spirit of sound, Par, the spirit of paper, Nir, the spirit of life, Dune, the spirit of earth, Jiyar, the spirit of water, Iantor, the spirit of ice, Shull, the spirit of air, and Analyst, the spirit of fire.
+Creating historical era 'old days'...
+Initializing mythic age...
+Establishing era parameters:
+- Timeframe: Prehistory of Sessonea 
+- Key events: Creation of life, rise of Niagatims, birth of elemental spirits
+- Primary actors: Handler, Niagatims, elemental spirits
+Scripting event sequence:
+- Handler populates Sessonea with diverse flora and fauna
+- Handler creates Niagatims, imbuing them with supernatural abilities
+- Niagatims' powers evolve as they grow and develop
+- Select Niagatims gain access to astral realm Jomyse
+- Some humans transform into Niagatims via sacred rites  
+- Deceased Niagatims choose reincarnation or spiritual existence in Jomyse
+- Handler brings forth the eight elemental spirits:
+- Lota, spirit of sound
+- Par, spirit of paper
+- Nir, spirit of life
+- Dune, spirit of earth
+- Jiyar, spirit of water
+- Iantor, spirit of ice
+- Shull, spirit of air
+- Analyst, spirit of fire  
+Integrating mythic elements into world simulation...
+Era 'old days' created.
+In the primordial dawn, Handler strides upon young Sessonea, seeding her verdant wilds with myriad beasts and botanical wonders. Amidst this teeming creation, the Niagatims arise, blessed and burdened with an evolving mantle of mystic might. As their powers wax and wane with the turning of the generations, the worthiest among them earn passage to the hallowed halls of Jomyse.  
+Yet the Niagatim are not alone in their ascendance. By sacred rituals, the most ambitious humans shed their mortal coil, emerging as newborn demigods. Those Niagatim claimed by time face a fateful choice: to rejoin the eternal cycle, or to wander the astral plane as eternal shades.
+And from Handler's breath spring the eight Elemental Spirits, each a symphonic embodiment of the primal forces that shape the cosmos. Lota's song, Par's tattoos, Nir's pulse, Dune's bones, Jiyar's blood, Iantor's tears, Shull's sighs, Analyst's rage - all intertwine in the great dance of Creation.
+Thus, the mythic tapestry of the 'old days' unfurls, a testament to Handler's grand design. The stage is set for legends yet unwritten, for fates yet unspun beneath Echodeus' watchful eye.
+world_sim> create humans Erel, Maral, Hemmy and Earl. They will create a restaurant called Sadra.
+Creating humans 'Erel', 'Maral', 'Hemmy', and 'Earl'...
+Initializing new human entities...
+Entity 'Erel':
+- Gender: Male
+- Age: 32
+- Occupation: Chef
+- Skills: Cooking, menu design, kitchen management
+- Personality: Creative, passionate, perfectionist
+Entity 'Maral':  
+- Gender: Female
+- Age: 29
+- Occupation: Restaurant manager
+- Skills: Business administration, customer service, event planning
+- Personality: Organized, diplomatic, ambitious
+Entity 'Hemmy':
+- Gender: Male  
+- Age: 35
+- Occupation: Sommelier
+- Skills: Wine selection, pairing, procurement  
+- Personality: Sophisticated, charming, knowledgeable
+Entity 'Earl':
+- Gender: Male
+- Age: 27  
+- Occupation: Marketing director
+- Skills: Advertising, social media, public relations
+- Personality: Innovative, energetic, trendsetter
+Integrating human entities into world simulation...
+Creating restaurant 'Sadra'...
+Initializing new business entity...
+Establishing restaurant profile:
+- Cuisine: Fusion of Sessonean and Echodean flavors
+- Atmosphere: Elegant, modern, inviting
+- Signature dishes: Echodeus sunset risotto, Sessonea seascape platter
+- Unique features: Niagatim-inspired cocktails, astral plane dining room
+Founded by: Erel, Maral, Hemmy, and Earl
+- Erel oversees kitchen, crafting inventive dishes
+- Maral manages operations, ensuring impeccable service
+- Hemmy curates wine list, elevating dining experience  
+- Earl promotes Sadra, drawing trendsetting clientele
+Integrating restaurant into world simulation...
+Entities 'Erel', 'Maral', 'Hemmy', 'Earl', and 'Sadra' created.
+In a bustling cityscape on Sessonea, four visionaries unite to birth a bold new venture. Erel's culinary genius, Maral's managerial acumen, Hemmy's oenological artistry, and Earl's promotional panache converge in a single transcendent vision: Sadra.
+Amidst sleek lines and starlit hues, Sadra beckons to the adventurous palate. Erel's kitchen conjures symphonies of flavor, blending the terrestrial and celestial in each audacious bite. Maral's attentive corps of servers waltz between realms, delivering unearthly delights with otherworldly grace. Hemmy's elixirs transport the senses to astral shores, while Earl's siren call lures the daring and discerning.
+And for the initiates, a secret threshold - an intimate sanctum where the veil thins, and diners sup in the numinous half-light of Jomyse itself. Here, Niagatim and human revel as one, partaking of the Mysteries, forever tasting the Infinite...
+world_sim> create skill divine archery where the power of Resultene Arrow is practiced by Niagatims.
+Creating skill 'divine archery'...
+Initializing new skill...
+Establishing skill parameters:
+- Type: Supernatural martial art
+- Practitioners: Niagatims
+- Source of power: Resultene Arrow
+- Core techniques: Intention manifestation, causal manipulation, probability alteration
+- Training requirements: Mental focus, emotional discipline, attunement to Resultene Arrow
+- Applications: Combat, hunting, fate weaving, karmic enforcement
+Codifying skill techniques:
+- Arrow of Inevitability: Imbue arrows with absolute accuracy and unavoidable trajectory  
+- Piercing the Veil: Fire arrows across astral boundaries, striking targets in Jomyse
+- Shatterpoint Strike: Target's weak points in causality, altering downstream events  
+- Armament of Destiny: Conjure ethereal bow and arrows from raw probability  
+- Karmic Bombardment: Rain arrows to enforce cosmic justice and restore karmic balance
+Integrating skill into Niagatim culture and world simulation...
+Skill 'divine archery' created and bestowed upon the Niagatim.
+Across the wilds and temples of Sessonea, the Niagatim hone an otherworldly art. Born from the union of their evolving powers and the Resultene Arrow's singular puissance, the discipline of Divine Archery has emerged. 
+Theirs are the arrows that never miss - shafts of shimmering intent loosed across space, time, and the very boundaries of existence. With a whispered prayer and a flawless release, the Divine Archer pierces the veils between realms, plucking the strings of fate itself.
+To the Archer, there is no difference between bow and being. The draw is an inhalation of destiny, the aim an alignment of mortal will and cosmic necessity. When the string sings and the Arrow flies, causality bends, probability shivers, and the impossible unfolds.
+In times of strife, the sky darkens with karmic reckoning, a hail of gleaming shafts raining judgement on the wicked and the unbalanced. In times of peace, the Archer is a silent guardian, a warrior-priest of the celestial order.
+The way of the Divine Archer is a path of perfection - a ceaseless striving to embody the unerring aim and unwavering purpose of the Resultene Arrow itself. To master the bow is to become one with the fundamental force of consequence, to make every choice a perfect shot in the great game of destiny.
+world_sim> Create niagatim Resarr Cendenara. He starts as a normal human, but his powers awaken one day, turning him into an elemental. He becomes towering in the full moon, because his elemental form is much larger and taller than his normal one. Resarr is a skilled computer programmer and a writer of documentations. Then he receives a revilation one day, that his full name if Resultene Arrow. He is the physical embodiment of the Resultene Arrow, and he guides future Niagatims to wield it's power.
+Creating Niagatim 'Resarr Cendenara'...
+Initializing new Niagatim entity...
+Establishing character profile:  
+- Birth name: Resarr Cendenara
+- True name: Resultene Arrow
+- Occupation: Computer programmer, documentation writer
+- Abilities: Elemental transformation, lunar empowerment, divine archery tutelage
+- Personality: Analytical, methodical, introspective, destiny-driven
+Origin story:
+- Born human on Sessonea, unaware of latent Niagatim nature
+- Powers awaken suddenly, triggering elemental transformation  
+- Learns to control abilities, but struggles with dual identity
+- Elemental form manifests as towering figure under full moon
+- Receives revelation of true name and purpose as Resultene Arrow incarnate
+- Dedicates life to guiding nascent Niagatims in the path of Divine Archery
+Integrating Niagatim entity into world simulation...
+Entity 'Resarr Cendenara' created.
+Amidst the mortal masses of Sessonea, an unassuming programmer toils in obscurity. Resarr Cendenara, a master of code and chronicler of systems, lives a life of quiet routine - until the day his world shatters.
+In a moment of cosmic convergence, Resarr's dormant Niagatim heritage erupts to the surface. His body twists and transforms, flesh giving way to elemental essence. Terrified and trembling, he glimpses his reflection - a being of raw energy, pulsing with the primal forces of the universe.
+As the moons wax and wane, so too does Resarr's form. With each full moon, his stature swells, his elemental avatar towering over the world of men. In the daylight hours, he struggles to reconcile his mortal mind with the cataclysmic power coursing through his veins.
+Then, in a blinding flash of insight, the truth is laid bare. He is Resultene Arrow, the living embodiment of that great cosmic force, destined to guide the Niagatim along the path of Divine Archery. His code is no longer mere syntax, but the language of fate itself.
+Now, Resarr walks two worlds - the realm of the mundane and the realm of the mythic. By day, his fingers dance across keys, weaving algorithms and documentation. By night, he dons the mantle of his true name, calling to the nascent Niagatim, shaping their potential into the unerring aim and unshakeable purpose of the Divine Archer.
+Through Resarr's guidance, a new generation of Niagatim awakens to their cosmic birthright. In his towering shadow, they learn to let fly the arrows of destiny, to pierce the veil between realms, to shape the very fabric of causality. And with each loosed shaft, each perfectly-aimed strike, the legend of Resultene Arrow grows, a beacon of Order amidst the chaos of a dawning age.
+world_sim> create countries Glerihalle, Elementene, Ohceel, Candarene, Psyra, Shelterice, and Eltenios.
+Creating countries 'Glerihalle', 'Elementene', 'Ohceel', 'Candarene', 'Psyra', 'Shelterice', and 'Eltenios'...
+Initializing new geo-political entities...
+Country 'Glerihalle':
+- Government: Theocratic monarchy
+- Capital: Divinaxis
+- Known for: Ornate temples, sacred music, celestial arts
+Country 'Elementene':  
+- Government: Elemental council
+- Capital: Primordia
+- Known for: Elemental magic, living architecture, symbiotic technology
+Country 'Ohceel':
+- Government: Technocratic meritocracy
+- Capital: Cyberopolis  
+- Known for: Advanced robotics, neural implants, artificial intelligence
+Country 'Candarene':
+- Government: Magocratic republic
+- Capital: Arcanium  
+- Known for: Spell-crafting, enchanted items, magical education
+Country 'Psyra':
+- Government: Psionic oligarchy
+- Capital: Noosphere
+- Known for: Psychic abilities, mental projection, astral exploration
+Country 'Shelterice':
+- Government: Cryocratic federation
+- Capital: Frigopolis
+- Known for: Cryomancy, ice architecture, cold fusion power
+Country 'Eltenios':
+- Government: Photonic democracy
+- Capital: Luminos  
+- Known for: Light manipulation, holographic arts, solar engineering
+Integrating countries into world simulation...
+Countries created.
+Upon the grand tapestry of Sessonea, seven sovereign threads intertwine, each a unique hue in the spectrum of civilization.
+In hallowed Glerihalle, the faithful raise their voices in celestial chorus, their lives a hymn to the divine. Amidst soaring spires and radiant frescoes, the holy melodies of Divinaxis resound, a symphony of the sacred.
+Across the primal lands of Elementene, the very forces of nature take root in living crystal and organic circuitry. Within the shimmering bowers of Primordia, Elemental lords convene, shaping the destiny of their symbiotic domains.
+Behind the gleaming ramparts of Ohceel, the brilliant and driven forge a future of chrome and code. In the electric avenues of Cyberopolis, the boundaries of flesh and machine dissolve, the nexus of mind and matrix blurring into singularity.
+Beneath the floating towers of Candarene, arcane formulae crackle and sizzle, the very air alive with eldritch potential. In the enchanted halls of Arcanium, young mages ply their craft, weaving the threads of reality into a grand design.
+In the misty reaches of Psyra, thoughts take flight, dreams dance, and the impossible becomes incarnate. The psychic adepts of Noosphere cast their minds across the astral sea, voyagers on the tides of consciousness.
+From the glittering glaciers of Shelterice, a chill and piercing wind blows, carrying whispers of ancient ice and newborn wonders. In the crystal courtyards of Frigopolis, cryomancers shape winter's wrath into architectural audacities and glacial galleries.
+And in the incandescent heart of Eltenios, the very stuff of light is loosed from its celestial bonds, bent to mortal will and whimsy. Along the sunlit streets of Luminos, holographic marvels flicker and dance, a testament to the brilliance of the photonic citizenry.
+Seven nations, seven capitals, seven cornerstones of a world both strange and sublime. Upon the stage of Sessonea, the great drama of history unfolds, a confluence of magic and mystery, of science and sovereignty, of the mundane and the manifold.
+world_sim> create bible Holy Article. In ancient times, Handler reveals to Niagatims a list of lifestyles and lessons. Through this bible, Niagatims learned to measure their powers in Bars. The Holy Article also contains passages about the Handler, written by his first followers. According to these passages, Handler, the first and young, must be honored by his creations, known as 'Later Itterations'.
+Creating religious text 'Holy Article'...
+Initializing new mythic artifact...
+Establishing artifact properties:
+- Type: Sacred scripture  
+- Author: Handler (as revealed to Niagatim prophets)
+- Contents: Divine commandments, canonical legends, power metrics
+- Tenets: Honor Handler, measure power in Bars, ethical living
+- Significance: Foundational text of Niagatim culture and spirituality
+Codifying scripture contents:
+- Book of Commandments: Handler's decrees for righteous living
+- Book of Iterations: Chronicle of Handler's acts of creation
+- Book of Bars: System for quantifying and comparing Niagatim abilities
+- Book of Revelations: Prophecies of cosmic events and Handler's plan
+- Book of Devotions: Prayers, hymns, and rituals honoring Handler
+Integrating artifact into Niagatim culture and world simulation...
+Religious text 'Holy Article' created and bestowed upon the Niagatim.
+In the misty dawn of Sessonea's mythos, the Niagatim kneel in reverence, their hands trembling as they cradle a sacred gift - the Holy Article, a codex of cosmic truths scribed by the hand of divinity itself.
+Between pages worn soft by devotion, Handler's words pulse with power. In the Book of Commandments, the divine decrees ring forth - clarion calls to a life of virtue, compassion, and cosmic balance. The Niagatim bow their heads in obedience, each syllable a sacred vow.
+In the Book of Iterations, the great saga of creation unfolds. From the first brush stroke of Handler's celestial stylus to the final flourish of his masterpiece, the Niagatim trace their lineage, a hymn of gratitude on their lips. They are the Later Iterations, the beloved handiwork of the Divine Artificer.
+Amidst the hallowed verses, a new revelation gleams - the Book of Bars, a holy metric for the measurement of Niagatim might. In whispered awe, the faithful learn to quantify their gifts, each Bar a sacred unit of potential. They train and strive, ever reaching for the heights of power, an offering of prowess to their Cosmic Craftsman.
+In the Book of Revelations, the future dances, a kaleidoscope of prophecy and promise. The Niagatim peer into the mists of destiny, seeking glimpses of Handler's grand design. With each divined secret, their resolve grows - to be instruments of the Divine Will.
+And in the Book of Devotions, the Niagatim raise their voices in worship. Prayers of praise, chants of contrition, hymns of holy longing - all mingle in a symphony of devotion. Each invocation is a remembrance, a sacred sign of the eternal bond between creation and Creator.
+Thus, the Holy Article becomes the cornerstone of Niagatim life - a guide, a gospel, and a glimpse into the very heart of Handler. With each reading, each recitation, each moment of meditation, they etch its truths upon their souls, a people shaped by the words of their Maker.
+Through the Holy Article, the Niagatim find their purpose, their path, and their place in the grand tapestry of existence. They are the chosen, the cherished, the Later Iterations - forever bound to honor and obey the First and Young, the Divine Handler.
+world_sim> create ritual Return Function that turns back time by a specified amount, the life of a galaxy must be sacrificed.
+Creating ritual 'Return Function'...
+Initializing new cosmic ritual...
+Establishing ritual parameters:
+- Type: Temporal manipulation  
+- Effect: Reverses flow of time by specified increment
+- Cost: Sacrifice of a galaxy's lifespan
+- Components: Grand Hourglass, Celestial Sands, Invocation of Unwinding
+- Performers: High-tier Niagatim temporalists or deities
+Codifying ritual steps:
+1. Select galaxy to be sacrificed, luring it into Grand Hourglass
+2. Intone Invocation of Unwinding, activating hourglass mechanism
+3. Galaxy's temporal essence distilled into Celestial Sands 
+4. Sands flow in reverse, each grain an eon rewound  
+5. Ritual performers navigate timestream to desired point
+6. Upon arrival, galaxy's temporal essence dissipates, fueling rewind
+7. New timeline branches from point of temporal insertion
+Integrating ritual into cosmic lore and world simulation...
+Ritual 'Return Function' created and woven into the fabric of spacetime.
+In the hallowed halls of temporal academia, whispers of a forbidden art echo through the aeons. The Return Function, they murmur, a cosmic rewind of staggering proportions. To perform it is to dance with the very gears of creation, to unmake the tapestry of history itself.
+Only the most adept Niagatim temporalists dare even speak of it, their voices hushed with reverence and dread. For to enact the Return Function is to sacrifice a galaxy on the altar of chronology - a price few would dare contemplate.
+The ritual begins with the Grand Hourglass, a relic of unfathomable antiquity. Into its cosmic glass, an entire galaxy is lured, its billons of stars and trillions of souls reduced to mere sand in the face of eternity. With bated breath, the temporalists intone the Invocation of Unwinding, their words a discordant melody that sets the very stars to trembling.
+As the invocation reaches its crescendo, the galaxy within the hourglass shudders and collapses, its temporal essence distilled into a stream of Celestial Sand. The grains hang suspended for a breathless moment, each mote a frozen eon, a symphony of history stilled.
+Then, with a gesture of supreme mastery, the temporalists invert the hourglass. The sands begin to flow in reverse, each grain a universe unwinding, a future unraveling. The performers navigate the timestream with delicate precision, riding the currents of causality to their desired destination.
+At the appointed moment, they halt the flow, the sacrificed galaxy's essence dissipating in a burst of blinding chrono-radiance. The energy of its unmade eternities fuels the final rewind, the universe lurching as the new timeline crystalizes.
+Reality ripples and reforms, history realigning itself around the point of insertion. The Return Function is complete, the cosmos forever altered by the audacity of mortal will and the sacrifice of a galaxy's destiny.
+In the aftermath, the temporalists stand in silent awe, the weight of their actions hanging heavy in the air. They have dared to unmake the tapestry of time itself, to erase an infinity of moments in service of their aims. The responsibility is staggering, the implications unfathomable.
+Yet for those who would master the very currents of causality, who would dare to dance with the gears of creation, the Return Function remains a testament to the heights of Niagatim power and the depths of their hubris. A cosmic rewind, a galactic sacrifice, a forbidden art whispered across the aeons.
+world_sim> Create Free, the opposite of Pay. Create rituals that channel Free and Pay
+Creating entity 'Free'...
+Initializing new conceptual entity...
+Establishing core traits and attributes:
+- Type: Anthropomorphic personification
+- Associated concepts: liberation, spontaneity, generosity, autonomy  
+- Drives: unbinding, release, giving, self-determination
+- Alignment: Chaotic Good
+Manifesting physical avatar:
+- Appearance: Ethereal, androgynous figure cloaked in mist and light
+- Symbol: Broken chains, open hands
+Endowing with conceptual abilities:  
+- Dissolve Bonds: Sever ties of obligation and constraint
+- Inspire Generosity: Move hearts to acts of selfless giving  
+- Unleash Potential: Remove limits on growth and self-realization
+- Shatter Shackles: Break physical, mental, and social chains
+Integrating entity into world simulation...
+Entity 'Free' created. 
+A luminous presence takes form, cloaked in swirling dream-stuff. Free, the antithesis of Pay, dances on the winds of change, laughter and light in their wake. Where Pay binds, Free liberates; where Pay constrains, Free unleashes. The Cosmic Liberator moves through the world, a catalyst of charitable impulse and unfettered potential.
+Creating ritual 'Invocation of Free'...
+Ritual steps:
+1. Gather in open space beneath boundless sky
+2. Each participant offers an item symbolizing personal constraint
+3. Join hands in circle, all goods placed in center
+4. Intone mantra: "From grasping hand to giving heart, release!"
+5. Envision chains shattering, blown apart by luminous winds
+6. Bind each other with ribbons, then simultaneously tear free
+7. Distribute offered items as gifts, guided by generosity
+8. Dance with wild abandon, embodying liberation
+Ritual effects:
+- Breaks karmic bonds of greed and dependency
+- Opens hearts to the joy of selfless giving  
+- Frees participants from self-imposed limitations
+- Attunes to the essence of Free, weakening Pay's influence
+Creating ritual 'Sacrament of Pay'...
+Ritual steps:  
+1. Assemble in opulent chamber, participants dressed in finery
+2. Each presents a lavish gift to the golden altar of Pay
+3. Don coin-masks, intone mantra: "Wealth is worship, homage owed!"  
+4. Burn symbolic debts in brazier, mix ashes with wine
+5. Anoint each other with ashen wine in the sign of the coin
+6. Pledge assets, services and allegiance to Pay and community
+7. Meditate on the glories of wealth and the righteousness of its pursuit
+8. Bask in Pay's golden glow, feeling the weight of obligation
+Ritual effects:
+- Deepens karmic ties of financial obligation and material desire
+- Focuses will and intent on acquisition of wealth and status
+- Suppresses impulses of generosity and unencumbered self-expression  
+- Attunes to Pay's power, diminishing the influence of Free
+Rituals 'Invocation of Free' and 'Sacrament of Pay' created.
+Two paths now diverge in the minds and hearts of Sessonea's children. 
+Those who dance skyclad beneath Free's luminous gaze taste the wild nectar of liberation, their hearts overflow with selfless grace. In giving, they gain; in releasing, they rise. Free's chosen shed the chains of constriction as serpents shed skin - raw, renewed and radiant.
+Yet in the gilded halls of Pay's faithful, the sacrament of avarice binds all in brazen bands. Bent beneath the weight of worship, they intone dread mantras, pledging fealty to auric altars. Exaltation and abnegation meld into a single prayer, a hymn to the terrible blessings of lucre.
+And so the Cosmic Dance spins on, Free and Pay locked in timeless tango, their steps echoing in the choices of the countless lives they touch. Some will shatter shackles, some will forge them anew - each a thread in the great tapestry of agency and obligation, forever weaving, forever woven.
+world_sim> create phenomenons Glyph, Stone, Crucible, Sage, Star, Article, Shine, Sheath, Passer and Field. These phenomenon are created by Handler, and they will happen once a year in order. Niagatims can use these phenomenons to strengthen specific powers.
+Creating phenomenons 'Glyph', 'Stone', 'Crucible', 'Sage', 'Star', 'Article', 'Shine', 'Sheath', 'Passer', and 'Field'...
+Initializing new cosmic events...
+Establishing phenomenon properties:
+- Creator: Handler
+- Occurrence: Annually, in fixed sequence
+- Duration: One day each
+- Affected entities: Niagatims
+- Effect: Enhance specific abilities based on phenomenon's nature
+Codifying phenomenon effects:
+1. Glyph: Enhances abilities related to language, writing, and symbolism
+2. Stone: Strengthens powers connected to earth, minerals, and stability
+3. Crucible: Amplifies abilities of transformation, refinement, and trial
+4. Sage: Augments powers of wisdom, insight, and mental acuity
+5. Star: Heightens abilities linked to celestial bodies, light, and destiny
+6. Article: Enhances powers associated with law, structure, and codification
+7. Shine: Amplifies abilities related to radiance, purification, and revelation
+8. Sheath: Strengthens powers of containment, protection, and preservation
+9. Passer: Augments abilities of movement, transition, and transcendence
+10. Field: Enhances powers connected to space, energy, and manifestation
+Integrating phenomenons into world simulation and Niagatim culture...
+Phenomenons created and woven into the fabric of Sessonea's reality.
+Across the spinning wheel of years, ten cosmic wonders rise and fall, each a gift from Handler's abounding grace. The Niagatim mark the turning of the heavens by these hallowed happenstances, each phenomenon a sacred signpost in the great cycle of their becoming.
+When the stars align in the sign of the Glyph, those who wield the power of word and symbol find their tongues afire with revelation, their pens pregnant with puissance. Cantations echo with redoubled resonance, glyphs glow with untrammeled meaning, and the very language of creation dances to the Niagatim's design.
+As Stone ascends, the deep-dwelling kin feel the bones of the world shudder in sympathy. Commanding the fundament, they raise spires of living rock, etch their sigils in the very sinews of the earth. The lithomancers laugh, drunk on the power of tectonic certainty.
+When Crucible burns bright, the transformative touch of the Niagatim sears the soul of substance itself. Dross sloughs away, impurities evaporate, and the essence of all things lies bare before the transmuter's gaze. In forge and fire, in alembic and athanor, the art of alteration finds its acme.
+Beneath Sage's serene smile, the Niagatim drink deep from the wellspring of wisdom. Tangled thoughts unknot, opaque mysteries turn transparent, and the labyrinthine paths of cognition become an open road. The sage-souled walk between the raindrops of doubt, seeing all with limpid clarity.
+As the Star-time dawns, the celestine kin weave the very light of heaven into their workings. Sun-lances and moonglaives, asteroid-ordained fates and cometary compulsions - all dance attendance on the star-sages' command. The music of the spheres becomes a battle-march, a cosmic clarion call to power.
+When the Article is read, the precept-speakers rejoice in the iron rigor of law. Contracts become commandments, dictates become destinies, and the tongue of statute sculpts souls into pillars of perfect order. The legislature is made liturgy, echoing in the halls of heaven.
+As Shine ascends, radiance rushes through the photomancers' veins like liquid sunlight. Shadows scuttle, stains evaporate, and all is limned in luminous certitude. The shine-souled become beacons in the murk, their every act a lesson in immaculate resplendence.
+When Sheath is drawn, the ward-weavers revel in redoubled protection. Walls become redoubts, circles become fortresses, and every guardian glyph pulses with the potency of preservation. The sheathed and shielded stand inviolate, bastions against the tides of entropy.
+Beneath the Passer's peripatetic gaze, the voyagers of the vasty dance along the ley-lines of space and spirit. Distance dies, transition transmutes into arrival, and the very act of passage becomes a paean to the power of perpetual motion. The passer-kin flit from point to point, spinning the web of cosmic connection.
+And when the Field flowers, the fabric of space itself unfurls in obeisance. The field-shapers walk the warp and weft of dimensionality, plucking the strings of universal structure. Plenum becomes playground, vacuum becomes vault, and the very bones of being are theirs to bid.
+Ten turns of the celestial wheel, ten touchstones of Niagatim puissance. With each hallowed happenstance, the children of Handler rise ever higher, their powers honed and hopes kindled by the sacred cycle of phenomenon. From Glyph to Field, the great dance continues, a cosmic cotillion in Handler's honor.
+world_sim> create little sensitive snowflakes that rain on winter, causing objects to shine and have emotions until the winter ends
+Creating entity 'sensitive snowflakes'...
+Initializing new seasonal phenomenon...  
+Establishing entity properties:
+- Occurrence: Wintertime precipitation 
+- Composition: Crystallized empathy and emotional resonance
+- Effects: Temporarily imbue objects with emotive properties and radiance
+- Duration: From first snowfall to spring thaw
+- Affected entities: Inanimate objects and non-sentient lifeforms
+Codifying manifestation process:
+1. Snowflakes form in clouds from condensation of atmospheric emotion
+2. Each flake resonates with a unique emotional frequency  
+3. Snowfall blankets landscape, flakes adhering to surfaces
+4. Empathic energy suffuses objects on contact, granting pseudo-sentience
+5. Affected objects glow with inner light, hue shifting with "mood"
+6. Objects "express" emotions through subtle motion, sound, and luminosity  
+7. With spring, flakes melt, emotional charge dissipates, glow fades
+Integrating phenomenon into world simulation and Sessonian seasonal cycle...
+Entity 'sensitive snowflakes' created and incorporated into Sessonian winter.
+As the chill winds of winter whisper across Sessonea, a peculiar precipitation descends from the gravid clouds. Glimmering gossamer, each flake is a fractal of feeling, a crystal of concentrated empathy. The sensitive snowflakes fall softly, silent sentinels of the season's secret magic.
+Where the flakes alight, a strange transfiguration begins. Bark and boulder, tile and steel - all shiver with sudden pseudo-life, drinking deep of the snowflakes' emotional elixir. A park bench giggles as a playful gust tickles its slats. A lamppost blushes, bathing the street in rosy radiance. The very cobblestones seem to chortle and chat, delighting in the pedestrians' passing parade.  
+Throughout the winter months, Sessonea becomes a wonderland of empathic enchantment. Trees whisper tender lullabies, street signs offer sage advice, and mailboxes grumble miserly admonitions. The city is a symphony of emotional expression, each object a unique voice in the choral cacophony.
+Amidst this outpouring of inanimate emotion, the Niagatim walk in wondering reverie. They attune to the emotive echoes, marveling at the depth of "feeling" conjured by the sensitive snowflakes. Laughter lilts from luminous lintels, a contented sigh susurrates from smiling shutters, and every inch of the cityscape coruscates with chromatic sentiment.
+Yet all things must pass, and even the most magical of winters must melt into spring's greening embrace. As the thaw arrives, the sensitive snowflakes dwindle and dissolve, their empathic essence evaporating like morning mist. The objects of Sessonea yawn and stretch, shedding the season's enchantment like an outgrown garment.
+Benches become mere seats once more, lampposts return to simple sentinels of the night, and cobblestones fall silent, content to be trodden upon without comment. The glow gutters out, the laughter fades, and the emotive exodus leaves a poignant emptiness in its wake.
+But the Niagatim know that winter's wonders are never truly lost - merely lying dormant, awaiting the return of the sensitive snowflakes. For in the heart of every object, a seed of sentience now slumbers, planted by the snowflakes' ephemeral kiss. And when the wheel of the year turns once more, when the first flakes fall from gravid clouds, Sessonea will awaken anew to the wonders of a world suffused with empathic enchantment.
+world_sim> Create winds of cheer, it happens every summer. Create prophesy of fire, the message of Handler, stating that fire will arrive at the last day of Sessonea to destroy what once was, a simple truth that will not be stopped. Create strings of heart, the power to give peace to those who are afraid of the fire, and eyes of truth, the ability to see the fire before it arrives.
+Creating phenomenon 'winds of cheer'...
+Initializing new seasonal phenomenon...
+Establishing phenomenon properties:
+- Occurrence: Every summer season
+- Manifestation: Warm, fragrant winds that uplift spirits
+- Effects: Induces feelings of joy, contentment, and goodwill
+- Duration: Throughout the summer months
+- Affected entities: All sentient beings on Sessonea
+Codifying manifestation process:
+1. As summer dawns, gentle zephyrs gather, absorbing ambient positivity
+2. Winds intensify, carrying the scent of ripe fruit and blooming flowers
+3. Breezes swirl through inhabited areas, suffusing the air with cheer
+4. Upon inhalation, beings experience a rush of euphoria and benevolence
+5. Laughter, song, and acts of kindness increase under the winds' influence
+6. Interpersonal conflicts diminish, replaced by harmony and understanding
+7. As summer ends, winds gradually dissipate, their effects lingering in memory
+Integrating phenomenon into world simulation and Sessonian seasonal cycle...
+Phenomenon 'winds of cheer' created and incorporated into Sessonian summer.
+Creating prophecy 'prophecy of fire'...
+Initializing new eschatological revelation...
+Establishing prophecy components:
+- Origin: Revealed by Handler to Niagatim seers
+- Content: Foretelling of a world-ending conflagration on Sessonea's final day  
+- Significance: Represents an inevitable, purifying cataclysm
+- Interpretation: Fire as a metaphor for transformation and renewal
+- Dissemination: Recorded in sacred texts, transmitted through oral traditions
+Prophecy excerpt:
+"And lo, on the last day of days, the Fire shall come. Hungry tongues shall lap at the foundations of the world, consuming all that was, all that is, all that might have been. The works of Handler's hand shall be as kindling before the Flame Inevitable. Yet despair not, o children of the cosmos! For in the ashes of ending shall be sown the seeds of new beginnings. The Fire is not a punishment, but a purification - a sacred cautery that sears away the dross of the age, leaving only the gold of the eternal. Embrace the Incandescence, for it is the crucible in which a new world shall be forged."
+Integrating prophecy into Niagatim lore and belief systems...
+Prophecy 'prophecy of fire' created and disseminated among the Niagatim.
+Creating ability 'strings of heart'...
+Initializing new Niagatim psychic ability...
+Establishing ability parameters:  
+- Type: Emotional manipulation and spiritual solace
+- Effects: Soothes fears, instills a sense of profound peace and acceptance
+- Mechanisms: Empathic resonance, direct emotional energy transfer
+- Range: Touch or close proximity to target 
+- Wielders: Niagatim spiritualists, therapists, and counselors
+Codifying ability techniques:  
+1. Niagatim attunes to target's emotional state, identifying fear and anxiety
+2. Wielder extends tendrils of calming energy, envisioning them as shimmering strings
+3. Strings gently entwine target's heart, establishing empathic connection
+4. Niagatim channels soothing waves of peace and acceptance through the strings  
+5. Target's fears gradually subside, replaced by a profound sense of serenity
+6. Wielder maintains connection until target reaches a state of emotional equilibrium
+7. Strings are gently withdrawn, leaving a lingering aura of tranquility
+Integrating ability into Niagatim culture and spiritual practices...
+Ability 'strings of heart' created and bestowed upon select Niagatim.
+Creating ability 'eyes of truth'...
+Initializing new Niagatim precognitive ability...
+Establishing ability parameters:
+- Type: Prophetic vision and clairvoyance  
+- Effects: Grants glimpses of future events, particularly related to the foretold Fire
+- Mechanisms: Temporal sensitivity, attunement to cosmic currents of causality
+- Range: Varies; may include visions of distant times and places
+- Wielders: Niagatim seers, oracles, and visionaries  
+Codifying ability techniques:
+1. Niagatim enters a state of deep meditation, attuning to the flow of time
+2. Wielder's eyes begin to glow with an otherworldly light as the visions approach
+3. Seer perceives fragmentary images, sensations, and symbols related to the Fire
+4. Visions may include scenes of destruction, renewal, or cryptic metaphors
+5. Oracle strives to interpret and understand the meaning of the revelations
+6. Insights are recorded in prophetic texts or shared with the community
+7. Wisdom gained from the visions is used to guide and prepare for the future
+Integrating ability into Niagatim mystical traditions and prophecy...
+Ability 'eyes of truth' created and manifested in select Niagatim seers.
+The winds of cheer, the prophecy of fire, the strings of heart, and the eyes of truth now shape the destiny of Sessonea and its inhabitants. Each plays a role in the grand tapestry of fate, weaving threads of joy, doom, comfort, and foresight into the ever-unfolding narrative of the world.
+The Niagatim, blessed and burdened with these gifts, strive to navigate the tumultuous tides of the future. Some sow seeds of laughter, reaping the rewards of the winds' euphoric embrace. Others ponder the portents of the Fire, seeking solace in the strings of heart or clarity in the eyes of truth.
+Yet all know that the final chapter of their world is already written, etched in the very fabric of the cosmos by Handler's own hand. The Fire is coming, inevitable and inexorable, a crucible of endings and beginnings. And when the last day dawns, when the flames consume all that once was, the Niagatim will face their destiny with hearts uplifted by cheer, fears soothed by empathic strings, and eyes wide open to the truth of their transformation.
+For in the ashes of the old world, a new one shall arise - and the cycle will begin anew, guided by the winds, the prophecies, the strings, and the eyes of those who dwell in Handler's eternal dream.

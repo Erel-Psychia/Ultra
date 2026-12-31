@@ -1,0 +1,17 @@
+Plans for my games.
+Make the text to speech functions. They must be easy to write and flexible, because they will be used in multiple programs.
+Make key identifier shortcuts. Key identifiers like left and right alt may be combined into one identifier.
+Focus on the menu class first. The menu class must be simple yet effective. It may be used for multiple games, so it must be flexible.
+Focus on the interface class next. The interface class must contain the following features. Buttons, check boxes, sliders, edit boxes, radio buttons and tabs.
+Tabs are hard to integrate, but there is a way to do it, a simple but effective way. Like the menu class, the interface class must be flexible because it will be used in multiple games.
+Afterwards, focus on the audio and sampler classes. An audio class may be given a location, size, sound volume, sound pitch and sound name.
+If the sound is far enough, it may unload to increase performance speed. It may reload when the sound is near once again.
+Then, focus on the game systems. There are various systems for my adventure game, and they are the following.
+Story system. How the story is presented, how quests are given, and how achievements are recorded.
+Physical world system. Things like momentum, gravity, navigation, and movement conditions.
+Food and drink system. Things like eating and drinking, as well as the introduction of basic food and drink related items.
+Item interaction system. How the player may interact with different kinds of items.
+Fun game system. How games like solving puzzles, bouncing balls and wheels of fortune are played. This system will make quests more enjoyable.
+Weapon and fighting system. How automatic items like weapons function and conditions for hand to hand or armed combat.
+Magic system. How magic works, different kinds of magic and their functions.
+Final games may combine these systems into one, unified system.

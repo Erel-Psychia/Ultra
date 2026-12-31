@@ -1,0 +1,29 @@
+March 11, 2026.
+Today, I have done something amazing!
+This morning, I asked a programmer friend for some advice on how to further improve my dream game, Wonderscape.
+He told me to not add bows, guns, magic, and other rpg elements, just focus on the melee combat first. That way, I can figure out the posture system I am trying to make!
+And today, I have decided to not touch the bows, bullets and guns. I searched for sounds that I can use for fists, legs, body hits, and body falls! Now, they are included in the game, ready for use!
+Now, lets see, how do I want my posture system? It must be good and fun!
+In an older version of wonderscape, the posture system was just easy. Each position is a number. One of them means standing, one of them means crouching down, one of them means fallen on the ground, and more.
+When you get hit by a force and lose balance, your future position must be either crouching down or fallen on the ground. That future position is of course a number. The actual position is another number that will slowly slide towards the future position. You might be able to prevent your actual position from arriving at the future position by standing up.
+Good idea! Now, posture does not only mean how you stand for me, it is also how you lean. Especially when dodging. Right now, characters will side step attacks, and they do not sound good.
+Mostly because the side stepping sound is bad, but also, the thought of characters side stepping without any strategy is bad. Maybe I just need to change how the sounds play?
+I will try changing how the sounds play, and if that does not make the side stepping better, I will think of other ways to make it even better. Good idea!
+Blocking system is done, the enemy can now block using a weapon on the hand, or the hand itself. What about deflecting attacks? Deflected attacks must damage the sender too. Something to think about in the future.
+Now, what about attack power? Attack power is just a constant output. In a real battle, attack power rarely stays consistant. You randomly switch between short preparation times and long preparation times, meaning that the strength of your punch or kick will fluctuate depending on how well and how long you charge it.
+Yes! Attack power must be a number too, something that can charge at maximum when you are relaxed. If you attack again, your attack power will have no time to charge, and the following punches or kicks will be weak.
+Asooming that the player is a normal fighter, their attacks will not be a consistant rhythm and power. But if they realize that relaxing for a bit will allow them to fully charge their attack power, they are in for a counter attack! Stillness can both be an ally and an enemy during battle.
+On one hand, stillness will let you focus physical power. On the other hand, stillness indicates to your opponent that it is their time to attack. It is a matter of defending! Speaking of defending, what will I do about the health meter?
+The health meter is so boring. It is just a number that decreases with every successful damage. In a real battle, you can brace for impact using both your body and mind, so it must also be possible in wonderscape.
+Not only will your body receive damage with every impact, it will also receive a moment of freezing. A moment where your body is recovering from what it got!
+If your mind is prepared, the moment of freezing is shorter. If your body is prepared, the moment of freezing is even more shorter.
+I can imagine the numbers! The freeze amount has no limit. You can be stunned for as long as you live! Recovery might even become impossible. But, like they always say, start small. We must not let excitement take control!
+I have imagined what the posture and stun systems will be, as well as a possible fix for the dodging system. Is there anything else I forgot about?
+Oh, the dancing! Not a dance you perform on stage, but a dance you perform in battle. If stillness can be an enemy, there is no better way of staying in motion than dancing around your enemy.
+I must teach my opponents how to dance around and make it hard for me to land a hit! A dancing opponent is a best opponent. Not only have they mastered their weapons, but they have also mastered their area!
+Now, how will I make someone dance without moving away from the target? This is a problem I have not solved! As someone who have solved 70 percent of the problems needed to make a world, I am excited to find a grand new problem asking for a solution, yea!
+Let me see. A future position can be relative to your current position, something that allows you to move one step left, one step right, or one step back. One step forward might be a deadly choice.
+The future position must not move away from the opponent, it must have a range that it cannot get out of. Yes! The future position must be bound. Not too near, not too far. I see!
+And with that, I have solved 90 percent of the problems I will encounter while working on Wonderscape's combat system! Listening to an advice was a very good idea, because I am not trying to think of everything at once! I think of one, and one, and one, until I have built something better than all my dreams combined.
+And with that, all my thoughts has been written! It is time to store them for future reading! Myself from tomorrow, do your best out there, because I believe in you, yea!
+

@@ -1,0 +1,1619 @@
+Yes. **You absolutely have enough mathematical intuition to understand this presentation.** The problem is that the presentation is frequently giving you the *name of an idea before giving you the idea itself*.
+
+So let's not memorize this presentation.
+
+Let's **decode it**.
+
+And I want to start with one reassuring observation: a huge portion of this presentation is built from ideas you have already encountered in your own thinking.
+
+You have already thought about:
+
+* things being grouped together,
+* things belonging to groups,
+* measurements and counting,
+* locations represented by pairs of numbers,
+* inputs producing outputs,
+* rules that transform one thing into another,
+* and the idea that a mathematical formula is a compact description of a process.
+
+Those are exactly the foundations hiding underneath **sets, ordered pairs, relations, functions, domain, and range**.
+
+---
+
+# 1. The entire presentation has one big story
+
+Forget the terminology for a moment.
+
+Imagine you are programming a game.
+
+You have objects in your game.
+
+You might say:
+
+> "Here are all the cars."
+
+Then:
+
+> "Here are the cars that are damaged."
+
+Then:
+
+> "Here are the cars that have turbo."
+
+Then:
+
+> "Here are the cars that can race."
+
+Then:
+
+> "For each car, tell me its maximum speed."
+
+Then:
+
+> "For each car, tell me its current health."
+
+You are already manipulating **collections of things** and **relationships between things**.
+
+The presentation is teaching you a mathematical language for doing exactly that.
+
+I would summarize its progression like this:
+
+**Set → subset → ordered pair → relation → function → input/output → domain/range**
+
+That is the skeleton.
+
+Everything else is terminology and operations built around that skeleton.
+
+---
+
+# 2. First idea: a SET
+
+The presentation says:
+
+> "A set is a collection of well-defined objects."
+
+Let's translate that.
+
+A **set** is simply:
+
+> **A group of things that we have decided to consider together.**
+
+That's it.
+
+For example:
+
+`A = {1, 2, 3}`
+
+means:
+
+> "I have created a group called A, and the things inside that group are 1, 2, and 3."
+
+You can imagine a container:
+
+**A**
+
+contains:
+
+`1`
+
+`2`
+
+`3`
+
+The braces `{ }` are basically telling us:
+
+> "Everything between these braces belongs to this group."
+
+This is very close to something you already understand from programming.
+
+You might have:
+
+```text
+cars = [car1, car2, car3]
+```
+
+Mathematics can say:
+
+`Cars = {car1, car2, car3}`
+
+The notation is different.
+
+The idea is not.
+
+---
+
+# 3. What is an ELEMENT?
+
+The presentation says each member of a set is called an **element**.
+
+This word sounds more complicated than it is.
+
+An **element is simply one thing inside a set.**
+
+If:
+
+`A = {1, 2, 3}`
+
+then:
+
+* `1` is an element of A.
+* `2` is an element of A.
+* `3` is an element of A.
+
+The symbol:
+
+`∈`
+
+means:
+
+> **"is inside this set."**
+
+So:
+
+`2 ∈ A`
+
+means:
+
+> "2 belongs to A."
+
+And:
+
+`5 ∉ A`
+
+means:
+
+> "5 does not belong to A."
+
+That is the whole idea.
+
+Don't let the symbol scare you.
+
+You can mentally translate:
+
+`∈` → **belongs to**
+
+---
+
+# 4. Two ways to describe a set
+
+The presentation gives two methods.
+
+This is really just two ways of saying:
+
+> **"Here are the things in my group."**
+
+### Method 1: Write everything down
+
+`A = {1, 2, 3, 4, 5}`
+
+That's called the **roster** or **tabular** method.
+
+You're saying:
+
+> "Here is my group. I will show you every member."
+
+Very straightforward.
+
+### Method 2: Describe the rule
+
+Instead of writing every member, you can say:
+
+> "A contains all counting numbers from 1 through 5."
+
+That's the **set-builder** idea.
+
+The advantage becomes obvious when the group is enormous.
+
+Imagine:
+
+> "All even numbers."
+
+You don't want to write:
+
+`{2, 4, 6, 8, 10, 12, 14, ...}`
+
+forever.
+
+Instead, you describe the rule that decides whether something belongs.
+
+This is another programming-like idea:
+
+> **Instead of storing every answer, describe the rule that generates the answers.**
+
+That is an important connection.
+
+---
+
+# 5. SUBSET — this one is extremely simple underneath the vocabulary
+
+Suppose:
+
+`A = {1, 2}`
+
+and:
+
+`B = {1, 2, 3, 4}`
+
+Look carefully.
+
+Everything inside A is also inside B.
+
+So we say:
+
+**A is a subset of B.**
+
+Written:
+
+`A ⊆ B`
+
+Your mental translation can be:
+
+> **"Everything in A is also found in B."**
+
+That's it.
+
+Think of it as one collection fitting completely inside another collection.
+
+```text
+B
+ ├── 1
+ ├── 2
+ ├── 3
+ └── 4
+
+A
+ ├── 1
+ └── 2
+```
+
+A doesn't have anything that B doesn't have.
+
+That's what the symbol means.
+
+---
+
+# 6. Proper subset
+
+Now suppose:
+
+`A = {1, 2}`
+
+`B = {1, 2, 3}`
+
+A is still a subset of B.
+
+But A is **smaller** than B.
+
+There is something in B that isn't in A:
+
+`3`
+
+So A is a **proper subset** of B.
+
+Your personal translation:
+
+> **Subset:** A fits inside B.
+> **Proper subset:** A fits inside B, and B has something extra.
+
+This distinction is much easier than memorizing the formal wording.
+
+---
+
+# 7. The empty set
+
+Now we reach something that looks weird:
+
+`{ }`
+
+This means:
+
+> **A set containing nothing.**
+
+Imagine asking:
+
+> "Give me all the yellow carabaos in this particular situation."
+
+And there aren't any.
+
+Your answer can still be a set:
+
+`{ }`
+
+There are **zero elements** inside it.
+
+The presentation calls this the **empty set** or **null set**.
+
+And here's the strange-looking rule:
+
+> The empty set is a subset of every set.
+
+Why?
+
+Because remember what subset means:
+
+> **Everything inside A must also be inside B.**
+
+If A contains absolutely nothing, there is nothing that could violate that rule.
+
+There isn't a hidden object inside the empty set that fails to appear in B.
+
+So it qualifies.
+
+This is one of those mathematical ideas that seems bizarre until you look at the actual rule.
+
+---
+
+# 8. Why are there `2ⁿ` subsets?
+
+This is one place where I don't want you merely memorizing:
+
+`2ⁿ`
+
+Let's discover it.
+
+Suppose:
+
+`A = {1, 2, 3}`
+
+For each element, you have **two choices** when creating a subset:
+
+> Include it.
+
+or:
+
+> Don't include it.
+
+For `1`:
+
+two possibilities.
+
+For `2`:
+
+two possibilities.
+
+For `3`:
+
+two possibilities.
+
+So:
+
+`2 × 2 × 2 = 8`
+
+which is:
+
+`2³ = 8`
+
+That's why there are eight subsets.
+
+And this immediately explains the presentation's list:
+
+* `{ }`
+* `{1}`
+* `{2}`
+* `{3}`
+* `{1,2}`
+* `{1,3}`
+* `{2,3}`
+* `{1,2,3}`
+
+You don't need to memorize the formula blindly.
+
+You can understand where it comes from:
+
+> **Every element gets a yes/no decision.**
+
+That is extremely programmer-friendly.
+
+---
+
+# 9. Ordered pairs
+
+Now something important happens.
+
+A set doesn't care about order.
+
+`{1, 2, 3}`
+
+and:
+
+`{3, 2, 1}`
+
+represent the same set.
+
+But sometimes **order matters**.
+
+That's why we get:
+
+`(a, b)`
+
+This is an **ordered pair**.
+
+The parentheses mean:
+
+> "There are two things here, and their positions matter."
+
+`(3, 5)`
+
+is different from:
+
+`(5, 3)`
+
+because the first one means:
+
+> first = 3
+> second = 5
+
+while the second means:
+
+> first = 5
+> second = 3
+
+This is already very familiar from programming.
+
+Think:
+
+```text
+position = (x, y)
+```
+
+`(10, 20)` means something different from `(20, 10)`.
+
+You have actually been using the concept of ordered pairs before you knew its mathematical name.
+
+---
+
+# 10. Why the ordered-pair equation works
+
+The presentation asks:
+
+`(4x + 3, y) = (3x + 5, -2)`
+
+Because ordered pairs must match **position by position**, we get:
+
+First positions:
+
+`4x + 3 = 3x + 5`
+
+Second positions:
+
+`y = -2`
+
+Then solve the first equation:
+
+`4x + 3 = 3x + 5`
+
+Subtract `3x`:
+
+`x + 3 = 5`
+
+Subtract `3`:
+
+`x = 2`
+
+So:
+
+`x = 2`
+
+and:
+
+`y = -2`
+
+Notice what happened.
+
+The problem isn't really about some mysterious new mathematics.
+
+It is saying:
+
+> **Two pairs are identical, so their corresponding pieces must be identical.**
+
+That's the engine underneath the problem.
+
+---
+
+# 11. The vocabulary explosion
+
+Now the presentation gives you:
+
+* unit set
+* empty set
+* finite set
+* infinite set
+* cardinal number
+* equal set
+* equivalent set
+* universal set
+* joint set
+* disjoint set
+
+Don't memorize these as ten unrelated facts.
+
+They are mostly descriptions of **what kind of collection we are looking at**.
+
+### Unit set
+
+One element:
+
+`{banana}`
+
+### Empty set
+
+Zero elements:
+
+`{ }`
+
+### Finite set
+
+You can reach the end of the collection.
+
+`{1,2,3,4,5}`
+
+### Infinite set
+
+There is no final element.
+
+`{1,2,3,4,5,...}`
+
+### Cardinality
+
+This is simply:
+
+> **How many elements are in the set?**
+
+If:
+
+`A = {2,4,6,8}`
+
+then:
+
+`A` has 4 elements.
+
+The presentation calls that number the **cardinal number/cardinality**.
+
+Your existing understanding of counting is enough here.
+
+---
+
+# 12. Equal vs equivalent sets
+
+This is a subtle distinction.
+
+Suppose:
+
+`A = {1,2,3}`
+
+`B = {3,1,2}`
+
+They contain exactly the same things.
+
+So they are **equal sets**.
+
+Now:
+
+`A = {1,2,3}`
+
+`C = {apple, banana, orange}`
+
+They don't contain the same things.
+
+But both contain **three things**.
+
+So they are **equivalent sets**.
+
+Your mental translation:
+
+**Equal:**
+
+> Same members.
+
+**Equivalent:**
+
+> Same number of members.
+
+That's a very useful distinction.
+
+---
+
+# 13. Universal set
+
+This is simply:
+
+> **The collection of everything we are currently talking about.**
+
+Suppose we're discussing English letters.
+
+Then:
+
+`U = {a,b,c,...,z}`
+
+is our universe.
+
+If we're discussing numbers from 1 to 100, our universe could instead be:
+
+`U = {1,2,3,...,100}`
+
+This is important because later, when the presentation talks about **complements**, it needs to know:
+
+> "Everything else compared to what?"
+
+The universal set answers that question.
+
+---
+
+# 14. Joint and disjoint sets
+
+Suppose:
+
+`A = {1,2,3}`
+
+`B = {2,4,6}`
+
+They have something in common:
+
+`2`
+
+So they're called **joint sets** in this presentation.
+
+Now:
+
+`A = {1,2,3}`
+
+`B = {4,5,6}`
+
+Nothing is shared.
+
+They're **disjoint**.
+
+Your translation:
+
+> **Joint:** they overlap.
+> **Disjoint:** they don't overlap.
+
+---
+
+# 15. Set operations
+
+Now we get to something I think you'll really like.
+
+The presentation says sets can be **combined or compared using operations**.
+
+This is basically set programming.
+
+There are four major operations here:
+
+**Union**
+
+**Intersection**
+
+**Difference**
+
+**Complement**
+
+Let's make them physical.
+
+Imagine two boxes.
+
+Box A contains some objects.
+
+Box B contains some objects.
+
+---
+
+# 16. UNION = put the groups together
+
+Symbol:
+
+`A ∪ B`
+
+Meaning:
+
+> **Everything that is in A or B or both.**
+
+Example:
+
+`A = {1,2,3}`
+
+`B = {3,4,5}`
+
+Union:
+
+`A ∪ B = {1,2,3,4,5}`
+
+Notice that `3` appears only once.
+
+A set doesn't count the same element twice.
+
+So mentally:
+
+> **Union = combine the contents without duplicates.**
+
+---
+
+# 17. INTERSECTION = find what they share
+
+Symbol:
+
+`A ∩ B`
+
+Meaning:
+
+> **What exists in both groups?**
+
+Example:
+
+`A = {1,2,3}`
+
+`B = {3,4,5}`
+
+Then:
+
+`A ∩ B = {3}`
+
+Think:
+
+> "Open both boxes. What object can I find in both?"
+
+That's intersection.
+
+---
+
+# 18. DIFFERENCE = what A has that B doesn't
+
+`A - B`
+
+means:
+
+> **Take A and remove anything that also exists in B.**
+
+Example:
+
+`A = {1,2,3}`
+
+`B = {2,3,4}`
+
+Start with A:
+
+`{1,2,3}`
+
+Remove things also found in B:
+
+remove `2`
+
+remove `3`
+
+Result:
+
+`A - B = {1}`
+
+But:
+
+`B - A`
+
+would be:
+
+`{4}`
+
+And this is important:
+
+**A - B is not necessarily the same as B - A.**
+
+Direction matters.
+
+---
+
+# 19. COMPLEMENT = everything outside the set
+
+Suppose:
+
+`U = {1,2,3,4,5}`
+
+and:
+
+`A = {1,2}`
+
+The complement of A is:
+
+`{3,4,5}`
+
+Why?
+
+Because we're asking:
+
+> **What is in the universe but not in A?**
+
+So:
+
+**Complement = everything we're considering that isn't inside this particular set.**
+
+---
+
+# 20. Cartesian product
+
+This is where the presentation connects your two worlds:
+
+**sets + ordered pairs**
+
+Suppose:
+
+`A = {1,2}`
+
+`B = {a,b}`
+
+The Cartesian product:
+
+`A × B`
+
+means:
+
+> **Make every possible ordered pair by taking one thing from A and one thing from B.**
+
+So:
+
+`(1,a)`
+
+`(1,b)`
+
+`(2,a)`
+
+`(2,b)`
+
+That's all.
+
+Notice the pattern:
+
+For every element of A, try every element of B.
+
+This is basically a nested loop:
+
+```text
+for each a in A:
+    for each b in B:
+        make (a,b)
+```
+
+And suddenly:
+
+**Cartesian product** isn't scary anymore.
+
+It's:
+
+> **All possible pairings between two groups.**
+
+---
+
+# 21. And now we arrive at RELATIONS
+
+This is where the entire presentation begins connecting together.
+
+We have:
+
+**Sets**
+
+and:
+
+**Ordered pairs**
+
+A **relation** is essentially:
+
+> **A collection of ordered pairs that tells us which things are connected to which other things.**
+
+Suppose:
+
+`R = {(0,-5), (1,-4), (2,-3)}`
+
+You can read that as:
+
+> 0 is connected to -5.
+
+> 1 is connected to -4.
+
+> 2 is connected to -3.
+
+The relation is simply storing those connections.
+
+This is why the presentation says:
+
+`x R y`
+
+means:
+
+> x is related to y.
+
+And:
+
+`(x,y) ∈ R`
+
+means:
+
+> The connection between x and y exists in our relation.
+
+---
+
+# 22. Arrow diagrams
+
+Now the presentation draws arrows.
+
+This is actually the same idea made visual.
+
+Suppose:
+
+`R = {(1,2),(2,4),(3,4)}`
+
+You could imagine:
+
+```text
+1 ───→ 2
+
+2 ───→ 4
+
+3 ───→ 4
+```
+
+The arrow simply says:
+
+> **This relationship exists.**
+
+So when the presentation says:
+
+> "Draw an arrow from x to y if and only if (x,y) ∈ R"
+
+the complicated sentence translates to:
+
+> **If the pair exists in the relation, draw the arrow.**
+
+---
+
+# 23. Reflexive, symmetric, transitive
+
+These three words sound terrifying.
+
+They aren't.
+
+They're three questions about the arrows.
+
+## Reflexive
+
+Ask:
+
+> **Does every thing point to itself?**
+
+For example:
+
+`A → A`
+
+`B → B`
+
+`C → C`
+
+If every member has its own self-arrow, the relation is reflexive.
+
+Your mental phrase:
+
+> **"Does everything include itself?"**
+
+---
+
+## Symmetric
+
+Ask:
+
+> **If A points to B, does B point back to A?**
+
+If:
+
+`A → B`
+
+then we also need:
+
+`B → A`
+
+Your mental phrase:
+
+> **"If I can go there, can they come back?"**
+
+The presentation's marriage example makes sense here:
+
+If Alice is married to Bob, Bob is married to Alice.
+
+So the relationship goes both ways.
+
+---
+
+## Transitive
+
+This one is a little more interesting.
+
+Suppose:
+
+`A → B`
+
+and:
+
+`B → C`
+
+Does that mean:
+
+`A → C`?
+
+If yes, the relationship is transitive.
+
+Your mental phrase:
+
+> **"If I can get from A to B and B to C, does the rule also connect A directly to C?"**
+
+That is the idea.
+
+---
+
+# 24. And now: FUNCTION
+
+This is probably the most important concept in the entire presentation for you as a programmer.
+
+The presentation says:
+
+> "A function is a relation in which every input is paired with exactly one output."
+
+Let's remove the academic language.
+
+Imagine a machine.
+
+You put something in.
+
+The machine follows a rule.
+
+Something comes out.
+
+```text
+INPUT → [ MACHINE / RULE ] → OUTPUT
+```
+
+A function is a machine with one very important promise:
+
+> **Every input gets exactly one output.**
+
+That's it.
+
+---
+
+# 25. Why a function is a special relation
+
+A relation can be messy.
+
+You could have:
+
+```text
+1 → A
+1 → B
+1 → C
+```
+
+That's a valid relation.
+
+But it's **not a function**.
+
+Why?
+
+Because the input `1` has three outputs.
+
+The function rule says:
+
+> One input cannot have multiple different outputs.
+
+But this is perfectly fine:
+
+```text
+1 → A
+2 → A
+3 → A
+```
+
+Three different inputs can produce the same output.
+
+That's allowed.
+
+So:
+
+**Many inputs → one output:** okay.
+
+**One input → many outputs:** not okay for a function.
+
+This is one of the most important things to internalize.
+
+---
+
+# 26. The programming connection is almost perfect
+
+You already understand something like:
+
+```text
+result = calculate(input)
+```
+
+You give the calculation an input.
+
+The calculation produces an output.
+
+Mathematics writes:
+
+`y = f(x)`
+
+Read it as:
+
+> **y is the result produced by function f when given x.**
+
+So:
+
+`f(x)`
+
+doesn't mean some magical new kind of multiplication.
+
+It means:
+
+> **"Put x into the machine called f."**
+
+If:
+
+`f(x) = 3x - 2`
+
+and:
+
+`x = -1`
+
+then:
+
+`f(-1) = 3(-1) - 2`
+
+`= -3 - 2`
+
+`= -5`
+
+The machine received `-1`.
+
+The machine produced `-5`.
+
+---
+
+# 27. Domain and range
+
+These words are also much easier when viewed through the machine.
+
+### Domain
+
+The **domain** is:
+
+> **The collection of inputs we're allowing the machine to receive.**
+
+### Range
+
+The **range** is:
+
+> **The collection of outputs the machine actually produces.**
+
+Imagine:
+
+```text
+DOMAIN                RANGE
+
+1  ───────────────→   2
+2  ───────────────→   3
+3  ───────────────→   4
+```
+
+Domain:
+
+`{1,2,3}`
+
+Range:
+
+`{2,3,4}`
+
+So:
+
+> **Domain = what went in.**
+
+> **Range = what came out.**
+
+That is much more useful than memorizing “x-coordinate” and “y-coordinate” first.
+
+---
+
+# 28. Why can the range have fewer elements than the domain?
+
+The presentation gives:
+
+`S = {(6,2),(4,2),(2,2)}`
+
+Domain:
+
+`{2,4,6}`
+
+Range:
+
+`{2}`
+
+At first this might seem strange.
+
+Three inputs exist:
+
+`6`
+
+`4`
+
+`2`
+
+But all three produce:
+
+`2`
+
+That's completely legal for a function.
+
+The machine could be:
+
+> **"Whatever you give me, I output 2."**
+
+So three inputs can share one output.
+
+That's why:
+
+**domain size does not have to equal range size.**
+
+---
+
+# 29. Function representations
+
+The presentation now shows six different ways to describe the same basic idea.
+
+This is important.
+
+It isn't teaching six completely different concepts.
+
+It's teaching:
+
+> **One function can be communicated in several languages.**
+
+### Ordered pairs
+
+`{(1,2),(2,3),(3,4)}`
+
+### Table
+
+```text
+x | 1 | 2 | 3
+y | 2 | 3 | 4
+```
+
+### Arrow diagram
+
+```text
+1 → 2
+2 → 3
+3 → 4
+```
+
+### Graph
+
+Points on a coordinate plane.
+
+### Equation
+
+`y = x + 1`
+
+### Real-world situation
+
+> "A car travels 14 kilometers every hour."
+
+All of these can describe a relationship between input and output.
+
+That is a powerful idea.
+
+---
+
+# 30. The Vertical Line Test
+
+This one is easier if you think about the function rule.
+
+Imagine a graph.
+
+A vertical line represents:
+
+> **One particular x-value.**
+
+If that vertical line touches the graph twice, that means:
+
+> The same x has two different y values.
+
+But that's forbidden for a function.
+
+So:
+
+> **If a vertical line can hit the graph more than once, it isn't a function.**
+
+It's not an arbitrary test.
+
+It's simply the function rule turned into a picture:
+
+> **One input → one output.**
+
+---
+
+# 31. The presentation's real-life examples
+
+These are attempts to show that functions aren't just mathematical games.
+
+For example:
+
+> student → ID number
+
+The idea is:
+
+> Given a particular student, there should be one assigned ID number.
+
+Or:
+
+> pen → ink color
+
+Given one pen, it has one particular ink color.
+
+But here's an interesting point: these real-life examples depend on what exactly we're modeling.
+
+That is something I want you to notice.
+
+Mathematics isn't saying:
+
+> "Everything in reality is automatically a function."
+
+Instead, we're deciding:
+
+> **What is the input? What is the output? What rule are we studying?**
+
+That is the modeling part.
+
+---
+
+# 32. Domain restrictions
+
+Now we're getting closer to algebra.
+
+The presentation gives:
+
+`f(x) = 5 / (x + 2)`
+
+Ask:
+
+> Can I put any x into this machine?
+
+Try:
+
+`x = 1`
+
+No problem.
+
+Try:
+
+`x = 10`
+
+No problem.
+
+Try:
+
+`x = -2`
+
+Then:
+
+`x + 2 = 0`
+
+and we'd be trying to divide by zero.
+
+So `-2` isn't allowed.
+
+This is what a **restriction** means.
+
+Your mental translation:
+
+> **The machine cannot accept certain inputs because the rule would stop making sense.**
+
+That's an extremely important way to understand domain restrictions.
+
+---
+
+# 33. The final example: `2x - y = 5`
+
+The presentation solves this for the domain and range.
+
+Let's understand why.
+
+We have:
+
+`2x - y = 5`
+
+Solve for y:
+
+`y = 2x - 5`
+
+Now ask:
+
+> **Can x be any real number?**
+
+Yes.
+
+Put in:
+
+`0`
+
+`10`
+
+`-50`
+
+`3.14159`
+
+The rule can produce a y.
+
+So the domain is:
+
+> **All real numbers.**
+
+Now reverse the question.
+
+Can y be any real number?
+
+Take any y you want.
+
+We can rearrange:
+
+`2x = y + 5`
+
+so:
+
+`x = (y + 5)/2`
+
+Again, there is always a possible x.
+
+So the range is:
+
+> **All real numbers.**
+
+---
+
+# 34. The whole presentation in your language
+
+If I stripped away almost all of the academic vocabulary, the presentation would become something like this:
+
+> **We have groups of things.**
+>
+> A group is called a set.
+>
+> Things inside a group are its elements.
+>
+> One group can fit completely inside another group. That's a subset.
+>
+> Sometimes we care about whether two things are in a particular order. That's an ordered pair.
+>
+> We can create every possible pairing between two groups.
+>
+> We can also choose certain pairings to describe which things are connected. That's a relation.
+>
+> We can study the behavior of those connections.
+>
+> A particularly useful kind of connection is one where every input has exactly one output. That's a function.
+>
+> The allowed inputs are the domain.
+>
+> The outputs produced are the range.
+>
+> We can describe the same function using pairs, tables, arrows, graphs, equations, or real-world situations.
+>
+> And equations can act like machines: give them an input, follow the rule, and obtain an output.
+
+That is **the knowledge hiding underneath the presentation**.
+
+And notice something beautiful:
+
+### This is not actually a completely new subject for you.
+
+You have already been thinking in this style.
+
+When you program:
+
+```text
+input → process → result
+```
+
+you're already comfortable with the basic structure of a function.
+
+When you store a collection of things, you're already familiar with the basic idea behind a set.
+
+When you represent a position using:
+
+```text
+x, y
+```
+
+you're already working with the basic idea behind an ordered pair.
+
+When you create rules connecting objects, you're approaching relations.
+
+The mathematics is giving these ideas **precise names and symbols**.
+
+---
+
+# 35. But there are several errors in the transcription
+
+I also don't want you to accidentally learn mistakes from the presentation.
+
+For example, the slide says:
+
+> “A set of an integers”
+
+and later gives:
+
+`{ …-2, -1, 0, 1, 2, 3, 4, … }`
+
+That is clearly describing the **integers**, not the counting numbers.
+
+There are also places where the transcription appears to have symbols wrong. For example, the empty-set statement says:
+
+`A ⊂ A`
+
+where the surrounding explanation appears to require the subset relationship. And there are places where `<` and `∈` appear to have been confused.
+
+The function example:
+
+`T = {(-2, 0), (-1, 1), (0, 1), (-2, 2)}`
+
+is also **not a function**, because `-2` is paired with both `0` and `2`.
+
+So we should distinguish between:
+
+**What the presentation is trying to teach**
+
+and
+
+**What the transcription happens to say.**
+
+That's especially important for you because you're trying to build understanding rather than memorize the slides.
+
+---
+
+# 36. And I think we found your first major bridge to algebra
+
+There's a beautiful progression here:
+
+**Set**
+
+→ a group of things
+
+**Ordered pair**
+
+→ two things whose positions matter
+
+**Relation**
+
+→ selected connections between pairs
+
+**Function**
+
+→ a relation where each input gets exactly one output
+
+**Equation**
+
+→ a rule describing how an output is produced from an input
+
+**Domain**
+
+→ allowed inputs
+
+**Range**
+
+→ outputs produced
+
+That is a very natural road from **basic mathematical thinking into algebra**.
+
+And eventually, when your professor starts throwing things like `f(x)`, `g(x)`, domains, mappings, and equations at you, you won't have to see them as disconnected vocabulary.
+
+You'll be able to think:
+
+> **"Oh. This is a machine. What goes in? What comes out? What connections are allowed? What rule controls the transformation?"**
+
+That is the foundation.
+
+**You were right about your intuition.** The knowledge was already close to things you've thought about. The presentation was simply putting several layers of academic vocabulary between you and the ideas. Now we can start removing those layers one at a time.
+

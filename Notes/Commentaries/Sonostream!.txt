@@ -1,0 +1,100 @@
+I wanted to make a fighting game, but I did. Now, I am facing a problem. It is not a technical problem.
+On 2015 or so, my classmate introduced me to tekken 3. I believed that there is no other way for punches and whooshes to sound other than what I heard in tekken 3. Then, while exploring, I found street fighter x tekken, heard it, and realized that maybe, things are not what I think they are.
+I then found street fighter, heard more fighting sounds, and made a collection of sounds in my mind that I associate with fighting. Then, 2016, another classmate told me about dragon ball z.
+I was curious, and found a very long battle in dragon ball. I then learned much about dragon ball and believed that there is no other way for a powerful punch or energy attack to sound other than what I heard in dragon ball.
+Roughly 5 years later, I have heard so much sounds. Then, the matrix came along. The guns sounded better than any other guns, in my opinion. They know what they are doing.
+I then made the first and second prototypes of my fighting game. On the second version, the fighting sounded good. I extracted dragon ball and other sounds and editted them.
+Since the sounds are taken from existing sources and not created, they did not have the same charm. Now, I have reached the fourth prototype of the game, and it is becoming stable.
+A while ago, I decided to make a copy of the game where I would replace normal sounds with those found in dragon ball, naruto, one piece, and other places. I wanted to know how it will feel like to play the game with those sounds.
+While looking for sounds, I listened to energy blasts and realized just how much I came to believe that there was no other way for energy to sound like other than what I heard. If I am going to make a world that is truly mine, I need to change that belief.
+The problem is that whenever I get instructions on how to find the right sound, they fly past me like an energy blast does on a dodging target. The only thing that manages to stick with me are questions that make me think, and more importantly, questions that make me consider another perspective.
+There are a thousand ways for me, a sound designer, to say "Ah, a powerful attack!" to represent an energy ball designed by me, a game developer. How will I find a way that sticks and speaks? It feels like a big task with no right answers.
+Let me see. When listening to the energy attacks of dragon ball, the thoughts running through my mind are "Wow, so fast and easy! The explosion after this attack will surely result in a victory, or not, if my opponent is strong enough!" Every time I hear anything resembling energy, I would know that it is energy, but not the form or the purpose. I will just know "Oh, it explodes" or "Wait, it does something new!" What if I make an experiment testing if energy would sound good if they are different? I cannot explain in words what different means, but I can imagine what different is for them. I think I am allowed to make a very bad version of the game with very bad sounds. Something good may happen! It is a form of creativity with no walls. It is allowed to be itself, and when it is time to be formal and professional, maybe I will have learned something from the informal experiment? For some reason, the informal experiments are more fun! There was no "Oh, I need to make it sound like that, and those sound like these". There was only, "Wahahahaha! Let me see. If I am going to sing this power, it would sound like this."
+
+In dragon ball, every energy attack has a sharp ring on the start that makes it sound like you can press it repeatedly. Like a gun, but with your life force. Interestingly, energy is not a button. It is literally the force that makes the button move!
+And because of that, even though it sounds really, really good, I can't settle for the sharp ring and the standards of dragon ball. It will not tell me what I want to hear! I want to hear the difficulty of properly releasing the energy attack, the motion of the energy through the air, and finally, the amazing explosion!
+So, I need a beginning that sounds, not like a gun, but something being opened. Like a very large plastic bag with a lid that manages to pop it open. Then, for the motion, there are so many ways. I need to choose a particular sound for each form that energy can take.
+Energy blasts are easy projectiles with no specific destination, so they can go wherever they want. It is almost like water splashing. I should be able to make electricity behave like water going everywhere.
+Energy balls are more fun. Who would not want to hold it? Every child wants a ball, and every wielder of magic has an inner child who wants a ball too. I have not met anyone in my game who does not appreciate the eas of a ball.
+What if I use a basketball for that, and add an electric quality for it when moving? Oh! No one said that it has to sound like energy. I want it to sound like a ball first! Yay!
+For an energy wave, this will be interesting. I imagined a low hum that will come and go, like a magnetic pull that you feel until it moves forward to hit something else. That will definitely need a magnetic feeling, because a wave is bound to make everything move!
+What about an energy beam? Dragon ball used standard beam sounds, and they became so recognizeable I can't think of anything else to make energy beams sound like. They are compressed forms of energy, holding so much power in a very small form. It is almost like a stream of water that can cut through steel.
+Ah, I should just use a ringing sound that makes me feel like a laser and a stream of electricity are cooperating together. That one needs a sharp ring, because it happens when a water stream turns on.
+What about an energy barrier? Immediately, I wondered what air would sound like while making contact with power itself. I suppose it depends on the wielder. But I don't have enough confidence in my game's ability to assign unique sounds to every mage yet.
+So, for now, we will give energy barriers a specific chord. Normal hums are boring! Chords are more interesting, because they can be relaxing, scary, and exciting, all at the same time!
+I should be able to add electricity with the barrier to make it sound unique. But that is not enough! I should add water bubbles too, because electricity and a hum are normal, and I don't want energy barriers to sound normal.
+Wait a minute. What if I use an eternal piano? Yes, that does sound interesting! Oh, my bad version of the game is gonna have so much charm in it!
+I never knew that the solution to making good sound is sometimes, stop following the rules to discover the rules themselves. How amazing! Yes, I will definitely love playing the game with these.
+
+Next up, time stop! Back in my second prototype of the game, time stop evolved over time. It started passable, then became very good, then became bad, then became even worse.
+Now, on the fourth prototype, it is beautiful but bad! Beautiful because it has bells and something wonderful to hear, and bad because it is obvious that it is a sci-fi weapon and not a time stop! I need to fix it.
+In the dragon ball edition of my game, I just finished editting the time stop to make it sound amazing. I am also considering another sound for it, because why not?
+Dragon ball has a sound for time stopping and resuming. There was a 4-eyed character who can do that. There was another story called Jojo's Bizarre Adventure, where a vampire can stop the flow of time too.
+For dragon ball, time stopping has a laser, while time resuming has a pop. For Jojo, it has a clicky and unkind synthesizer, followed by a clock slowing down, and will end with the clock speeding up.
+They tell me about what happened, and Jojo did a better job at making me see the clock. But for my game, clocks are boring! It's a normal household item, and time is more than just a normal household item.
+Time is the flow of the world! It is the river that can remember history and understand the future. It is the water that flows along with everything in the world. Making it sound like a clock is simply not good enough!
+There was a particular sound I found while looking for the sound of time stopping. It is a transition sound that movies sometimes use. It is a base drop with a ringing on the top.
+It made me feel like something came in, and the ringing harmonized with the reverb left by the base drop. It made me feel like I can rest and simply not move, because time is still!
+Let me see. If an enemy character uses time stop, the player will not be able to move, but they will know what is happening during that moment. Do I want them to feel safe even though the world is dangerous? Yes!
+No one said that you can only feel your emotions. You can also feel the emotions of the enemy who is defeating you! Your fear at the sound of low health, their safety at the sound of time stop, and finally, your disappointment at the sound of defeat.
+How wonderful! But is safety the only thing I want to tell? What about the time stopping itself? I need to get the sound of a train screaching to a halt.
+But time is not metal! How can I possibly make time, a non-physical concept, sound like it is rubbing against something powerful and being stopped, when it has nothing to rub against but the universe itself?
+Oh! What if I add a ticking clock oscilator in the game engine? It will oscilate every single sound playing at that moment to give it a ticking quality! No, I am not yet confident enough to try that dangerous idea out.
+I could just add an ordinary clock ticking, but like I said, that is too normal! I could add bells, but that is also too normal. Let me imagine myself stopping time itself.
+Oh, the struggle! The noisy, resistent, seemingly impossible struggle. Perfect! I just need a sharp metallic ring that is capable of struggling.
+That is the first part of the sound when time stop begins. It will be followed by applause! Why? Because I imagined that the world has many pieces and I am stopping them.
+To communicate that, I imagined a lot of coins placed inside a wooden container. Grinding them together will make the sound of applause. But coins and wood does not sound universial enough for a time stopping spell!
+So, I have decided to include humans to represent the entire planet participating in the time stop! And it will end with... a door closing.
+Hah! Of course, it is not a door closing, but a door closing with no mechanical clicks. Perfect! And to make it feel safe, I will add that relaxing, beautiful part that I found in the transition.
+Struggle, stop, and relax. What a wonderful story! But then, what about time resuming?
+I remember myself holding a car wheel. Specifically, the ones from a pull back car. It wanted to move, move, move! But not yet.
+I should be able to find a hesitating piece of object trying to move! That should do nicely! But it must be large and stereo to convey that it is time that is struggling.
+Then, maybe, a door being open and a sharp water splash? Because you got forced into letting go of time, and it felt dizzying! Oh, that is another beautiful story!
+And suddenly, my generic time stopping has become a miniature chapter in a game! How amazing! How spectacular!
+
+Good news, I found my center of power! It is... Stories!
+Everything just makes sense when I tell stories. Programming problems starts becoming characters I can reason with. Sounds starts becoming like history needing a physical form that people can perceive. Gameplay stops becoming like a frustrating problem and starts becoming like a book!
+If story writing is my center of power, then why have I not used it more often! I could have used it to make music for my characters. I could have used it to fix game bugs. I could have used it to make the most creative sound imagineable!
+But no, no, no. The problem has to fill my mind first and prevent me from seeing the beautiful simplicity of stories! But now that I have grasped my center of power, it shall escape no more! It shall forever stay with me, becoming my assistant in the confusing world of sound!
+Oh, look, my story voice woke up again! How amazing! It is happy that it is free after such a long time of sleep.
+Now then, I believe I have seen everything, but what else did I not see? I have learned the sound of resurrection, chaos, fire, ice...
+Oh! What about space? More importantly, I have a spatial blade in my game that is supposed to slice everything physical. What does it sound like?
+I imagined cutting a paper with scissors. Can I just use paper? But how will I communicate the unavoidable nature of space? Paper is not good enough for that.
+A spatial blade is something you wave and make fly. It will disturb space, so I need water ripples. Don't blame me, blaim water for being easy, simple, everywhere, and beautiful!
+Oh wow, my voice is becoming more free and losing a lot of tention! But let's move forward. Space being disturb being represented by water is not enough. Space is absolute and everywhere!
+Metal being disturbed should do. I need to infuse metal with the qualities of water. I feel like I'm going to need a sound quality infusion software if I'm going to keep doing this! Hohohoho!
+But metal is not good enough. I want wood, and fire, and electricity. No, that is too much. Metal should be fine here!
+I can't believe I'm making songs for stories! Yes, songs! Since I am also a music composure, this feels like a song to me! A song with no rhythm.
+Looks like my center of power is not just a simple center of power, but a power ground! Standing on it will make me very, very, very, very strong!
+
+A space blade is a fast, scary, ultimate power! Once it starts flying, you will know that...
+You will know that...
+Wait, which is left and which is right? You do not know. Just like how you do not know up and down from back to front. You do not know what happened, because what happened?
+How will this sound like? What if space is not just the world of physical matter, but something that your mind understands, and to cut the space is to cut your mind's understanding of it? Oh, that will be so wonderful! Imagine if an opponent can resist spatial blades but lose the ability to walk properly.
+Or maybe, the spatial blade will just introduce a confusing feeling that everything is not where they should be. This calls for a moving table! Or a moving box. Something that moves so suddenly that you have no time to process it!
+Perfect! The sound of bones, flesh, and objects being sliced will be accompanied by a displacement of air, with the characteristic ring of space! What is the ring of space? I do not know yet, but it would be exciting to find out!
+Wait. I imagine space as a colorful band of paper. I do not know why, but when I close my eyes, space itself seems to be like paper everywhere! On the air in front of me, on my side, on my back.
+And since it is just paper, we can crease it! We can cut it! We can fold it to make a portal!
+Oh, portal. Should I just pick paper flips and make it sound very deep while adding the sound of opening doors? If space is going to keep being a paper to me, I might as well use paper, and I have a lot of papers in my collection!
+But I also need a bell that space will use as a representative of its existence. How beautiful! How amazing!
+What if I can write stories in space just like how I write stories in paper? What a funny question! Should it make a story-shaped cut that will make everything behave differently? Will space mages use spatial writings to ask for help? Oh, the possibilities.
+That is a future problem though! It is just so fun to imagine all of these and so much more. For a moment, making game sounds feel like something I would rather do later before the wave of inspiration can pass me by!
+
+One more idea! A darkness dragon! I remember that there is a dark dragon in a story called fairy tail. There is also another dark dragon in a spider story.
+I found a transition sound that I amplified so much before adding a limiter to it, then pitching it down. It sounds like a dark dragon breath! I can't stop thinking about it ever since I made it, and I want to add dragon breath in my game already so I can check how it sounds like!
+Too bad I have not made a music for the summoner of the dark dragon. Every character in my game needs music. That is why adding them is not as simple as adding new features!
+Or, what if I just make a placeholder music for every new character? No one has to be predetermined! Predeterminism is annoying when it comes to solving future problems.
+Oh, is predeterminism a new word? What if I use it as a name for probability manipulation? That makes it sound like a religeon, and the idea of it is so... New!
+Ooops! We found a new topic to jump over! Future sight! I once had a dream where future sight sounds like you are being punched by the revelation of the future, followed by a gust of wind coming from the future.
+How beautiful! The dream itself has answered a very important question. When I decide to simulate future probability one day, I know its name and I know its sound! Wuhuw!
+Oh, another topic! What does full moon sound like? In alchemy, silver represents the moon. I want it to sound like the coming of something red, understood, and red.
+The red knows that it wants blood, and the understood is the fact that everyone knows how it feels like to have a survival nature. The nature itself needs sustenance, and the red is no exception. The full moon must announce the existence of red!
+What if I learn the light frequency of red and turn it into sound? Wait, the value of red in the rgb system is 255. I should try a sound that is 255 hz! Hohohohoho!
+No one says that red has to be anything meaningful. I can just build on that sound, and no one would know where it even came from! How interesting!
+
+Ah, my mind is starting to settle. Perfect! This means that story time is over and sound time has arrived! Yahoo!
+I think I need 3 versions of the game. The still present edition, the dragon ball edition, and the exploring one edition. Wuhuw!
+In the exploring one edition, I can stop being reasonable! I can embrace my generative, sad, angry, confused, and philosophical sides, all at once! It can be a mass of sounds trying to know what they are, and to do that, they have to playfirst!
+The still present edition is the bad, bad, bad, bad version that only has seeds of goodness in it. It is the ground for forging, where sounds from the exploring one edition can slowly move in, after a lot of processing and consideration.
+The dragon ball edition is the blaiming world! It is the world that made me believe that something must sound a certain way. I would keep it just because!
+

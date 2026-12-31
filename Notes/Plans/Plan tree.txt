@@ -1,0 +1,15 @@
+It's brainstorming time! How do I program smart enemies?
+Decision trees must scale with world size to handle every outcome.
+Neural networks can be trained, but making one is difficult.
+So why not choose decision trees that follow certain principles? That is what I chose.
+Here are my principles.
+1 oppose negative force placed on you and allies.
+2 oppose positive forces on enemies.
+3 choose the least difficult option for doing so.
+Those are very basic plans, and the characters can have preference levels for following those plans. Lazy ones pick easy, brave ones pick the difficult, and smart ones always think first.
+How can smart ones think without a neural network? Easy. Make a small universe in every mind.
+To avoid filling the system with work, thinking speed should not be fast or done often. Thinking speed also depends on intelligence level.
+By having a desired goal and interacting with the small universe, characters can formulate a plan and follow them until the goal is achieved! Muwwahahahah!
+Adaptable characters will rely more on the real world to make very solid plans. Mind-reading characters can use this power to start a plan war!
+Isn't that amazing? No need to be tired of making neural networks when you can coach the people and give them easy rules!
+

@@ -1,0 +1,221 @@
+Skills and evolutions.
+Aside from the forms and applications of power, each form of magic also has their own skills and evolutions.
+
+Force magic. The ability to control various forces of the world. Most common power.
+Has 3 skills.
+1. Energy control. The ability to control energy.
+2. Energy convertion. The ability to convert one form of energy to another.
+3. Energy reading. The ability to understand various types of energies.
+
+Spirit magic. The ability to manifest the powers of one's soul. This power can usually be learned.
+Has 7 skills.
+Telekinesis. The ability to move things with the mind.
+Symbol magic. The ability to create symbols with supernatural effects.
+Spell casting. The ability to use written words and enchanted items to create supernatural effects.
+Telepathy. The ability to communicate over long distances.
+Alchemy. The abilityt to mix plants and substances with spiritual forces, creating supernatural effects.
+Astral projection. The ability to leave the body and travel through astral realms.
+Prayer. The ultimate level of faith and hope, the ability to accept that there is an all-powerful, all-knowing, and all-present God who loves all beings. Most uncommon power.
+
+Spatial magic. The ability to have power over space.
+Has 5 skills.
+1. Teleportation. The ability to move from one location to another, without occupying the space in between.
+2. Space perception. The ability to sense distortions in space, allowing the user to track teleportations and discover spatial effects.
+3. Spatial blade. The ability to separate 2 parts of space, slicing everything in range.
+4. Portal creation. The ability to connect 2 points of space together.
+5. Spatial wall. The ability to create a wall that can block anything.
+
+Next level of spatial magic.
+Dimensional magic. The ability to control distances.
+Has 3 skills.
+1. Size control. The ability to control the size of an environment, object or creature.
+2. Storage. The ability to increase the spatial capacity of an item or area. For example, a water bottle may appear small outside, but it may be able to contain an entire city.
+3. Pocket dimension. The ability to generate, perceive, or access other dimensions.
+
+Next level of dimensional magic.
+World magic. The power to travel through realms.
+Has 2 skills.
+1. World perception. The ability to perceive other realms.
+2. World travel. The ability to access other realms.
+
+Water magic. The ability to control water.
+Has 1 skill.
+Water purification. The ability to separate water from other substances.
+
+Next level of water magic, higher branch.
+Rain magic. The ability to create rain within a specific area.
+Has 1 skill.
+Wind purification. The ability to purify the wind.
+
+Next level of water magic, lower branch.
+Spring magic. The ability to create springs within a specific area.
+Has 1 skill.
+Earth purification. The ability to purify the earth.
+
+Next level of rain magic.
+Cloud magic. The ability to control clouds, create rain, and summon aquatic creatures that lives in the clouds.
+Has 1 skill.
+Water empathy. The ability to understand aquatic creatures.
+
+Next level of spring magic.
+Sea magic. The ability to create floods, control tieds, and summon aquatic creatures that lives in the ocean.
+Has 1 skill.
+Water empathy. The ability to understand aquatic creatures.
+
+Wind magic. The ability to control the wind.
+Has 1 skill.
+Choke. The ability to remove the air from a target. This can also be applied to objects or areas.
+
+Next level of wind magic.
+Storm magic. The ability to control wind at a very large scale.
+
+Next level of storm magic.
+Sky magic. The ability to control wind at both small and large scales, as well as summon birds and other creatures of the air.
+
+Ground magic. The ability to control the earth. Has many lesser forms, each with their own evolutions.
+
+Lesser form of ground magic.
+Metal magic. The ability to control metals.
+Has 1 branch.
+Gold magic. The ability to control gold.
+Has 2 skills.
+1. Value perception. The ability to perceive the true price of anything.
+2. Time magic. The ability to control time.
+
+Lesser form of ground magic.
+Sand magic. The ability to control sand and dust.
+Has 3 skills.
+1. Dream magic. The ability to perceive, interact with, and control the dreams of others.
+2. Sleep magic. The ability to induce or negate sleep.
+3. Memory magic. The ability to perceive, alter, transfer, or suppress memories. Memories cannot be erased, only be suppressed or transfered.
+
+Lesser form of ground magic.
+Plant magic. The ability to control plants, flowers and leaves.
+Has 3 skills.
+1. Plant perception. The ability to perceive plants and immediately understand how they work.
+2. Plant-based power. The ability to utilize the characteristics of a specific plant. For example, healing plant can heal, while toxic plant can poison.
+3. Plant memory. The ability to extract the memories of a plant. For example, the user can see the trials, owners, and life cycle of a plant.
+
+Next level of plant magic.
+Nature magic. The ability to control plants, flowers, leaves, trees, seeds, fruits and vegetables, and to summon animals that walk on the earth.
+
+Lesser form of ground magic.
+Stone magic. The ability to control stones.
+Has 1 skill.
+Energy storage. The ability to use stones as containers for magical energies.
+
+Next level of stone magic.
+Rock magic. The ability to control rocks.
+Has 1 skill.
+Golem creation. The ability to create creatures out of earth.
+
+Lesser form of ground magic.
+Glass magic. The ability to control glass.
+Has 1 skill.
+Light channeling. Glass can be manipulated to amplify or reduce light.
+
+Next level of glass magic.
+Mirror magic. The ability to control mirrors.
+Has 2 skills.
+Reflection. Reverse the flow of matter and forces that hits the mirror.
+Mirror world. Turn the mirror's reflection into a world that the user can interact with.
+
+Next level of mirror magic.
+Crystal magic. The ability to control crystals.
+Has 3 skills.
+Divination. The ability to see the future.
+Remote viewing. The ability to see from far distances.
+Projection. The ability to display memories, past events, or other images.
+
+Heat magic. The ability to control heat.
+Has 2 skills.
+Love amplification. The ability to awaken or strengthen love.
+Acceleration. The ability to increae the speed of matter.
+
+Next level of heat magic.
+Fire magic. The ability to control fire.
+Has 2 skills.
+Passion amplification. The ability to awaken or strengthen motivation.
+Combustion. The ability to explode a target.
+
+Next level of fire magic.
+Flame magic. The ability to control a more powerful version of fire.
+Has 2 skills.
+Fire burning. The ability to burn even fire.
+Spirit burning. The ability to harm spirits.
+
+Snow magic. The ability to control snow.
+Has 2 skills.
+Inner child amplification. The ability to amplify the inner child of a target.
+Deceleration. The ability to slow down matter.
+
+Next level of snow magic.
+Ice magic. The ability to control ice.
+Has 2 skills.
+Emotion freezing. The ability to freeze emotions and make the heart feel numb.
+Preservation. The ability to stop matter from decaying.
+
+Next level of ice magic.
+Frost magic. The ability to control a more powerful version of ice.
+Has 2 skills.
+Eraser. The ability to erase an existence by freezing it and shattering it.
+Reserection. The ability to bring back the dead.
+
+Light magic. The ability to control light.
+Has 3 skills.
+Greater healing. The ability to heal conditions that cannot be healed by plant magic.
+Destiny vision. The ability to see not just the destiny, but also the victories of a target.
+Fortune. Increase the target's luck.
+
+Next level of light magic.
+Spectral magic. The ability to channel the goodness of a soul into a more powerful version of light.
+Has 2 skills.
+Evil perception. The ability to perceive anything evil.
+Wisdom. The ability to gain a better understanding of the world.
+
+Next level of spectral magic.
+Unity magic. The ultimate form of light and wisdom, the ability to accept that all existences are one.
+Has 2 skills.
+Evil destruction. The ability to destroy anything evil.
+Charity. The ability to spread light and hope wherever the user goes.
+
+Shadow magic. The ability to control not just physical shadows, but shadows of souls and auras.
+Has 3 skills.
+Decay. The ability to accelerate the aging progress of a target.
+Fear vision. The ability to perceive not just the fears, but also the failures of a target.
+Curse. Increase the likelihood of harmful events around the target.
+
+Next level of shadow magic.
+Dark magic. The ability to control the absence of light and matter.
+Has 2 skills.
+Good perception. The ability to find good things.
+Subjective reality. The ability to warp the perception of one's targets.
+
+Next level of dark magic.
+Pride magic. The ultimate level of darkness and desire, the ability to accept that one is the master of all things.
+Has 2 skills.
+Good destruction. The ability to destroy anything good.
+Greed. The ability to steal powers and possessions.
+
+Lightning magic. The ability to control lightning, magnetic fields, and charged particles.
+
+Next level of lightning magic, higher branch.
+Data magic. The ability to control electronic devices and their data.
+Has 1 skill.
+Computer empathy. The ability to understand any programming languages and binary data structures.
+
+Next level of data magic.
+Field magic. The ability to understand and control the mechanisms such as brains and nervous systems of any living thing.
+
+Next level of lightning magic, lower branch.
+Radio magic. The ability to control radiation.
+Has 2 skills.
+Radio tuning. The ability to send and receive signals from radio stations, television stations, internet, phone services, and other signal-based communications.
+Radioactive perception. The ability to detect radiactive materials or environments.
+
+Next level of radio magic.
+Balance magic. The ultimate form of lightning and duality, the ability to accept that most things has opposites.
+Has 2 skills.
+Balance perception. The ability to perceive balance and imbalances.
+Balance restoration. The ability to influence forces, causing balance to be restored.
+

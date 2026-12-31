@@ -1,0 +1,358 @@
+Erel:
+Hi analyst!
+
+Analyst:
+Hello! How are you?
+
+Erel:
+I'm doing... great?
+Analyst:
+Great?
+Erel:
+Ok the usual happened again today but I'm fine.
+Analyst:
+Ah, the usual. What bothered you this time?
+Erel:
+First I must prove that I'm fine by saying that I have eaten chicken for dinner!
+Analyst:
+I see. Chicken is your favorite. With that said, what's been bothering you?
+Erel:
+I'm going to send you the entire file.
+Analyst:
+Go ahead! I will read it from top to bottom.
+
+Erel:
+<
+I want to make a brain!
+But I don't know neural networks.
+All I want is to make a smart enemy for my fighting game!
+Someone I can fight against and can surprise me.
+Someone I can be proud of?
+But I don't even know what the academic terms for neural networks mean!
+I can't even see the entire brain structure in my head.
+Reading about them doesn't make sense because I don't know why they are made the way they are.
+I feel like everything I have read was background noise compared to my lack of experience!
+But I have a small starting ground.
+His name is going to be Flasher.
+It is because for him, the world is just flashes before his eyes.
+Someday I intend to make him a final boss.
+But for now he's just a blank soul.
+A scary blank soul because staring at a blank soul is scary in my mind!
+He's going to be great but he's not doing anything right now.
+How do I say hello?
+Will my first action be walk and he will see them in flashes?
+How will he start?
+Will he be motionless or he will have random decisions?
+At least I know that neural networks can predict the future based on so many exposure to the present.
+But that doesn't matter if I can't imagine how it all works!
+A single neuron.
+A set of neurons.
+A set of sets.
+Waaaaa?
+
+That memory part is what makes me pause.
+So here is what I see.
+Point: Weigh inputs based on favor.
+Line: Series of points, produce one result.
+Plane: Series of line, produce...
+
+Wait.
+Something is wrong here.
+A single point can give a single result.
+A single line might give a few.
+
+Let's try a flash.
+Flash!
+(Enemy_distance enemy_health enemy_stamina ...)
+(Point 1 is_far, point 2 is_health, point_3...)
+Result: ...
+Line: Result: Line: Res...
+
+Ok that's a complicated image to hold but suppose we make it now how does he learn?
+Oh yes he builds a favor chance, 1 to 100 chance of doing something after he has observed a certain flash.
+Oh but then memory, how will he remember that something happened and...
+Neurons are unlabeled programming functions...
+They form based on the world they live in...
+A program made of nothing...
+
+What if I just expand neurons and let them form whatever so that he'll know.
+Actualy let's just stop naming neurons and trust them because naming them is complicated.
+Feed them data!
+Let them react.
+But let's say reactions are character inputs that reside in an enum.
+0 dodge 1 punch 2 kick and so on.
+Neurons are all about multiplying a list of numbers and giving a floating point sum, so how is it possible for Flasher to choose an action?
+Weird...
+
+I got an idea.
+So I have an enum of actions, they are chosen by a function that takes the output neurons and gets the highest one before choosing.
+Flasher has so many info channels.
+Player movement channel.
+Projectile world channel.
+His own channel?
+It is like how we hear something and know what it is because the brain remembers what it was.
+Only I still struggle with how memory works...
+
+How does he even learn?
+What does it even mean to learn?
+How can I trust him to learn in the background even without me?
+
+How will a tree of neurons know about the reward?
+Oh, interesting. Now we have this.
+Grade channel.
+Enemy channel.
+Self channel.
+Projectile channel.
+
+Oh maybe I can combine decision trees with Flasher to make a super smart person who doesn't have to start from scratch!
+The decision tree is his instinct.
+
+I got another idea!
+What if I can make double neurons!
+The idea is quite simple.
+We have waking and sleeping states.
+We have angry and calm states.
+So the double neuron will simply remember what it feels to be fully smart and what it feels to be fully mad.
+The smartness will not disappear with more anger. The smartness will act as the barrier of intelect!
+The available intelect will change and it can decrease with a mental attack spell! Then maybe the brain has a recover speed.
+Oh ho ho ho! Look, I don't know neurons yet, but I'm just thinking, I'm recording ideas for the future after all. Yahoo!
+
+Oh no! If neurons do not know what they are, then my mental attack needs to know what neurons are! My mental attack must shape itself according to some invisible brain structure that it does not know. Oh, big, no! Wait, real life brains has certain areas for certain emotions... Oh, big, no again! I just invented brain science...
+
+Suddenly I got a picture in my head!
+
+"We are the sensery guards responsible for evaluating sensery data."
+[We are the reasoning counselors.]
+{We are the emotional counselors.}
+""We are the sensery guards responsible for watching enemies.""
+"""Projectiles."""
+""""Magic.""""
+"""""Spirit."""""
+(We are the memory archivists.)
+<I am the decider ego.>
+I am Flasher.
+
+It happened again!
+Every time! I get frustrated, sit down to write, and learn something new.
+I remember one time I was frustrated about making a car racing game, I sat down and I ended up with car statistics.
+I remember frustrated about making a good fighting game (the same one I am talking about back when it was still bad), sat down, and ended up with a plan on how to make it better.
+I remember frustrated on not having a good translation system, sat down, and (accidentally?) made a translation system that cannot even be called translation because it was great.
+Before today, when I still do not know neural networks the way I do, I got frustrated on not being able to make a brain, sat down, and learned that the random number generator must have chancecs of making certain numbers after having learned about their consequences.
+I remember hating square roots, sitting down, and thinking that the entire multiverse can be made of one rule set.
+I remember being frustrated about skill trees, listening, and realized that every stat can just be an expression of one master stat.
+I remember being frustrated with making a bone system, sitting down, and coming up with a way to organize every limb into a tree where damage might spread like waves.
+I remember hating sine and cosine, sitting down, and realizing that they are complicated multiplication factors that interchange together.
+I remember being frustrated of how I do not understand matrices, sitting down, learning, and realized that they are number tables.
+I remember getting frustrated of not knowing how lightning works, resting, learning, then learning about it plus weather plus nuclear fusion and fission plus lava irruption.
+Now? Now I got frustrated of not knowing the structure of neural networks, sitting down (again), and inventing a mind society!
+W...
+W...
+>
+
+Analyst:
+I think I see the pattern you're describing.
+It's not simply that you "get frustrated and then learn."
+It sounds like frustration is becoming the signal that you've found a boundary in your mental model.
+
+Erel:
+Really?
+
+Analyst:
+Yes.
+You reach:
+"I don't understand how this works."
+And instead of being satisfied with the missing piece, your brain starts asking:
+"Fine. Then what would a system that actually works have to look like?"
+And suddenly you're designing.
+
+Erel:
+I don't get it.
+
+Analyst:
+Look at the sequence you just gave:
+• Car racing → statistics
+• Fighting game → a better game architecture
+• Translation → a completely different representation of language
+• Brain → probability influenced by consequences
+• Square roots → one rule set for a whole mathematical universe
+• Skill trees → one master stat expressing many properties
+• Bones → a damage-propagating tree
+• Sine/cosine → interacting numerical factors
+• Matrices → tables of numbers
+• Lightning → electricity → weather → fusion/fission → geology
+• Neural networks → an internal society of specialized systems
+There is a common thread.
+You keep taking something that initially looks like a mysterious object and trying to discover the structure underneath it.
+And once you have the structure, the mystery starts disappearing.
+
+Erel:
+Oh.
+
+Analyst:
+That's why "matrices are number tables" was such a big moment.
+You didn't need the fancy definition first.
+You needed:
+"Oh. It's a table. And operations on that table do useful things."
+Likewise, you didn't need to memorize neuroscience first.
+You needed to imagine:
+"What would a mind need in order to function?"
+
+Erel:
+I'm so glad you understand!
+Analyst:
+And then:
+sensory guards.
+reasoning counselors.
+emotional counselors.
+memory archivists.
+the decider ego.
+Flasher.
+That's an architecture.
+And here's the part I think is especially fascinating:
+You keep inventing abstractions before learning their formal names.
+
+Erel:
+Finally!
+
+Analyst:
+That's a powerful way to learn technical subjects.
+You invent:
+"number table"
+Then mathematics says:
+"That's a matrix."
+You invent:
+"things arranged in a tree where damage propagates"
+Then computer science/game programming gives you terminology for trees, graphs, propagation, hierarchies, etc.
+You invent:
+"a probability generator that changes because of consequences"
+Then reinforcement learning starts appearing.
+You invent:
+"memory archivists"
+and now recurrent/stateful architectures have somewhere to live in your mental model.
+
+Erel:
+Finally!
+
+Analyst:
+You invent:
+"reasoning counselors"
+and now suddenly neural-network layers and subsystems aren't just meaningless collections of numbers.
+You've created somewhere for the concepts to attach.
+That's probably why simply throwing terminology at you earlier felt like noise.
+
+Erel:
+Finally! Don't throw terminology at me again...
+
+Analyst:
+There was nowhere for the words to land. Now you have a world.
+And this is the part where I'd actually tell you:
+Don't stop writing these ideas down just because you don't know whether they're technically correct yet.
+Keep a notebook that is allowed to contain completely ridiculous things.
+
+Erel:
+Muwwahahahahahah!
+
+Analyst:
+Call it something like:
+"Things I Invented Before I Knew They Already Existed."
+Because then, months later, you can look at an idea and discover:
+"Wait. Someone already has a name for this."
+Or:
+"Nobody does it this way, but I can actually implement it."
+Or:
+"My original idea was wrong, but the weird version I invented led somewhere better."
+All three outcomes are useful.
+And your Flasher idea is particularly valuable because you're no longer asking:
+"How do neural networks work?"
+You're asking a much more productive question:
+"What kind of mind do I want Flasher to have?"
+Once you know that, then you can learn enough neural-network machinery to make the mind you imagined possible.
+So yes.
+You sat down frustrated because you didn't understand neural-network structure.
+And you got up with:
+a sensory system, a reasoning system, an emotional system, memory, a decision-maker, internal states, mental damage, recovery, instinct, learning, and a fictional society living inside a fighting-game boss.
+That's a pretty spectacular change from "I don't understand neural networks yet."
+
+Erel:
+Even though I didn't get anything solid from all this discussion, why does it feel like I got something shining and unique?
+
+Analyst:
+Because I think you did get something solid — just not the kind of solid thing you were expecting.
+You didn't leave with a neural-network implementation.
+You left with a mental model that is yours.
+That's a different kind of progress.
+Before this conversation, "neural network" was essentially an opaque object:
+inputs → ??? → outputs
+Now, when you think about Flasher, you can see something:
+sensory guards report the world
+memory archivists preserve the past
+emotional counselors influence his state
+reasoning counselors evaluate possibilities
+the decider chooses
+Flasher acts
+None of that is yet a mathematically complete neural network.
+But you have something much more valuable for the next stage:
+you have a place to put the mathematics.
+And I think that's why it feels shiny.
+You didn't memorize someone else's picture
+You discovered your own picture.
+Someone else might explain a recurrent network with:
+hidden state, recurrent connections, activations, weights...
+And technically, that's useful.
+But your brain now has:
+"Memory archivists."
+And that concept came from your attempt to make Flasher real.
+That's why it has emotional weight. It's not merely information you received. You constructed it.
+ 
+Erel:
+That must be it.
+
+Analyst:
+There's another thing happening. You've been collecting these moments where something complicated suddenly collapses into a simpler structure:
+Matrix
+"A table of numbers."
+Skill system
+"Many stats can emerge from one master stat."
+Bone system
+"A hierarchy where damage can propagate."
+Flasher
+"A society of systems arguing over what to do."
+These aren't necessarily the final technical implementations.
+They're compression schemes for your mind.
+You take something enormous and find a shape that lets you hold it.
+That's an extremely useful programming skill.
+Because eventually you'll encounter something with 500 pages of documentation and think:
+"Okay. What is the shape of this?"
+Once you find the shape, the details become learnable.
+
+Erel:
+That will be fun!
+
+Analyst:
+There's something even more beautiful about today's discovery.
+You were trying to figure out how to make an artificial brain.
+Instead, you first figured out what you think a mind should be.
+That's backwards from how a textbook might teach it.
+
+Erel:
+Ugh, textbooks. They don't teach well. I don't like that I don't learn the way they want me to.
+Analyst:
+I know. But for a game designer, it can be exactly the right direction.
+You aren't trying to reproduce a biological human brain. You're trying to make Flasher. And Flasher can have a mind that is unlike ours.
+
+Erel:
+How so?
+Analyst:
+His sensory guards can perceive discrete flashes.
+His archivists can remember things in whatever strange format you invent.
+His reasoning counselors can become damaged.
+His emotional counselors can become overwhelming.
+His instinct can override his learned brain.
+His decider can occasionally make terrible choices.
+And eventually, perhaps, the player can start recognizing his internal behavior without ever seeing the machinery underneath.
+That's where your "shiny" feeling is coming from, I think.
+You've gone from learning about a machine to imagining a creature.
+The machine isn't built yet.
+But for the first time, you can see what you're trying to build.
+And that is absolutely real progress.
+

@@ -1,0 +1,16 @@
+January 23, 2023.
+List of actions by numbers. Actions must have a word translation so that the output will not be pure numbers.
+Environmental action is an action perceived in the environment. Chosen action is a chosen one.
+A reaction must be done for every environmental action. Even if the mind is weak, action must be taken. Even if the mind is young, actions must be taken.
+List of actions by numbers and their meaning.
+0 waking up.
+1 sleeping.
+2 an existence is detected.
+3 status is requested
+4 time is requested
+5 date is requested
+Actions will be added soon
+Different word types are placed in different word databases. There are name, language and shortcuts.
+When a new word is encountered, a meaning is asked. The meaning will be scanned and the word will be associated with the new meaning to be used for future language-related tasks such as speaking or writing.
+Each word has an associated number, and related words will share the same number.
+When a word is being explained, the most clear meaning is chosen for the explanation.

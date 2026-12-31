@@ -1,0 +1,30 @@
+April 21, 2026.
+Today, I am thinking about how the battle system of my dream game should work.
+I already finished the basic punching system. The health bar can decrease, the enemy can fall, and the characters can block attacks.
+I also added a sword, and the ability for bleeding damage to take effect. Sounds can now change depending on the power of attacks.
+They are good features, but far from my vision. I must figure out what else to add.
+
+After some thinking, I came up with 5 performance buttons. They will change the behavior of the character when used.
+First is the explore button. After pressing, the character will be able to walk, turn around, and change their posture.
+Second is the item button. After pressing, the character will examine the items they are carrying. This button is a future button and will not be added until the game is ready.
+Third is the battle button. After pressing, the controls for walking, turning, and changing posture will become attacking and defensive controls.
+Fourth is the combo button. After pressing, the player will be able to press multiple buttons to make an action combo. After the previous action is done, the next action will follow.
+Last is the magic button. After pressing, the controls for walking, turning, and changing posture will become spell casting controls.
+Finally! That took more than 30 minutes to complete! It is time to figure out more battle stats.
+
+Attack and spell powers has a multiplier, and it is called flow. This increases the longer a character is fighting.
+A character that has reached their full flow is at their best. Characters with high levels does not need to reach their full flow to win against weaker opponents.
+In the future, there will be an ability to decrease the flow of an opponent.
+Critical hit chance is calculated using skill, courage, and luck. Luck reduces flow.
+Actions and spells has cooldowns. Each action has a stamina cost, and each spell has a mental cost.
+Every attack and spell has a skill level. The higher the skill level, the lower the cost and cooldown will be.
+Equipments can provide or take away skills. The opponent can be tricked into using an equipment, affecting their skills.
+In the future, there will be a special ability that allows a character to copy the skills of their opponent. Since the skills are copied, they will have lower skill levels than the original, making them harder to use.
+2 characters sharing the same attack or spell may have different skill levels for those attacks and spells.
+Courage is a stat. It will increase critical hit chance and defend a character from fear.
+Characters with high levels passively send fear to their opponents. In the future, there will be an ability to send fear using a glare or a spell.
+Characters mayreact differently after reaching low health depending on their courage. Some may increase courage, others may increase fear.
+
+That is it for now. The project is small, and the vision is big. To make it successful, I must be gentle and never rush.
+Work on the floor first, then on the walls, then on the ceiling. Once all of them are finished, I will work on the second floor.
+Reminder. Do not aim for realism. Aim for fun!

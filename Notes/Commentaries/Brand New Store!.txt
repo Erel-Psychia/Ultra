@@ -1,0 +1,20 @@
+November 14, 2026.
+Erel.
+
+My mind is feeling full tonight, so I need to write down my thoughts.
+Earlier today, I opened a game I was working on. It is called Number Cubes.
+It is the simplest game I have in my projects folder. I am planning to have it released so that my players could entertain themselves while I work on college finals.
+The game was last updated 5 months ago. During that time, I updated my shared game library to add language translation for all games.
+While updating Number Cubes a few days ago and helping it catch up with the shared game library, I found repetitive code, code that was too long, and several variable sets that do the same thing.
+For example, cube size, cube size increase count, cube size record, cube size record increase count, and so on. There are 12 total variables, with 6 of them acting as a pair for the other 6.
+I converted them into a stats object, making different stats share properties and behaviors. After that, I just need to fix some bugs and patch a few holes in the game.
+One of the bugs that I have to fix is the ability to accidentally refund points. Once again, I found multiple variables and code pieces scattered around responsible for upgrade management. I want to not only fix the point spending bug, but also make upgrade management easier.
+So, I made a product record object, made it too good, and realized that I can make it useable for all my games that use a store. So, I added the store to my shared game library.
+Right now, a product record can know the starting price and value of a product, the value factor for every purchase, and a Set of pricing rules. The product record does not know those pricing rules, so you will have to specify them.
+For example, you will start with a table size of 50. 50 is the starting value of table size, 10 is the value factor, and the starting price is table size divided by 5, according to the pricing rule.
+The first purchase requires 10 points, the next requires 12, then 14, 16, and so on. For every purchase, table size will become 60, 70, 80, 90, and so on.
+You can purchase In bulks, and the store will handle it automatically. For example, when the table size is 200, purchasing 5 upgrades will require 220 points.
+Since the store system does not know the pricing rules and even the other product values, many stores can have different product configurations. For example, playing time limit is 3 minutes, every purchase increases it by 1, and the pricing rule is playing time limit times 20.
+The first purchase is worth 60 points, the next is worth 80, then 100, 120 and so on. When playing time limit is 20 minutes, purchasing 7 upgrades will require more than 2800 points.
+This way, the store system will be able to prevent spending too much on one product. The flexibility of the pricing rules can even allow discounts. So, I finished working on the store system and will fix the remaining problems tomorrow.
+Tonight, I am very happy. I wonder why not too many developers have thought of this system. I am just glad that my games can rely on a stable store to keep their economy balanced.

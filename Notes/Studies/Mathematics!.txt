@@ -1,0 +1,147 @@
+My journey to mastering mathematics.
+
+What are numbers and symbols?
+A number is the measure of a countable thing.
+A symbol is a picture with a meaning.
+Mathematics exists to find unknown numbers by using known numbers and symbols that will eventually lead to discovering the unknown numbers.
+
+What is Counting?
+It is a skill that allows us to keep track of the measurement of a thing.
+When the thing becomes greater, the count increases. When the thing becomes lesser, the count decreases.
+We are taught this skill at an early age and it became a skill that is effortless to use.
+
+Comparing.
+It is the skill to find something that exists in two things.
+Comparing is used in mathematics to say that a number and an equation can result in the same thing.
+In paper, comparing is presented by the symbol =.
+
+Addition.
+Combine numbers called addends to get a result called the sum.
+When written in paper, the symbol used is +.
+1 + 2 = 3. 4 + 5 = 9. 6 + 7 = 13.
+
+Subtraction.
+When the first number called Minuend is reduced by the second number called Subtrahend, the resulting number is called the Difference.
+7 - 5 = 2. 6 - 3 = 3. 5 - 1 = 4.
+
+Multiplication.
+When the first number is repeatedly added by the second number, the resulting number is called the product.
+When written in paper, the symbol used is *.
+2 * 2 = 4. 3 * 3 = 9. 4 * 4 = 16.
+
+Division.
+When the first number is repeatedly sliced by the second number, the resulting number is called the quotient.
+4 / 4 = 1. 6 / 3 = 2. 8 / 2 = 4.
+
+Multiplication tables.
+To make multiplication easier, the table is memorized so that the mind will remember them.
+Multiplication tables can grow larger as experience increases.
+Multiplication tables can also become division tables.
+
+Number multiplication and division properties.
+0. When alone, it means no count. When at the end of a higher number, it means that the number is multiplied by the total number of fingers on two regular hands.
+1. A powerful number. It cannot be multiplied or divided.
+2, 4 and 8. Strong numbers. Numbers multiplied or divided by this can always be multiplied or divided without fear.
+3. A complex number. When divided, it can run forever.
+5. Eternal number. Multiplying or dividing this number will always have 5 at the end.
+7. Swinging number. The end of this number can jump by 2.
+9. Flowing number. The end of this number always jumps by one.
+
+A fraction is a number that is not complete.
+1 / 2. 1 / 3. 1 / 4.
+Another kind of fraction is a complete number and an incomplete number combined.
+1 & 1 / 2. 1 & 1 / 3. 1 & 1 / 4.
+
+Rounding off.
+Rounding off is adjusting the last number to make counting easier.
+The rule of rounding off is that when the last number is less than 5, it becomes 0. When it is greater than or equal to 5, it becomes 0 while increasing the number on its left side.
+(31) 30. (35) 40. (44) 40.
+
+Problem solving.
+It is a skill that can take several numbers and apply mathematics based on the question asked by the problem.
+Today, you purchased 5 cookies. The next day, you ate 2 cookies. The day after that, your friend gave you 6 cookies. How many cookies do you have? 5 - 2 + 6 = 9.
+
+Expressions.
+When numbers and symbols are inside the symbols (), which are called left parenthesis and right parenthesis, those numbers and symbols are called expressions.
+Expressions are used for containing numbers and symbols into boxes and treating their results as single numbers.
+(10 + 20) = 30.
+10 + (20 + 30) = 10 + 50.
+
+Average.
+When a number of addends is added and the sum is devided by the number of addends, the result is called an average.
+(1 + 2 + 3 + 4) = (10 / 4) = 2.5.
+
+Circles.
+Pi is the circle constant.
+The circumference is the area of a circle.
+
+Extra concepts that still needs improvement.
+From school lessons.
+Mean, median, and mode are averages.
+Tallies and frequencies are measurements of repeating numbers.
+The symbols <> are called the less than and greater than symbols.
+There are parallel and intersecting lines.
+PEMDAS stands for parentheses, exponents, multiplication, division, addition and subtraction. It is used to make problem solving easier in algebra.
+Algebra is the study of equations.
+Calculous is the study of change.
+From programming tutorials.
+Trigonometry is the study of right angled triangles.
+Sine and cosine multiplies the x and y coordinates, taking theta as the angle, to discover the remaining value of x and y depending on the angle.
+A vector is a coordinate.
+Matrices are coordinate transformers.
+Physics is the study of interacting objects and forces in the observeable universe.
+
+Good enough, but not where I wanted it yet.
+Since my college subject is linear algebra, I need to get comfortable with writing equations.
+I have written them in programming before, but they are different on paper.
+For example, 2x does not appear in programming, but they do appear on paper.
+If I am correct, expressions are combined until the missing parts becomes unnecessary, and that is where 2x comes in.
+The picture is in my mind.
+x = (x + y) - (x + y)
+Something is proven to have no number, and it is turned into a number.
+I see now. Mathematics is a language to express solution pathways. While everyone has their own way of finding solution, mathematics offers a universially understood language so that everyone can find the way to those solutions. Unfortunately, most if not all people I know can only understand basic mathematics.
+
+Why do I want to learn mathematics no matter how difficult it is?
+Because I want to make a world inside a computer, and digital things require a rulebook. I am willing to study the inner working of many things to make a rulebook for my world. Not only that, but also because having knowledge makes me happy. It gives me something to be happy about, despite my blindness, something to solve problems with.
+
+I was reading through the list of subjects for mathematics, and found one good place to start. Fractions.
+I would compare it to asmall butterfly. Tiny, beautiful, and hard to catch.
+What is a fraction?
+Why does it exist?
+How to write it?
+
+One piece of cookie.
+Devide the cookie into 2 equal parts.
+Normally, I would say.
+cookie=0.5;
+But this is not programming. This is real world. And in the real world, the language to describe information is different.
+1/2. I have one slice of two slices.
+I see! That is amazing!
+
+Deviding is not always equal, and there must be a way to measure it. For example, there is one large cookie for 3 people, but some of them wants more pieces. How is that expressed?
+The answer is not very difficult. If the cookie is devided into 6 pieces, the fractions are.
+Person A. 1/6. Person B. 2/6. Person C. 3/6.
+
+Now, if the cookie is divided into 6/10 and 3/9, how can you find a way to work with 2 differently-sized pieces?
+You must find a way to measure both sizes using one number.
+
+The numerator is the first number. 6, 3.
+The denominator is the second number. 10, 9.
+A number that will allow those measurements to work together can be found by multiplying both numbers until the result becomes the same.
+10, 20, 30, 40, 50, 60, 70, 80, 90.
+9, 18, 27, 36, 45, 54, 63, 72, 81, 90.
+Once a common number is found, it must be used. It is called the least common denominator.
+since 10 increased 9 times, while 9 increased 10 times, the numerator of the first fraction must be multiplied by 9, and the denominator of the second fraction must be multiplied by 10.
+54/90. 30/90.
+
+Next up. Measurements.
+There is a rectangle that is 5 feet long and 3 feet wide.
+From a starting point, how many feet must I walk to reach it again? The result of that question is called the perimeter.
+This question can be answered by multiplying the size and length of the rectangle,. Since a rectangle has equal length and width on both size, the result must be multiplied by 2.
+5 + 3 + 5 + 3 = 16.
+How many squares can I fit inside the rectangle? That is called an area. To calculate the area, multiply the length by the width.
+5 * 3 = 15.
+If the rectangle becomes a shape that is 2 feet tall, how much cubes can fit in it? The result is called a volume.
+The volume is calculated by multiplying the length by the width, and multiplying the result by the height.
+5 * 3 = 15 * 2 = 30.
+

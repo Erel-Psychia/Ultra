@@ -1,0 +1,30 @@
+Writing my plans for the Wonderscape stage system now, so I can work on it tomorrow.
+
+1. Player progress data.
+Current city. The last city that the player has visitted.
+Maximum cities. How many cities are available for the player.
+Current characters. How many characters are unlocked in the last unlocked city.
+Maximum characters. How many characters are available in the last unlocked city.
+Points. The number of points that the player has. This can be obtained through winning battles.
+
+2. Cities and layouts.
+Every city has a practice area for testing the powers and skills of a character safely.
+Every practice area comes with enemies. They are equipped with abilities that will be used for the test.
+When the city is freshly unlocked, battling against the characters from the city will be impossible until the player passes the test provided by the city's practice area.
+When playing the game for the first time, the practice area serves as a tutorial. This ensures that the players are familiar with the basic controls.
+
+3. Practice area tests.
+City 1, Leeseh. Wooden robot m1. Capable of movement only.
+Hit the practice target without missing. Every hit must be a strong attack. The target must be destroyed within 30 seconds using less than 10 hits.
+City 2. Wooden robot m2. Capable of movement and dodging.
+Use a spell to hit the target without missing. The target must be destroyed within 1 minute using less than 10 hits. Melee attacks are allowed.
+City 3. Wooden robot m3. Capable of movement, dodging, and attacking.
+Apply a status effect on the practice target without failure. Sustain the status effect and do not allow it to fade. The target must be destroyed within 2 minutes using less than 10 hits. Spells and melee attacks are allowed.
+City 4. Wooden robot m4. Capable of movement, dodging, attacking, and activating magic crystals to cast preloaded spells.
+Allow the robot to lose energy, then attack. The player must only suffer less than 10 hits and defeat the robot within 4 minutes. Spells, melee attacks, and dodging is allowed.
+City 5. Wooden robot m5. Upgraded version of wooden robot m4, with magic crystals capable of altering the environment.
+Defeat the robot within 5 minutes.
+City 6. Wooden robot m6. Updated version of wooden robot m5, with magic crystals dedicated to surprising the player.
+Do not be distracted. Defeat the robot within 6 minutes.
+City 7. Wooden robot m7. The ultimate wooden robot model, capable of altering the laws of physics.
+Defeat the robot within 7 minutes.

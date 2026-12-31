@@ -1,0 +1,46 @@
+Hello, Erel. This is Erel, writing to himself, so that when the future becomes tough, this letter can serve as encouragement.
+You know, Erel, I want Wonderscape to be real. That game that we both love to create. A game about fighting in tournaments, learning about magic, facing strong opponents, and trying to understand what they are fighting for.
+We have a long way to go, right? But we're not going to stop. Stopping means giving up, and we won't know success if we give up on it.
+Also, I am happy today. Today is january 26, 2026. Wow, what an amazing day to be happy.
+I can't believe I updated my unified game system for all 3 games. Let's see what I did today, and 2 days ago. Because 2 days ago, I also updated the game system. They feel like the greatest update in the history of updates!
+2 days ago, I added catigories on the settings page. Now there are 4 options in general settings, 4 options in sound settings, 4 options in voice settings, and 4 options in screen settings.
+The options used to be 13, but they are now 16, because not only did the catigories make them organized, it also motivated me to add more options on each.
+When the settings page is not yet organized, it felt like a room that is full. Now, it is a living room with 4 sections! They are much more amazing to scroll through.
+Before the day ended 2 days ago, I tried to include a custom keyboard event manager. You know that keyboard manager that lets you accelerate a keyboard press the longer you hold it? But it acted strange again.
+For example. I hold down the page up key. Then the page down key. Every time I hold the page up key, the acceleration works. But not on other keys.
+I knew that something is going on. And today, I fixed it! Every key you hold can now accelerate when you want it!
+I updated the saving configuration of the settings system. Now it can save 20 options in a file for later loading! The 4 extra option falls under the keyboard catigory, for the acceleration controls.
+We can't forget about the sliders! Making sliders in menu used to be hard. I have to always perform math just to make a slider that goes from 100 to 1000 which starts from 500 when opened, and each scroll increments the current value by 5.
+Why is it hard? Look at the old function. Slider(maximum_steps, starting_value, chosen_value, step_multiplier). I understand this and you also do, but how do I put this into words? Let me see.
+Let's use the example from above. A slider with values from 100 to 1000 that increments by 5 with every scroll, and it opens with a value of 500.
+You have to devide maximum steps by the step multiplier, increase the result by the starting value, and the chosen value must also be devided by the step multiplier. You must write this. Slider(200, 100, current_value/5, 5).
+
+All the sliders in all the projects must need calculations to get right, and I am tired of that. I would rather focus my brain power on doing more exciting things. That slider has to be updated.
+And now, you just need to write this! Slider(100, 1000, 500, 5). And the only thing you need to do is sit back and watch.
+Yea! And if you think that is great, I have an even better new. Menues now use word navigation! If you type the letter e in a menu for a main game, you will automatically jump to the item named exit game!
+And if you type 'configure o' in the same menu, you will first jump to configure gameplay, and right after you press the last letter, you will jump to configure options! That is great!
+Just in case you are wondering. Space key repeats the currently chosen item. 'Configure o' has a space in between. Easy, I just need to check if there is a word navigation command before space is pressed, and if there is none, the current item can be repeated!
+I feel so happy, Erel. I feel like everything is not impossible if I just work hard enough. Right now, updating wonderscape is a problem. I have arranged the sounds of the game into folders, and the weapons catigory has folders in it.
+The project updater only supports one sub-folder, not more than that. But I need to change that in the future. The project updater must one day be able to add every file from one folder, along with every file on every sub-folder, and every file on every sub-folder of each sub-folder. I don't care how long it will take, that needs to happen.
+Erel from the future. There might be a day when you feel like all hope is lost. I don't know what will happen, but it could be anything from a character misbehaving, to a sound acting strangely, or the system not doing what you told it to.
+I have experienced the very same problem. One of our projects, wheels of prio, had this glitch where having too many cars may crash the game. The reason why it's a problem is because it didn't happen before! Something must be causing it.
+It turns out that the sound manager needs to be fired, because it's not doing a great job! In short, the sound manager is updated to properly clean up sounds that are no longer playing.
+I also expanded the sound slots. Every game can now support 1000 sounds, so if something plays a lot of them, there will be more slots!
+One more example of the system acting strangely is the touch screen system. You know this, but I will write it anyway.
+On android, gestures are not being recognized. It took multiple tests. And when I think it is working, I just had to test that and realize that the gestures are not properly being handled!
+I have to update the screen system again until finally, the gestures are working! But wait, the game opens with the game screen active, not the menu screen.
+On the computer, the game opens with the menu screen active, but not on mobile devices! Something strange is going on. And I realized that I used the wrong method of storing screens.
+I used dictionaries instead of arrays! It looks like dictionaries are ordered differently on different platforms. The first item you add in the dictionary will not always be the first item in any device you run. I have to reconstruct the screen system to use arrays for the screen.
+Wow! I have gone through a lot just this year. I added reverb on the car engines, I updated the interface sounds, and I almost forgot about another incredible update!
+The audio info class is now deleted, and I replaced it with a sound playing callback. No need to type the names and tones for all 13 sounds of the menu, when you can just write a function that takes a number.
+Depending on the number, the function will decide what sound to play. And because it is a function and not a written information, it is possible to randomize the pitch and volume of the sound while keeping the other sounds stationary! Most amazing!
+I have written everything good I have experienced. Is there anything bad? Like I mentioned before, the project updater for games do not support multiple levels of sub-folders, and I need to fix that for wonderscape.
+Another bad thing is that wonderscape is not being updated! I repeat, wonderscape is not being updated! I wanted to fire the guns and have them make bullets already, but no.
+Yes, Erel of the future. It is not all good, but the list of bad things are nothing compared to the list of good things! So, whenever you feel like everything is falling apart, just count your blessings.
+There are so many. You can wake up, you have a home, you have food to eat, clothes to wear, and a family. There are people who do not have what you do, so count them all.
+And Erel, I just want you to know that I believe in you. I don't think that your flaws like lack of self control is a problem when you have big dreams and an equally big determination. This is just like climbing a mountain.
+It doesn't matter how much you fall down. If you can get to the peak, you have achieved your goal. The number of scars you have is nothing compared to the achievement.
+Wonderscape is not far now. Every update we make on that unified game system is one meter closer. Don't move too fast or else you will crash. Don't move too slow, or else you will get nowhere.
+Just move on the natural speed. It is better than crashing or getting nowhere. And one day? You will be writing about wonderscape the same way I am writing about how I updated the unified game system.
+One day, you will be so happy because wonderscape is real. And maybe, even though wonderscape is real, you may find yourself thinking that no, the journey is not yet over. It has just began.
+But that's ok. No story ends completely. There's always another chapter. Even if you feel that the world is falling apart, that's just one part of a much longer story. Keep going, Erel, because your journey is far from over!

@@ -1,0 +1,43 @@
+Wonderscape power list and descriptions.
+List of trait gifts.
+Name. Description.
+Imaginary knowledge. The user can obtain information from the Wonderscape realm.
+Inner strength. The user can draw upon their inner strength when pressured.
+Nature lover. The user will find peace in nature.
+Silent type. The user is often silent.
+Trained accuracy. The user is skilled at utilizing projectiles.
+World soul. The user's emotions are able influence the Wonderscape realm.
+
+List of power gifts.
+Name. Description.
+Attack reflection. Attacks that are weaker than the user will automatically be reflected away by a magical shield.
+Attack shield. The user is automatically protected by physical attacks that are weaker than them.
+Current summoner. The user is able to control lightning.
+Enchantment. The user is able to bless objects with magical powers.
+Energy summoner. The user is able to control energy.
+Flame summoner. The user is able to control fire and heat.
+Form shift. The user is able to take the form of another person or object.
+Glorious archery. The user is able to summon a bow and various types of arrows.
+Hypnosis. The user is able to put their target into a trance.
+Ice summoner. The user is able to control ice.
+Light summoner. The user is able to control light.
+Matter phasing. The user is able to phase through matter.
+Plant summoner. The user is able to control plants.
+Possession. The user is able to take control of another's body.
+Power replication. The user is able to replicate the powers of another in certain conditions.
+Prediction. The user is able to predict future events on occasions.
+Regeneration. The user is able to regain their full health instantly in certain conditions.
+Scattering projectiles. The user is able to multiply their projectiles.
+Sound handler. The user is able to control sound.
+Space handler. The user is able to control space and create portals.
+Target handler. The user is able to influence people or objects.
+Telekinesis. The user is able to move objects or people using their mind.
+Teleportation. The user is able to move from one location to another, without occupying the space in between.
+Time handler. The user is able to control time.
+True sight. The user is able to identify the secrets of their targets.
+Water summoner. The user is able to control water.
+Weather invertion. The user is able to reverse an aspect of weather.
+Wind summoner. The user is able to control air.
+World handler. The user is able to influence the Wonderscape realm.
+
+List of techniques. The more mental power is used, the more powerful the technique becomes, and the more mental power is drained. Techniques that recquires focus such as healing or transformations will gradually drain mental power.

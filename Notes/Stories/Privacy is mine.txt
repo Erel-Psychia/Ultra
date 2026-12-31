@@ -1,0 +1,26 @@
+Privacy is mine.
+Missions:
+|Delete google account.
+|Delete facebook account and make a new and more private one.
+|Change search engine to: DuckDuckGo or Mojeek.
+|Change email application to: Tutanota.
+|Change browser to: Firefox focus (Opera is good and portable but I will give it a try).
+List of good private applications and services:
+|Sync.com - a private cloud drive.
+Lightning calendar - A good calendar from mozilla.
+Libre Office - A great and secure alternatives to google and microsoft office.
+DeepL - A good alternative to google translate. (It possibly stands for deep learning, so I should be careful just in case)
+OsmAnd - An alternative for google maps.
+F-Droid - An offline alternative for google play store.
+Linux - An open source and super great alternative for the windows operating system.
+Replicant - An open source, very private operating system based on android.
+Element.io - A messenger alternative. (I should really make my own messenger)
+Namecheap - A secure service for registering your own web domains.
+Standard notes - A secure and encripted note taking app.
+JMP.chat - Contact management.
+Zoho sweet - A great alternative to the 'privacy stealing' google sweet.
+Word press is a blogger app. Kuzzle is a software development platform.
+Emsisoft mobile security is a liteweight android antivirus app.
+List of important contacts.
+My own email for self-messaging.
+cynthia.tugot001@deped.gov.ph <cynthia.tugot001@deped.gov.ph>;

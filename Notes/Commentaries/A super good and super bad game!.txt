@@ -1,0 +1,24 @@
+Currently writing a game in html for a jam, where the purpose is to make a bad game.
+It has been submitted, but can still receive updates before it is reviewed.
+The game is purposefully written like an evil science experiment that resulted in creating something unstable.
+My plan is to describe this game and upload the code here so it can be improved.
+I am proud of this super good and super bad game! Muwa, ha, ha, ha, ha, ha, ha!
+
+How to play.
+RPST3 stands for rock paper scissors combined with tic-tac-toe.
+Warning. Players of this game are known to forget their identities every time they stare at the board. Please write your given name down.
+There is a telephone keypad that you can use to play the game.
+Keys 1 to 9 are square keys, while star, 0 and pound are object keys.
+Warning: Keypads may occasionally become unstable. Please use with care.
+The game has 3 stages, and it will reset to stage 1 as long as the game is not over.
+On stage 1, you must press one of the object keys. Star is for rock, 0 is for paper, and pound is for scissors. After you choose, the opponent will choose automatically. The winner of this stage will enter the next stage.
+In stage 2, the winner must fill one of the squares in the 3 by 3 grid using the square keys.
+This game was supposed to be ordinary rock paper scissors or tic tac toe. Unfortunately, combining them have accidentally resulted in the creation of chemical reactions known as Rock Tick, Paper Tax, and Scissor Toes.
+To manage these chemical reactions, a dice will be roled once stage 2 has been completed. If the dice roll is greater than 3, the playing field will be modified, depending on the winner's chosen object back in stage 1.
+However, the dice can only contain half of these chemical reactions. Please watch the playing field carefully to increase the chance of avoiding consequences.
+Rock ticks are known to give the winner one more second of decision time by stealing it from the opponent.
+Paper Tax has been recorded to summon an officer that will steal one point from the opponent.
+Scissor toes are lethal weapons skilled in slicing toes off.
+Warning. Do to their unpredictable nature, information about the mentioned chemical reactions are currently unreliable.
+These are the instructions on how to play. Have fun, X.
+

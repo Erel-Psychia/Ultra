@@ -1,0 +1,264 @@
+District 1 — Coordinates and Geometry
+Question
+How do we describe where something is?
+Topics
+• 
+Points
+• 
+Coordinate systems
+• 
+x, y, z axes
+• 
+Origin
+• 
+Distance
+• 
+Direction
+Purpose
+This creates the world.
+Nothing moves yet.
+We only know where things are.
+
+District 2 — Vectors
+Question
+What can describe movement, direction, or quantity?
+Topics
+• 
+Vectors
+• 
+Magnitude
+• 
+Direction
+• 
+Vector notation
+• 
+Position vectors
+• 
+Unit vectors
+Purpose
+Instead of describing locations...
+...we begin describing movement.
+A vector says
+Go this far
+in this direction.
+
+District 3 — Vector Operations
+Question
+How do movements interact?
+Topics
+• 
+Vector addition
+• 
+Vector subtraction
+• 
+Scalar multiplication
+• 
+Length (norm)
+• 
+Dot product
+• 
+Cross product (usually in 3D)
+Purpose
+Now vectors become useful.
+You can
+• 
+combine movements,
+• 
+reverse them,
+• 
+stretch them,
+• 
+compare directions.
+
+District 4 — Systems of Linear Equations
+Question
+How can several unknowns be solved together?
+Topics
+• 
+Linear equations
+• 
+Systems of equations
+• 
+Elimination
+• 
+Gaussian elimination
+• 
+Row operations
+Purpose
+This is where algebra and vectors meet.
+Instead of solving
+one equation,
+you solve
+many equations at once.
+ 
+District 5 — Matrices
+Question
+How do we describe a transformation?
+Topics
+• 
+Matrix notation
+• 
+Matrix addition
+• 
+Matrix multiplication
+• 
+Identity matrix
+• 
+Inverse matrix
+• 
+Transpose
+Purpose
+This is one of the biggest ideas.
+A matrix is not just numbers.
+It is a machine that changes vectors according to consistent rules.
+Your phrase
+"Location Transporter"
+is actually a surprisingly good bridge into this district.
+ 
+District 6 — Determinants
+Question
+What single number summarizes an entire transformation?
+Topics
+• 
+Determinant
+• 
+Area
+• 
+Volume
+• 
+Orientation
+• 
+Invertibility
+Purpose
+The determinant answers questions like
+• 
+Does this transformation squash everything flat?
+• 
+Does it preserve space?
+• 
+Did it flip the world inside out?
+• 
+Can it be reversed?
+One number.
+Many meanings.
+
+District 7 — Vector Spaces
+Question
+What kinds of objects behave like vectors?
+Topics
+• 
+Vector spaces
+• 
+Subspaces
+• 
+Span
+• 
+Closure
+• 
+Dimension
+Purpose
+Now mathematics becomes abstract.
+It turns out vectors are not limited to arrows.
+Functions can behave like vectors.
+Polynomials can behave like vectors.
+Even sounds can.
+ 
+District 8 — Linear Independence
+Question
+Which vectors are actually unique?
+Topics
+• 
+Dependence
+• 
+Independence
+• 
+Redundancy
+Purpose
+Suppose three people all tell the same story.
+Only one is necessary.
+Vectors can be redundant too.
+This chapter teaches how to detect unnecessary information.
+ 
+District 9 — Basis
+Question
+What is the smallest set of building blocks?
+Topics
+• 
+Basis
+• 
+Standard basis
+• 
+Coordinates
+• 
+Dimension
+Purpose
+This is one of the most beautiful ideas.
+Every vector can be built from a basis.
+You might naturally call these
+Fundamental Movers
+or
+Primitive Directions.
+Mathematics calls them
+basis vectors.
+
+District 10 — Linear Transformations
+Question
+What kinds of changes preserve straightness?
+Topics
+• 
+Rotation
+• 
+Scaling
+• 
+Reflection
+• 
+Shearing
+• 
+Projection
+Purpose
+Everything you've learned suddenly connects.
+Matrices...
+...are representations...
+...of linear transformations.
+
+District 11 — Eigenvalues and Eigenvectors
+Question
+Which directions refuse to change direction?
+Topics
+• 
+Eigenvectors
+• 
+Eigenvalues
+• 
+Characteristic polynomial
+Purpose
+This sounds mysterious.
+It's actually one of the most useful ideas in mathematics.
+Imagine a transformation.
+Most vectors change direction.
+Some very special vectors don't.
+They only become longer or shorter.
+Those are eigenvectors.
+
+District 12 — Orthogonality
+Question
+What does "perfectly perpendicular" really mean?
+Topics
+• 
+Orthogonal vectors
+• 
+Orthogonal basis
+• 
+Orthonormal basis
+• 
+Projection
+Purpose
+This is essential for
+• 
+graphics,
+• 
+sound,
+• 
+robotics,
+• 
+optimization.

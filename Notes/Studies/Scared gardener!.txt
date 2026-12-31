@@ -1,0 +1,213 @@
+October 9, 2026.
+Hello. I am thinking.
+4 days ago, I was worried for my games. I wanted to make a language translation system, and that means converting all my projects to use that instead of default strings.
+3 days ago, I sat down, cleared my mind, and made an empty translator class. I asked questions about how a translation system should work, then wrote code until there are no compilation errors, then added features until there is a translation system.
+While still not believing that I have made a translation system, I was thinking of a way for my players to help me translate my games to their native languages. I came up with an idea.
+Maybe, I can use google forms so that they can submit translations of specific text, then responses will be formatted accordingly. My plan is to let players answer questions, and their responses will be formatted so that I can instantly import that into a game and it will work.
+Today, an idea came to me. An update checker that will notify the player if a language for a game is available. It made me pause.
+I have made 3 games public, and there are more than 3 games privately waiting to be published. All my games has a shared library, so that their main menues will be the same, their foundation will be the same, and fixing the foundation will fix it accross all games.
+I made an auto update checker by using git hub, and the games will connect to it, obtain the raw text of a specific file, check if their name is found, check if the online version is different, and if so, direct the user to download the updated version.
+I once had an idea of making an account system, so that players can have their information saved online. I even imagined a webpage that is customized so that not only I get to publish games there, I can also give webpage exclusive features.
+It would not surprise me if I one day make a small circle just like google where everything is interconnected.
+The problem? It may not be a problem, but it is for me. The problem is I am doing this all for free, and my actions does not appear to be the actions of someone with less resources.
+More importantly, no one has gone this far when making audio games for the blind. There is one developer I can think of, Sam Tupy. You should be able to know about him.
+Sam Tupy have made successful plans and his games are payed, but I have made these grand plans and my games are free.
+Is it strange that I am afraid that people would see me as "This monopolizing team"? Is it strange that I am questioning my appearance in my chosen name, Psyra Productions? You should be able to search for that name too.
+My chosen image is one person smiling because his dreams are coming true, but with every cross platform and cross game feature, I am starting to see myself as a printer spitting out formal papers about company decisions and how it could be prophetable for them.
+What is going on...
+I mean, look at google!
+1 search engine
+2 purchase YouTube because why not!
+3 make android
+4 make google play
+5 make google book
+6 make AI because open AI exists! (You...)
+7 make AI applications
+8 by the way, make google drive
+9 make gmail
+10 make office because microsoft exists
+11 make meet because skype existed
+12 make pixels!
+
+They control people.
+They have a shared system.
+I have a shared system.
+I EXIST TO BRING ENJOY MENT TO THE BLIND COMMUNITY AND THEY USE TECHNOLOGY AND THEY WILL NOTICE THAT I'M RESEMBLING THE TECHNOLOGY THAT CONTROLS PEOPLE AND I DON'T WANT THAT AND I DON'T KNOW HOW I CAN POSSIBLY KEEP THAT VISIBLE THROUGHOUT EVERYTHING I'M DOING!
+
+10 years from now if I still exist and Psyra has become successful.
+
+Big online game with security practices that has been improved to the best of their abilities!
+More than a hundred players having a lot of fun!
+Transparancy so that everyone knows what Psyra is doing right now, why they have done the things they did, and what happens if the services go down, a challenge appears, and so on.
+The size of the project must not change the value of relationships!
+Comment 1: Hey, look, this team is so big it's starting to look like google! I wouldn't be surprised if they make an operating system!
+(Scary)
+Comment 2: Wow, I love their spell casting system!
+(Hopefully)
+Comment 3: Thank you, Psyra, you have made it possible for me and my friends to have so much memories!
+(Oh so hopefully)
+
+How can the smiling person behind the office stay strong?
+
+Please look at my blog posts on itch.io.
+Also look at Sam Tupy's.
+Also examine google's ecosystem for a moment.
+
+What do I need to see?
+
+My mind was so far it asked a strange question.
+One day I will grow old, what will happen if Psyra becomes a community-supported project where the original developer disappears and the projects are updated behind an interface?
+It will live longer than me and it will be an amazing thing.
+I remember Doom from 1990s, it is still alive right now.
+It is impossible to make Psyra permanent, but it is possible to make it last so much.
+It would be nice if what I have created can keep bringing joy to others once I move on.
+Oh but the world is going to end?
+Oh but I want to open the eyes of the blind community to give them happy moments at least.
+I believe it is my big big purpose! Use my skills to bring joy and hope to others in their short valuable lives.
+What a big purpose! It cannot fit in any development blog, the philosophical size is too big.
+But why was I given purpose?
+I wonder, does God know that I will get here, is that why he allowed this seed to grow in my heart?
+Oh, you know doctors say I should only live for 3 days but I am now 22 years old.
+Think about it, did the lord know that I will one day get to where he made it possible for me to go that he planted the right seed?
+Oh so someone already trusted me before any player played my game, imagine that...
+This will be interesting and wonderful.
+
+My heart is growing big right now do to a lot of emotions and realizations.
+I realized that a gardener cannot spend his life in the garden because his life is simply too wonderful to spend on the garden.
+That is why I have decided to make a plant game next!
+Quickly, we must at once infuse myself with basic plant knowledge so that it will become a great idea! No one has ever made a plant game.
+Actually, people have. People that I do not like. People that used audio games to hack computers, people that made me feel like they are contrlling me, people that I would rather not become.
+Nbm studios.
+Evidence for hacking is small, but their latest game Life in Nature has a disturbing message of the day. An advertizement for a team talk server, a rather expensive server, and I once heard that they get user information.
+Yes, there's my clear reference to a team I won't wish to ever be.
+Anways, they made a planting system but it feels normal, pressing keys will solve the problem. Press enter to put compost on the ground, press enter to water, press enter to plant.
+I have not played the plant system yet, but every system does that so I asoom it is the same for the plant system.
+Where is the selection of seeds? Where is the digging down the ground? Where is the patiently waiting for sunrise, patiently watering every part? Where is the happy, patient, wonderful feeling?
+Those people did not put the feeling and I must simply try!
+Look at me, a gardener who planted code now making a planting game. But a planting game is so ordinary.
+We need a splash of spirit to make it less ordinary! An ordinary game is not enough to put a smile on people's face.
+
+The fresh wind blowing through the canopy, wait, is it a canopy? Whatever, it has fresh wind, and the ground. The ground smells good! But we can't put that into sound so the player must feel it in the air instead. The birds, oh hold on.
+Boids behavior, was it? A bird flock? Yes, a bird flock. I want a bird flock! I want a magical staff that will summon a bird flock! I once had a dream where a hundred eggs opened and a thousand chicken swarmed an entire house.
+I just want a place to have fun and garden! The ground is solid and there is gravel or dirt somewhere, there is water on a hose, and compost.
+I got an idea! What if there is trash and it can be transformed into a compost, it will give me the opportunity to add random useless items and give them compost quality stat. Throw paper! Throw plastic! Throw everything!
+I could even make a crafting system that would crush useless objects and so damaged equipment might even be turned into compost...
+Oh big no, it's happening again! Just like how the translation system became a fear of controlling players, this one became a...
+
+Ok it's time for planting!
+We begin with a seed and what else?
+What is the different between compost and manure?
+I wonder if the ground should have a health stat?
+Water and photosynthesis?
+How to ensure that the seed will have non-obstructive growth?
+And the best part is getting a shovel and going dig dig dig!
+But what for, and why?
+Just how much water does a plant need?
+I wonder if a powerful water pressure can make a plant die...
+Oh ho ho, this is starting to feel interesting.
+
+What happens when you dig? It should not be simple as the ground leave where you struck, it is like traveling below but with a shovel.
+
+I got an idea!
+A seed is a high note melody.
+A plant growing is a bit more complex.
+A flower is a beautiful melody.
+A tree is a large beautiful melody.
+The fruit is a wonderful melody.
+Every fruit needs its own melody, so the player will be encouraged to plant everything or just pick one.
+I'm not aiming for realistic, I just imagined a garden game because I learned that game development is like gardening. You can't plant when you can't live.
+It has to start simple but understandable enough to be played.
+
+Just follow these rules when I eventually make them one day!
+Turn ascii into midi!
+Since it begins with 65? and end with somewhere high, it should let me turn plant names into music!
+A p p l e
+Yahoo!
+B a n a n a
+Yahoo again!
+
+We will begin with 26 fruits to fill the 26 alphabet letters and make 26 seeds.
+We might find descriptions of those fruits but they are not the star, the music is the star!
+A
+A p
+A p p
+A p p l
+A p p l e
+Ahahahahah!
+But what happens when it becomes a tree?
+I think I need a remixer for the song.
+Oh no, I'm making a musical garden! Isn't that amazing?
+Imagine one day opening a gate and hearing them all play, oh!
+That might make me laugh or be amazed...
+
+I saved this entire conversation. Since it began with me being afraid of turning into another google and eventually making a plant game, I named the file Scared Gardener.
+Even if it does not sound attractive to play, why does that name sound good?
+Musical garden does not sound interesting as scared gardener.
+But let's focus on the principle that started everything.
+Dreams are like plants that you must grow without forgetting that you have a life of your own to enjoy.
+The dream garden sounds like a good summary, the prologue might be you dreaming of growing plants.
+But something tells me that the name is too normal.
+Porta-Bop, the third game of Psyra, was first supposed to be Bop It Grand.
+But since all Psyra games are portable, it became Porta-Bop instead.
+Let's see.
+Hold a seed, hear the melody, use a shovel and dig a soil.
+Plant the seed, bring the water, shine the light and wait.
+Oh, I accidentally made a poem!
+By the way, I had a dream before, about a lake of singing frogs.
+Well, can't rush now, but that does sound interesting to add in the future.
+Seed collector?
+Since the game has so much seeds and you can collect them.
+What if seeds are like cards on a deck and you get a random set, then you get a few more over time?
+What if your goal is to avoid the following lose conditions.
+1 do not have too much seeds
+2 do not have too few plants or 10 percent of your seeds
+3 do not kill too much plants or 10 percent of your seeds
+Since I compared it to a card deck game, I wonder what card games has a similar structure to the seeds? Maybe I can take their names and get inspired.
+
+There's a danger in the rules.
+If you have so much plants, you may not handle all of them.
+Maybe you just need to fill a patch of healthy soil?
+Oh, what if you are a traveling gardener who must fill one patch, then move to another?
+You can have a record of your work too.
+Yes, scared gardener sounds like a nice name, because no matter how much you plant, there is still the unknown waiting.
+But scared is not nice to have, too.
+But it got stuck in my head!
+Now I need to invent something to fear.
+What if the gardener is running away from something, that is why they are traveling.
+No, that is too big.
+Maybe the scared does not need a meaning, but it does!
+Oh wait, the flock of birds.
+What if nature likes the gardener so much that it constantly sends a flock of birds?
+Yes, now you must enjoy peace before the dreaded flock arrives!
+Oh, and you must feed them fruits too, that's one more thing.
+Hahaha, nature is both friend and challenge!
+"I love nature, nature loves me back, and sometimes it makes me scared..."
+
+Now I need collision detection for birds.
+What is boids behavior again?
+Does flocks have a natural behavior?
+
+If I am a bird.
+However wings work.
+Feathers are nice!
+Wind over here.
+Trees over there.
+However you flap the wings, you do that.
+Just arrive at a target zone.
+Maybe I want a place to perch myself on (wow).
+Maybe I want to run on the ground which is also possible.
+Oh, birds can sing.
+Just sing.
+Why does birds sing?
+
+Random flock generator.
+Or random bird generator.
+The rule is you will never know what a visitor wants until they tell you.
+That's why the gardener is scared.
+
+I tried to write a description for the game.
+
+Get your trusty shovel and make room for trees, fruits and flowers! Discover all the lovely seeds, nurcher each one, and take care of the occasional flock of birds. Nothing could possibly go wrong in a peaceful garden with beautiful soil and healthy plants! There is plenty of water, sun, and ground in the world to feed all the insects, people, and birds. What's wrong with the birds? Did you steal something from them? Ah, now the birds are making you scared...
+
+Everything I have written may not be the final design, but there's a lot of ideas here! I'll keep it for later use. Hehehehehe!
+

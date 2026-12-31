@@ -1,0 +1,72 @@
+December 1, 2026.
+Erel:
+
+I have a fighting game, Wonderscape. I listened to the 21st recording of Wonderscape. It had me fighting without magic. The enemy suddenly drew a sword, knocked me down with a 2-hit combo, then when I stood up, he defeated me with a 3-hit combo. One of my beta testers was watching it all.
+I am so proud of the enemy. But recently, I have not seen any smart maneuvers. I miss them. I want to see them again. I just had to write about this amazing combo moment, because now with so much magic, well... Combos are rarely used. Before I release the game, I want combos.
+But it feels like a big task. Now, I need to find a way how to do it. To do that, I need to know what my character intelligence is like.
+
+My character intelligence is just a decision tree, with randomness integrated. I wanted that for unpredictability. But sometimes, something good will happen. That something has not happened for a long time.
+Back then, enemies will damce around me and dodge just a bit more. Hitting them felt like a score, but now, hitting them felt like an everyday task. I know what needs to be done, logically, but I don't know if it will make me feel like that again, So I felt like not working on it.
+Even if I bring back the dance and the dodge, things would not be the same. My mind have understood that decision trees are not the only form of intelligence and I must chase after the best, but the best is so far away.
+
+How did I feel when the enemy dodged for the first time?
+It was not surprising. I just taught the lesson, so it does not have to be used to achieve anything.
+If someone will give me feedback about my characters, how do I want them to respond?
+I want them to be honest, point out flaws, and point out the good things about the enemy intelligence.
+What do I miss about the enemy intelligence right now?
+I miss my enemy's randomness accidentally doing something spectacular that I cannot defend against.
+
+I am now in the stage where designing the intelligence is occupying my attention. I can use the state machine for that. Every state has an entrance and an exit, but I feel like multiple entrances and exits should be given to a specific state.
+Think like this. First, begin idle. Decide on a random plan, whether to run towards the player first, draw a weapon first, or cast magic boosters before doing anything.
+None of them must be predictable. But let's say you walk towards the player. Is it walk? Maybe you decide to run, or maybe you decide to walk very slowly.
+I also want unpredictable walking. Maybe you approach from the west? Or the east, or even the south. We will not talk about pathfinding, just the thought of someone walking from somewhere.
+Maybe even diagonal walking should be possible. That is a problem in itself. But I also want flying opponents to be able to use the z axis for navigation.
+Let's say you're floating or have wings. You don't have to stop yourself from floating and act like a perfectly still, supported person. Just form an arc, maybe?
+You begin by rising up, then you both rise and approach the player, and right before the point of contact, you descend and do something from that point.
+Next, the combat. I want an exchange of punches. I want the enemy to dodge and occasionally move elsewhere. Just punching and having it evaded with a move instead of a dodge is more surprising.
+I don't want the opponent to always know my accidental openings. I want to know that whenever they strike, it is not always because they know when to strike. I want intelligence to feel like the person figured it out instead of they have experience.
+My next step to increase the feeling is magic. I already have a force system where its positive and negative influence is represented by a floating force variable. If you have a wound, you should be able to look for a spell or an item that can reverse that force.
+We will not talk about the force system, just about the thought. And for my last intelligence plan, I want army plans.
+Let's say that I cast a force field. The reason why I can't add force fields right now, even though the system is ready, is because my allies do not have a way of knowing if what is in front of them came from their alliance. I already have a solution for that, but it was not yet implemented and there are still ways to improve intelligence.
+Maybe mages will know if a supporting spell is failing and will aid it. An ally will not only defeat enemies but actively strengthen their alliance. They must periodically monitor for alliance changes and counter negative forces while ensuring the health of the entire alliance can last.
+We will not talk about how to implement this, but just the thought. That is all I want. I want decision making, pathfinding, and group intelligence, but more importantly?
+I JUST WANT SOMEONE TO SURPRISE ME AGAIN!
+
+I thought that reading more programming code would help me, but it only made everything confusing. I am looking for something more like an idea of the goal and I will be left to figure out how to achieve that idea.
+But now then, how will I achieve this idea? I could begin with leveraging my plans enum. The plans includes idle, walk, walk_alternative, offense, offense_full, retreat and retreat_full.
+Walk is x axis first, then y axis later. Walk alternative is y axis first, x axis later. Every time a character bumps against someone else, they will change between walk and walk alternative so they will be able to move elsewhere.
+But I found a flaw from this approach. The enemy can't walk behind me from in front of me, because they can't take detours? Yes, that's what they can't take. They don't have a plan to go here, go there, and then go here next.
+I think they need 2 paths, the first path is the detour and the second path is the destination. Oh, perfect. I might be able to leverage the x first or y first and transform it into a path list, and the way they go to the path will depend which axis they follow.
+Suddenly, they are not tracking enemies anymore, but paths. Now I probably need a path vector array. While useful, it may complicate the intelligence, but if that results in an amazing decision, I think I can handle that.
+But now, what about the flying enemy? Does that mean they can make paths on the air? Does that mean, if the character has a dancing personality, I will make their paths dance? Wait, this solution is going to make my dream come true!
+Imagine if the enemy gets a plan called swing. They can either walk rightward, then leftward, then rightward, and so on. That is ineffective, but imagine if they can recognize that teleporting, floating, or flying is a form of movement.
+Suddenly, they can swing. Or they can make random paths everywhere. They can weave! Yes, I like weaving better!
+It would be nice, very nice, if my enemy can weave around me like someone making threads. I have to listen to the direction of the thread, and if I do not react fast enough, a thread will hit me and I will lose! That must be amazing.
+But of course, I want to know that thread too! I need to also telepot and weave around. Normal enemies will be confused and easy to hit, but I don't want that.
+I want enemies to recognize if an opponent is weaving. I don't care how to make it yet, but I just want to imagine it right now. If someone can notice that a target is being everywhere, they will abandon the tracking plan and protect themselves from an attack that is sure to come!
+Ah, this is a large dream. And that is not the only dream I came up with! Imagine an enemy who can notice my average time of attack.
+They just need to notice that this particular person produces an attack every x time. Maybe they will dodge first. Maybe they will charge an attack and counter later on.
+I don't know. There is so much to imagine that my plan to find a direction feels like going to a lot of places!
+
+I was asked to define the enemy's personality. I just imagine the opponent to fight for fun and go to the hospital when he loses. That way, I don't have to think about who he is. I just need to think about what he will do.
+The best way to build an intelligence is to work on it piece by piece. One day, the base intelligence will allow any future decisions to be made easily, because the base intelligence is strong. It is like building strong legs before building a decorated table.
+I just want to build one for today. Just one thing, maybe I can make that combat feel again. The occasional movement and dodge. Maybe I will make an enemy with no magic and just a sword, I just want a one on one and make it feel very...
+
+Oh! I got a weird idea. What if I add something new in the plans enum called mechanical_offense? It's like playing a drum.
+Actually, what if combos are just mechanical offenses? It has a speed and a count. 2 beats on 120 bpm, 3 beats at 50 bpm. There might even be one plan saying 30 beats at 30 bpm, and suddenly, you're countering an attack plan that is surprisingly easy. Only to be followed by a random series of attack.
+Ah, that will be nice, if my intelligence can take parameters and decide based on them. Oh, it will be amazingly wonderful. My plans can have different shapes.
+A path has a vector. A combo has time and count. A force counter request has a force and the amount.
+Ah, this reminds me of my magic system. Every spell has 3 numbers. The branch, the result, and the type.
+Right now, the branch is almost useless. A fire ball belongs to the fire branch. For another character, they may not have a fire branch. They may have a nature branch.
+Fire is a part of nature, so their fire ball spell belongs to a nature branch. I will add branch benefits later.
+The spell outcome will change based on both type and result. Is it aweapon summoner? Make weapon. A character summoner? Make character. A projectile summoner? Make projectile.
+But then my plan array will need to get something similar. A path will make a new vector but how will it know where? It is not a magic spell where the result can be represented in just one number.
+What if every plan is a vector and the meaning of all axis will change, just how the meaning of the result will change based on the type?
+But what if a future plan will get more than 3 axis? Does that mean I need an expandable plan array? How will I solve edge cases on...
+Oh no, I feel like I am falling for another trap...
+
+One thing I have learned is thinking speed. Maybe someone can think fast, maybe someone can think slow. If I get to the point where alliance intelligence is important, I can use this to my advantage, but even if an enemy is fighting by themselves, this could still be useful.
+One more thing I came up with is instinct shape. Some characters will laugh when something works or not do anything when serious. Some characters will remain quiet normall but laugh when serious.
+Ah, everything is becoming larger. I need to keep it small. The smallest thing I want without a doubt is the dance!
+Yes, the dance is the north star. I need to make it first before anything else.
+

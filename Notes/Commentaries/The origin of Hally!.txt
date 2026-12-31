@@ -1,0 +1,59 @@
+Hello!
+I am a blind programmer who wishes to make games for the blind community.
+I want to show them that playing games does not have to be impossible.
+One of the games I wanted to make is a restaurant game!
+It started with a ly.
+My friends met someone, a young man, who said he has a girlfriend.
+This young man is manipulative, ensuring that our friends are all his. He uses his girlfriend to direct their attention.
+The ly was discovered, and people got hurt. And I came in.
+I did not meet this man, and that is good. But I wanted to hear his voice.
+They sent me a recording of him saying that his girlfriend was not a ly, and that lying is not a godly thing to do. Listening to it now, it's obvious that his crying is fake.
+It made me so angry that I scrambled his voice in an audio editor! One of my friends called his lies very sweet that your tooth will hurt.
+I called my creation mariwana cake, because mariwana is a hallucination-inducing drugs, just like how his words caused my friend to believe a false story.
+This man made a song to express his forgiveness, but his words are too flowery. I have decided to translate the song into english by using an AI to change the language of the voice! And I scrambled the end, calling it forgiveness cake.
+They continued to send me his voice messages, and I continued to make different versions of his forgiveness song. Before long, I have made a collection of cakes!
+One of our friends even got deppressed that she started to act out of character, saying that she doesn't need help. I have decided to turn it into a lying spaghetti.
+And that is not all. I have been pranked, and I scrambled the voice of the pranker, turning it into a cookie. A few days later, I was still very angry, so I made a longer scramble, calling it a hamburger.
+I even took the younger voice of one of my friends who yelled at me. He is now kind, but was not always that way. We listened to me scramble his younger voice, and I called it an egg!
+There was another time when I heard a technical explanation from one of our friends describing how he hacked a server. He doesn't have much technical skills, so I scrambled his voice too, turning into a steak.
+I thought, if I'm going to make more foods, I might as well allow my friends to help me! There might be birthdays, lies, and sometimes, the simple desire to dream about eating something tasty. And so, Hally was born.
+Hally came from the word Hallucination, but changed to become a friendly name. No one would know the story behind it, unless they really want to!
+There is not much restaurant games for the blind community. There is one about building a lemonade stand, and one about serving coffee. But I want the feeling of dyning!
+I want to play a game where I would enter, be greeted, find a table, be asked for my orders, wait, and eat. And while eating, there will be hallucinations! The hallucinations would depend on how the food is prepared.
+There are 2 modes planned for the game right now. Chef mode, where you get to bake cakes, spaghetties, doughnuts, pizzas, french fries, cookies, hamburgers, eggs, and more. You can customize the hallucinations they will give!
+The second mode is customer mode, where you will be able to order and experience everything! Useful for when you cannot stop thinking about french fries and want to pretend that you are eating one.
+I have enough experience to work on this game! I have been coding for over 8 years now. I have built a good physics system, has a lot of experiences with menues, and capable of learning new skills when needed.
+There is just one problem. I have no idea how restaurants work in real life! How do they look like? How are they built? How do they operate behind the seens?
+Time to imagine!
+I walk towards a door on a concrete floor, and the wind grew colder.
+Someone by the door waved and says hello. There are so many people. There is music playing in the background. There are spoons and forks.
+There are empty tables. I start looking for one. I may ask someone nearby if the table is used by anyone else if there are signs of usage.
+I sit down. Some people come in to pick up empty plates from other tables. A menu book is on the table.
+The menu book explains everything. Food names, descriptions, prices, promotions and customization options.
+There are 2 ways to order. Have a waiter approach you, or by the counter.
+Maybe there should be small or big versions of the restaurants? That might be useful.
+In the small version, you must go to the counter and order, give money, and have someone deliver the order to the table.
+In the big version, you must describe your order to the waiter, wait for the order, and pay afterwards.
+Waiting for the order is normal. This is challenging. You could entertain yourself by reading the menu book. You could just listen. Maybe I should introduce a sleep chance so that waiting will not be boring. Maybe there should be a glass cup of water. Maybe you should be able to play with spoons and forks.
+You could examine the spoon, fork, and tissue. You could find out how clean or well-made they are. Very useful. Maybe some tissues will not be perfectly smooth. Maybe a plate will be larger or smaller.
+Then, the order arriving. The smell is part of the experience. Since this is an audio game, echoes of food names would do. Your mind will make the picture for you anyway!
+This means I must create every table, create every order, and have a calculator to get the surrounding foods and compose food name echoes depending on which food is more present! That would be fun.
+And of course, once your food arrives, there should be food names in front of you, but not too loud. Just occasionally speaking, letting you know that they exist right there!
+There should also be temperature. Hot may create steam sound, cold may create ice sound. And eating? That is more challenging than waiting.
+Maybe every food should have their own unique chewing sound. Maybe you chew them hard, maybe you chew them softly. I could add a control for chewing harder foods and for biting larger. The player should have control of their consumption method!
+Then, the hallucination. It should be like a story. You might hear a story about lies, a story about a prank, or even a dream for the future. There has to be a story generator.
+The real restaurant must fade out for you to experience the story within the food! And once the food is empty, the stomach should be full.
+There might be a stat for fullness and a sound indicating it! The payment may have different methods too. Restaurant sometimes has credit systems to measure the loyalty of customers, and the loyalty score will give you discounts for future orders.
+Some restaurants celebrate birthdays! There has to be an event, and when this event comes, maybe npcs will clap and dance? This means I must program a complex npc system!
+I do not have enough experience to orchestrate that entire thing. All I can manage right now is a basic ambience, construction of chairs and tables, the menu book, and the orders arriving.
+I have actually built a prototype of hally. It is old and incompatible with my latest shared library for all my games, but it is a starting point!
+In that prototype, drinking water can be measured in gulps, and the size of the gulp can range from 1 to 3. No drinking is equal, and the same goes for chewing.
+Oh! You could specify your favorite foods and eating them will make you even more happy. There might be an emotional stat! It could be useful for controlling the hallucinations. Wow!
+Eventually, you will have to stand up, walk, and exit into the warmer outside with traffic with a full stomach! Maybe a takeout or two.
+That sounds so simple on paper, but complicated in code! I cannot confidently say that I can build half of these systems, but I will surely try!
+Now for the kitchen. Chefs would cook, there has to be an organizer, there has to be waiters. There is of course a time when supplies are given, but that is not very important.
+We don't just need chefs, we need alchemists to brew emotions into the food! They have to handle lies, dreams, hate, joy, and others carefully. They must hold the shaking balls of emotions on their hands and control them well.
+One more thing! I have made a group chat where we can talk about our feelings and not be judged. There are friends who are known as wise people and would act as councelers. The group chat is called empathic councel.
+Should hally have an empathic councel? Useful for when a customer needs to process emotions before or after consuming the food. That would definitely be something that people would talk about for a long time!
+And again, I do not have enough experience and confidence to code half of these systems! I can start with the tables with no fear at all. I can reuse the old food system from the prototype of Hally.
+Do I know everything I needed to know? Do I just need to start working?

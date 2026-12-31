@@ -1,0 +1,432 @@
+An A-Z Index of Windows VBScript commands
+   Abs(number)     Absolute (positive) value of number
+  .AppActivate     Activate running command
+  .Application     BrowseForFolder/Open
+   Array(el1,el2,el3)   Add values to an Array variable
+   Arguments       Command line arguments
+   Asc(String)     Return ASCII code for string
+   AscB(String)    Return the byte code for a character
+   AscW(String)    Return Unicode code for string
+  .BrowseForFolder Prompt the user to select a folder
+c
+   Call subroutine (arguments) or  subroutine arguments
+   CBool(expression)  Convert expression to Boolean (True/False) •
+   CByte(expression)  Convert expression to Byte (0-255) •
+   CCur(expression)   Convert expression to Currency (numeric) •
+   CDate(expression)  Convert expression to Date •
+   CDbl(expression)   Convert expression to Double (up to 1.79x10308) •
+   Chr(ChrCode)       Return the string character for ChrCode (ASCII code)
+   ChrB(ChrCode)      Return the string character for ChrCode (Byte code)
+   ChrW(ChrCode)      Return the string character for ChrCode (Unicode/DBCS)
+   CInt(expression)   Convert expression to Integer •
+   CLng(expression)   Convert expression to long •
+   CSng(expression)   Convert expression to single •
+   CStr(expression)   Convert expression to a string •
+  .CreateObject     Create an automation object / run an external command
+  .CreateShortcut   Create Shortcut
+   cscript          Run a VBScript .vbs file
+  .CurrentDirectory Retrieve or change the current directory
+d
+   Date()         The current system date
+   DateAdd        Add a time interval to a Date
+   DateDiff       Return the time interval between two dates
+   DatePart       Return part of a given date
+   DateSerial     Return a Date from a numeric Year, Month and Day
+   DateValue      Return a Date from a string expression 
+   Day(date)      Return the day component of date (1-31)
+   Dim            Declare a new variable or array variable
+   Do..Loop       Repeat a block of statements
+   Drives
+   Drive Map     .MapNetworkDrive - .Enum - .Remove
+e
+  .Echo           Echo text to screen, also StdOut.Write /.Popup
+   End            End a procedure or code block
+   Environment Variables  - Expand - .Delete/Remove
+   Escape(String) Return only ASCII characters from a Unicode string.
+   Eval(expr)     Evaluate an expression
+  .Exec           Run a command
+   Execute        Execute one or more  statements
+   Exp(n)         Return e (base of natural logs) raised to a power n.
+   Exit           Exit a block of code immediately
+f
+   FileSystemObject Work with Drives, Folders and Files
+   Filter         Produce an array by filtering an existing array
+   Fix(number)    Return the integer portion of a number
+   For...Next     Repeat a block of statements a given number of times
+   For Each...    Loop through the items in a collection or array
+   FormatCurrency Format a number with a currency symbol
+   FormatNumber   Format a number
+   FormatPercent  Format a number with a % symbol
+   FormatDateTime Format a Date/Time value
+   Function       Define a function procedure
+g
+   GetLocale()    Return the Regional LocaleID
+  .GetObject      Get an Automation object
+h
+   Hex(number)    Return the hex value of number
+   Hour(time)     Return the hour component of time
+i
+   If..Then       Conditionally execute a block of statements
+   InputBox       Prompt for user input
+   InStr          Find one string within another
+   InStrRev       Find one string within another, starting from the end
+   Int(number)    Return the integer portion of a number
+   IsArray(varname)      Is varname an array?
+   IsDate(expression)    Is expression a DateTime? 
+   IsEmpty(expression)   Is expression initialised?
+   IsNull(expression)    Is expression NULL?
+   IsNumeric(expression) Is expression a Numeric? 
+   IsObject(expression)  Is expression an object?
+   Join           Combine the contents of an array into a single variable. 
+l
+   LBound             Return the smallest subscript for an array.
+   LCase(String)      Return String in lower case
+   Left(String,len)   Return the leftmost len characters of string
+   LeftB(String,len)  Return the leftmost len bytes of string
+   Len(String)    Return length of string in characters
+   LenB(String)   Return length of string in Bytes
+   Log(number)    Return natural log of number
+  .LogEvent       Log an item in the Event log
+   LTrim(String)  Remove any leading spaces from a string expression    
+m
+  .MapNetworkDrive Drive Map     
+   Mid            Return a mid-section from a string
+   Minute(time)   Return the minute component of time
+   Month(date)    Return the month component of date
+   MonthName      Convert a month number to a descriptive Month
+   MsgBox         Display a dialogue box message
+n
+  .Network        Access network resources
+   Now            Return the current Date and Time
+o
+   On Error       Error handling
+   Option Explicit   Force all variables to be defined
+p
+  .AddPrinterConn / .AddWindowsPrConn Add Printer connection
+  .EnumPrinterConnections   List Printer connections
+  .SetDefaultPrinter        Set default printer
+  .RemovePrinterConnection  Remove printer connection
+   Private VarName          Declare a local variable/array variable
+   Public VarName           Declare a public variable/array variable
+q
+  .Quit            Quit
+r
+   Randomize(number)   Initialise the random number generator
+  .ReadLine       Accept user text input
+   ReDim          Resize a dynamic array
+   RegExp         Regular expression search object
+  .RegDelete      Registry, delete
+  .RegRead        Registry, read
+  .RegWrite       Registry, write
+   REM            Add a Comment
+   Replace        Find and replace text
+   RGB(Red,Green,Blue) Return a system color code
+   Right(String,len)   Return the rightmost len characters of string
+   RightB(String,len)  Return the rightmost len bytes of string
+   Rnd            Return a random number  
+   Round          Round a number to n decimal places
+   RTrim(String)  Remove any trailing spaces from a string expression
+  .Run a command
+s
+   Second(time)   Return the second component of time
+   Select...Case  Conditionally execute a block of statements
+  .SendKeys
+   Set variable = object   Assign an object reference
+   SetLocale(LocaleID)     Set the Regional LocaleID
+   Sgn(number)             The sign of a number
+  .Shell + Shell.Application objects/methods
+  .ShellExecute   Run a script/application in the Windows Shell 
+   Shortcut create .CreateShortcut
+  .Sleep
+   Space          Return a string consisting of spaces. 
+  .SpecialFolders Path to Desktop,Start menu, Programs...
+   Split          Parse a string of delimited values into an array
+   Sqr(number)    Square root
+   StrComp        Compare two strings
+   String         Create a string with a single character repeated
+   StrReverse     Reverse a string
+   Sub            Declare a sub procedure
+t
+   Time()         The current system time
+   Timer()        The number of seconds since midnight
+   TimeSerial     Construct a Time value from Hours, Minutes and seconds
+   TimeValue      Convert a string to a Time value
+   Trim(String)   Remove leading and trailing spaces from string
+   TypeName       Return variable type (variant subtype). 
+u
+   UBound         Return the largest subscript for an array dimension
+   UCase(String)  Uppercase String
+   UnEscape(Str)  Return Unicode characters from an escaped ASCII string
+w
+   Weekday        Return the day of the week (1-7)
+   WeekdayName    Return the named day of the week
+   While...Wend   Conditionally repeat a block of statements
+   With           Assign multiple properties of an object
+   Year(date)     Return the year component of date (1-12)
+   ' Remark       Add a Comment
+• All VBScript variables are variants the conversion functions set the variant subtype (an internal flag indicating the DataType) .
+
+Syntax and Examples
+Docs.Microsoft.com - VB Script language reference
+Other sources of help.
+This page contains all the built-in VBScript functions. The page is divided into following sections:
+• Date/Time functions
+• Conversion functions
+• Format functions
+• Math functions
+• Array functions
+• String functions
+• Other functions
+Date/Time Functions
+Function
+Description
+CDate
+Converts a valid date and time expression to the variant of subtype Date
+Date
+Returns the current system date
+DateAdd
+Returns a date to which a specified time interval has been added
+DateDiff
+Returns the number of intervals between two dates
+DatePart
+Returns the specified part of a given date
+DateSerial
+Returns the date for a specified year, month, and day
+DateValue
+Returns a date
+Day
+Returns a number that represents the day of the month (between 1 and 31, inclusive)
+FormatDateTime
+Returns an expression formatted as a date or time
+Hour
+Returns a number that represents the hour of the day (between 0 and 23, inclusive)
+IsDate
+Returns a Boolean value that indicates if the evaluated expression can be converted to a date
+Minute
+Returns a number that represents the minute of the hour (between 0 and 59, inclusive)
+Month
+Returns a number that represents the month of the year (between 1 and 12, inclusive)
+MonthName
+Returns the name of a specified month
+Now
+Returns the current system date and time
+Second
+Returns a number that represents the second of the minute (between 0 and 59, inclusive)
+Time
+Returns the current system time
+Timer
+Returns the number of seconds since 12:00 AM
+TimeSerial
+Returns the time for a specific hour, minute, and second
+TimeValue
+Returns a time
+Weekday
+Returns a number that represents the day of the week (between 1 and 7, inclusive)
+WeekdayName
+Returns the weekday name of a specified day of the week
+Year
+Returns a number that represents the year
+ 
+ 
+Conversion Functions
+Function
+Description
+Asc
+Converts the first letter in a string to ANSI code
+CBool
+Converts an expression to a variant of subtype Boolean
+CByte
+Converts an expression to a variant of subtype Byte
+CCur
+Converts an expression to a variant of subtype Currency
+CDate
+Converts a valid date and time expression to the variant of subtype Date
+CDbl
+Converts an expression to a variant of subtype Double
+Chr
+Converts the specified ANSI code to a character
+CInt
+Converts an expression to a variant of subtype Integer
+CLng
+Converts an expression to a variant of subtype Long
+CSng
+Converts an expression to a variant of subtype Single
+CStr
+Converts an expression to a variant of subtype String
+Hex
+Returns the hexadecimal value of a specified number
+Oct
+Returns the octal value of a specified number
+Format Functions
+Function
+Description
+FormatCurrency
+Returns an expression formatted as a currency value
+FormatDateTime
+Returns an expression formatted as a date or time
+FormatNumber
+Returns an expression formatted as a number
+FormatPercent
+Returns an expression formatted as a percentage
+Math Functions
+Function
+Description
+Abs
+Returns the absolute value of a specified number
+Atn
+Returns the arctangent of a specified number
+Cos
+Returns the cosine of a specified number (angle)
+Exp
+Returns e raised to a power
+Hex
+Returns the hexadecimal value of a specified number
+Int
+Returns the integer part of a specified number
+Fix
+Returns the integer part of a specified number
+Log
+Returns the natural logarithm of a specified number
+Oct
+Returns the octal value of a specified number
+Rnd
+Returns a random number less than 1 but greater or equal to 0
+Sgn
+Returns an integer that indicates the sign of a specified number
+Sin
+Returns the sine of a specified number (angle)
+Sqr
+Returns the square root of a specified number
+Tan
+Returns the tangent of a specified number (angle)
+Array Functions
+Function
+Description
+Array
+Returns a variant containing an array
+Filter
+Returns a zero-based array that contains a subset of a string array based on a filter criteria
+IsArray
+Returns a Boolean value that indicates whether a specified variable is an array
+Join
+Returns a string that consists of a number of substrings in an array
+LBound
+Returns the smallest subscript for the indicated dimension of an array
+Split
+Returns a zero-based, one-dimensional array that contains a specified number of substrings
+UBound
+Returns the largest subscript for the indicated dimension of an array
+String Functions
+Function
+Description
+InStr
+Returns the position of the first occurrence of one string within another. The search begins at the first character of the string
+InStrRev
+Returns the position of the first occurrence of one string within another. The search begins at the last character of the string
+LCase
+Converts a specified string to lowercase
+Left
+Returns a specified number of characters from the left side of a string
+Len
+Returns the number of characters in a string
+LTrim
+Removes spaces on the left side of a string
+RTrim
+Removes spaces on the right side of a string
+Trim
+Removes spaces on both the left and the right side of a string
+Mid
+Returns a specified number of characters from a string
+Replace
+Replaces a specified part of a string with another string a specified number of times
+Right
+Returns a specified number of characters from the right side of a string
+Space
+Returns a string that consists of a specified number of spaces
+StrComp
+Compares two strings and returns a value that represents the result of the comparison
+String
+Returns a string that contains a repeating character of a specified length
+StrReverse
+Reverses a string
+UCase
+Converts a specified string to uppercase
+Other Functions
+Function
+Description
+CreateObject
+Creates an object of a specified type
+Eval
+Evaluates an expression and returns the result
+IsEmpty
+Returns a Boolean value that indicates whether a specified variable has been initialized or not
+IsNull
+Returns a Boolean value that indicates whether a specified expression contains no valid data (Null)
+IsNumeric
+Returns a Boolean value that indicates whether a specified expression can be evaluated as a number
+IsObject
+Returns a Boolean value that indicates whether the specified expression is an automation object
+RGB
+Returns a number that represents an RGB color value
+Round
+Rounds a number
+ScriptEngine
+Returns the scripting language in use
+ScriptEngineBuildVersion
+Returns the build version number of the scripting engine in use
+ScriptEngineMajorVersion
+Returns the major version number of the scripting engine in use
+ScriptEngineMinorVersion
+Returns the minor version number of the scripting engine in use
+TypeName
+Returns the subtype of a specified variable
+VarType
+Returns a value that indicates the subtype of a specified variable
+
+The wscript.Shell + Shell.Application objects
+Provides access to OS Shell methods.
+Syntax 
+      Set objShell = CreateObject("Wscript.Shell") 
+
+Methods
+   .AppActivate      'Activate running command.
+   .Run              'Run an application
+   .TileVertically   'Tile app windows
+   .RegRead          'Read from registry
+   .RegDelete        'Delete from registry
+   .RegWrite         'Write to the registry
+
+
+Syntax 
+      Set objShell = CreateObject("Shell.Application")
+
+Methods
+   .CanStartStopService("ServiceName")   'Can the current user start/stop the named service?
+   .CascadeWindows      'Arrange app windows
+   .EjectPC             'Eject PC from a docking station
+   .Explore(FolderPath) 'Open a folder
+   .FileRun             'Open the File-run dialogue
+   .GetSystemInformation("PhysicalMemoryInstalled")  'Physical memory installed, in bytes.
+   .IsServiceRunning("ServiceName")  'Check if a Windows service is running
+   .MinimizeAll         'Minimize everything
+   .NameSpace("C:\\")   'Create an object reference to a folder
+   .ServiceStart("ServiceName", true)  'Start a windows service
+   .ServiceStop("ServiceName", true)   'Stop a windows service
+   .SetTime             'Open the set time GUI
+   .ShellExecute        'Run a script or application
+   .ShutdownWindows
+   .TileHorizontally   'Tile app windows
+   .TileVertically     'Tile app windows
+   .ToggleDesktop      'Show/Hide Desktop
+   .TrayProperties     'Display the Taskbar/Start Menu Properties
+   .UndoMinimizeAll    'Un-Minimize everything
+Example
+Dim objShell
+Set objShell = WScript.CreateObject("WScript.Shell")
+objShell.Run "C:\Demo"
+Set objShell = Nothing
+“It is possible to store the mind with a million facts and still be entirely uneducated” ~ Alec Bourne
+Related:
+.AppActivate - Activate running command.
+.Application BrowseForFolder/Open
+.Run a command.

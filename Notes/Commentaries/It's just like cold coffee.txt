@@ -1,0 +1,45 @@
+October 17, 2026.
+Erel.
+
+1.
+Hello. So, I'm a programmer. For a long time, I never asked help from an AI model to code for me. I believed in my hands.
+I wanted moments with my projects. I want no one to sit down and care for my projects, when they're not the one who raised my projects from the very start.
+I worked like that for a very long time. Almost 6 years. Then, I started managing larger projects, interconnected include networks, and breaking old habits.
+When a program is small, you can write it using one file. When a program grows, you will have to separate it into multiple files. When you have multiple programs needing the same functionality or systems, you will need to make the common systems available to multiple programs and ensure that the system can handle any demand that the said programs may bring to the table.
+I transformed typical function calls for my entire game library into a system that can support function callbacks. Not everything had to know what it is made for. It can just know its general purpose and not how the said purpose will be done exactly.
+I transformed a list of spells for a game into a spell tree. Now, players do not have to scroll through a long list or memorize the number of a spell. They can simply go to the fire branch, to the defense branch, and choose wall of flame, for example.
+I even made a translation system that will allow languages to be defined in files. That way, languages can be loaded and be more expressive. If every expression is not hardcoded, they can be modified easily, because there is no code obstructing them.
+Those things made me happy. The system is working, and I taught it to work. The system is strong enough to stand on its own. It has effectively transformed from a plant to a tree.
+Now, I am facing several more old habits that I would like to break, so that my projects will keep growing further.
+I want to transform my keyboard and screen gesture systems from constant-poling to event-based.
+I want to transform separate arrays into a 2-dimensional array, so that looping through them will be scalable. Expanding or collapsing the game world will not cause instabilities in the system.
+The problem? My mind has thought for a long time and it has less energy to thinknow compared to what it has before.
+Plus, college has started for me. I also found an AI agent that can work for more than 20 minutes, and minutes of work always meant competancy for me.
+Most AI tools work for seconds and they will have answers that are good in most cases. 20 minutes of work from an AI tool means that the work was taken seriously. Even so, it was still faster than anything I could have done, so it was a bit strange to watch it work on the projects I have raised.
+I relied on AI to make a new game engine that I do not feel like using, yet. I used it to make me 81 new chapters for my unpublished book and corrected its mistakes. And now, I used it to make improvements for my game library, asking for a change log that lists all the changes so I can be acquainted with them quickly.
+I feel like I don't know what I'm doing, even though I have a general idea of what I wanted. I used to be the one doing the programming, and I never imagined that I would accept help from an AI agent.
+But I realized that there are times when you cannot think as much as you did before, and sometimes, you have to explore other methods. I don't know what to feel about that. I feel scared.
+I have a question. I asked my friend this question, the same friend who introduced me to the AI agent I am using. He is not responding yet, so I am asking it here, in my personal notes.
+I don't want optimism or emotional plans. I don't want to hear that there is nothing to fear or that it is completely normal. I just want answers without asumptions, steps to do, or interpretations.
+If AI is a pencil, what does it mean for me using it to write? Does it take away my opportunity to write? Does it make me not the soul creator of my projects anymore? Do they still belong to me? Can I still look at them and be proud of them?
+My relationship with my projects has always been personal. And now, feeling a bit mentally weakened by both college and prolonged activity, someone, or something else, is sitting on the table with my projects. What does it mean for me, the one who used to care and spend time with his almost children?
+Can I make them mine, even though they're given to me? Can I be proud of them knowing that I did not stay with them from start until the end? Can I be proud of them even though I used a shortcut to make them grow?
+
+2.
+I found a weakness. I was overprotective of my projects. I remembered an experienced I had 9 years ago, before I ever programmed.
+Back in 2017, I have met a friend who loves music just like I do. I told him that I compose music. He began to ask me to compose music for him. I provided him some compositions, and I did not hear word about where he would publish them or if he gave me credit for helping him.
+He would disappear, and is only available when he wanted my help. I feel that he was using me, so after asking my mother for advice, I blocked him and he did not reach out to me ever since. I told myself that if necessary, I will work alone to protect my projects, because
+they are dear to me. They are like my children. They came from my hands, my mind, and my heart. Yes, I know that not every human is bad, that there are people I can trust, but I know that I must not trust just anyone. I need to balance the safety of my projects with the request of others.
+That reason faded into the background because I came to enjoy moments with my projects. I came to enjoy watching their bugs, searching their lines to fix them, and spending some time playing with them, knowing that I struggled and I overcame.
+Now, the AI agent has taken that right for struggle away. When I eventually make a project and it is full, I would not feel like I climbed the entire mountain. I would feel like I rode a helicopter to get there, and the only thing I did was direct the vehicle.
+I got to where I need to be, but in a different way. I felt scared of that. Not just because I came to enjoy the mountain, but also because I fear that people will share the rode and prevent me from climbing further.
+So, what does this mean? When I envision my coding process as a physical journey, it becomes less abstract and easier to imagine. Ultimately, riding a helicopter does not matter. In the physical world, walking for miles is painful, but you get to spend time with nature and clear away your worries. But a helicopter is fast and noisy.
+But logically, if half of my life is dedicated to college, should it not be a problem if I chose a helicopter over a mountain to reach the peak? Should it not be permitted? If only I can allow myself to enjoy the journey as much as I did with walking down the road myself, that would fix all my problems.
+But then, that is not as easy as I think it to be. I don't know when I will solve this question. I may find myself wondering about it for a long time.
+
+3.
+My mind brought me to a different scenario. I just finished a college task and I wanted to drink starbucks, so I ask a friend to pick me up and we went to starbucks through his car, even though I would have prefered waiting for a tricycle, paying for the services, and standing alone while waiting for my order.
+there are just moments when you have choices that will take you to your destination faster, and there is no harm in taking it when it is offered. Not taking an offer is rejecting a possible blessing, and I believe that blessings are what makes life more interesting.
+So, yes, I believe I can accept the existence of my AI agent. I believe I can have fun with it. I believe I can still have moments where I would want to struggle and understand the system, and moments where I just want to see a system appear out of nothing. Both of them can exist properly.
+I will not always enjoy every moment of it. There is a certain pain during debugging, and a certain sadness from taking shortcuts and missing out on gaining personal experiences. But I can grow to deal with them. Those are choices I must learn how to make well.
+

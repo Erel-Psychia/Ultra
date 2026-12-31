@@ -1,0 +1,33 @@
+May 30, 2026.
+The lifetime of a game.
+To build a system that can support any game, the system must use event driven programming.
+
+1.
+Program loads interface and configuration.
+Program runs loop.
+Game saves configuration.
+Program closes.
+
+2.
+One of the important things to load is the main menu.
+Each menu item has an action attached.
+The action changes the program loop.
+The menu can optionally reopen for later use after the action is complete.
+
+3.
+One of the actions is responsible for setting up gameplay.
+During gameplay, the program loop revolves around the game.
+There are keys that can press the pause button.
+There are keys that can close the game.
+
+4.
+The pause button has an action that stops every sound, timer, and other game elements.
+The pause button can clear the program loop.
+The pause button opens the pause menu.
+The pause menu has an action that can reset the entire game.
+
+5.
+The game system must accept the fact that it does not know everything that may happen in any given game.
+The game system must provide a common event that can be used for all games.
+The game system must listen to important events such as program loading, program looping, and program closing.
+All games without knowledge of what might happen should use event driven programming.

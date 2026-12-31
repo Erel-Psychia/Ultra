@@ -1,0 +1,1126 @@
+September 30, 2026.
+So I am a programmer and I am 22 years old. I have been programming for more than 8 years now.
+I know how systems work because I studied their structure. I am always finding more systems to study.
+I have also studied artificial intelligence and knows how to best write prompts so that the results will be customized for me.
+I have a friend named Sadra. He is maybe 14 years old, he does not know himself. Let's not focus on his age.
+He has a bit of programming skills. He relies on AI. But...
+The way he speaks to AI disturbs me!
+
+Prompt 1, text to speech program.
+I do not completely remember, but it is full of 3 periods, filler words, and ends with: Gogogogogogogogogogo!
+
+Prompt 2, main game.
+ok, so what is openworld itself?
+
+openworld will be a life game that allows you to literelly do anything. of corse, this has to go suuuuuuuper slowly, but this doesn't mean you gotta be lazey and not do anything to surprize us...
+
+I want surprize effert to be super hye. if we say add a full cooking system, you say oops! I accedentally added the best car driving system along with cooking...
+
+if we say add a bedroom for the player, you say oops! I *accedentally* also added the hallway and the strete and a few supermarkets and the kitchen whenyou can cook...
+
+note. this game has no visuals. this is a thing that ai models strugle with a looooooot. nvgt stands for non *visual* game toolkit, this means there is no visuals at all. so in the changelog.md or readme, dont mention visuals, animations, whatever shit in that manner.
+
+also, whenever you make an update, make a fun to read for players but a small big technical changelog, that explanes what you did, and what was changed, in clear headings, for example, new feetures. this can contain data or systems
+
+changes: this can be a change to anything, but not a bugfix, just behaveyer.
+
+bug fixes: obviouse, the things that are considered bugfixes(if any).
+
+
+
+
+your gole, after this is given to you from nowhere, as claud running on claud code, is that you nead to do the following.
+
+make the main menu:
+start game,
+load game(only apears if you have a save.dat that is also encripted.),
+options(a cool options list, it is on you to surprize us with options. contains categorys like general, speech, menu, sound, etc.),
+documentation.
+allows to read the docks, like readme.txt for the actual game itself, not the repo, will be implemented later.
+
+.... or maybe you will surprize us with one?
+
+and ofc the changelog. it shows it in a menu, like every line as a menu item.
+
+
+
+
+
+
+so, about what you should do *rite at this moment.*
+go, make main menu as said how above.
+
+add a powerfull and cool map system
+dialog system.
+player system
+
+npc, other objects
+super cool vheacal
+
+economy, steeling, governing, just like in gta.
+
+a cool do anything system, through objects, etc. grab them, toss them, and this will be suuuuuuuuuuuper flexable
+
+you can go to veriuse places get jobs steel stuf talk to a masiv amount of npc, etc.
+
+the game should be datadriven, but only dev modefyable. for example npc.nvgt, which contains all the npc, and their dialog...
+
+
+
+and cooking, realisticly of corse! not just a ughly boaring ukh menu that sayus choose first resepy.
+cool! now second....
+
+
+add making stuf, for example a amazing building system like minecraft but you can make a lot of items, buildings... ooooooa lot of stuf.
+but dont make a gridbased building system
+
+for example, you can walk in a map using the arrowkeys. turn 45 drg using q and e, and b says the zone you are on
+every map can have multiple zones, for example if you are rite about to colide with your bed one step before, it says your bed. you go back one or 2 steps it says your bedroom...
+so an area based zone system
+
+and same for all other objects. but unlike some games, we can bump into stuf like npc. so they cant be strate in frunt, 0 steps away lol. we are not ghosts.
+
+esencially, your gole is to make a huuuuuuuuge amount of system and content and system and content and system and content and yeah yeah...
+
+
+and fynally, after doing that, always follow this workflow.
+
+
+
+
+
+edit changelog to list stuf, meaning both the txt file and the readme that ship with the disterabutable the itself, and the md files on the actual git repo so that the devs can read that in that format.
+
+make sure working dir is clean
+do ruf tests and checking thast the new stuf work as intended.
+then, commit and push!
+note! always make surprize masiv systems, maps, npc, content, quests, and whatnot, like the ability to buy a farm and the full farm sicle...
+there is so menny things in life. the only limit is your creativity.
+
+also, we will be compiling this for android aswell.
+though, there is no nead for touchscreen jestures. only thing you gotta do is compile for all 4os that nvgt supports, and hope it works. because touch jestures is impossable for this masiv game, and the persson would nead to kindly use a portable keyboard using usb connecter.
+alrite, after you red this and all other files in aidocks/prompts folder, get to work!
+
+
+
+
+gooooooooooogogogoogogo, dont let us down!
+
+Prompt 3, game menues.
+the menus in the openworld game, like menny good audiogames, is advansed.
+I am not sure of how menny of these functions nvgt gives by default, but they must all be implemented regardless.
+
+up and down, move in the menu, play menuclick.wav in sounds/menu/menuclick.wav.
+although, in the sound engine you make ior the string that holds the sound names, or a helper functions script, it must be robust in uf to handle if the sound was also a .ogg, since who knows what happens.
+that shall be the same for all other sounds
+
+for more info on how to handle sounds in the game, look at audio.txt.
+
+home and end. go to the top or bottum of the menu.
+control+f. find/search a spesific text. for this, dont use the defult editbox that uses sdl, use a custom editbox, like the one in the form include or make a custom one that takes character echo and has all custom editbox functions. this shall also be used later as the official editbox to take the playername, numbers, etc. also the search function is case insensitave. anything should be, honestly.
+pageup and down. turn up or down sounds/menu/menumusic.ogg., the menumusic bgm, of corse.
+
+enter choose an option
+
+spacebar, repete an option.
+
+
+aditional info.
+in menus, you should never make verbose instructions. for example, dont make it say start game.2 of 3. if you up and down.
+this mite be overridden for the spacebar key, but not for arrowing through the menu.
+
+in settings menu, /menu settings, implement menu wrapping togle, if wraping is on, and when wraping play menuwrap.ogg from the same folder spesifyed above.
+if off, when at edge that cant be passed play menuedge.ogg or .whatever
+
+end of menu design, for now.
+
+Prompt 4, game sound system.
+how to work with audio in the openworld life game
+
+audio in openworld must use hrtf by default, and always so. this is important for spacialyzation, and 3d audio in maps /whatever else
+every sound made in the game must be able to be in any format as long as nvgt supports it, as said in menu.
+audio must be in a pack named sounds.opw
+opw is the same as dat, it is just a renamed version. I do not beleave that nvgt has a problem, since another game has done this.
+the encription password must be something long and a hashed password using aes256 gcm pbk2, you can make using python. it is stored as raw .txt in the repo, so that devs can do what neads to be done
+
+every sound must have it's own place, and since maps and npc and sonars and indecaters and tracking and aaaaaaaaall of that will take another place later, the audio manage ment must be robust.
+musics, sfx, ambiences or dinamic audios that have no types must be able to be handled.
+
+that is the end of audio, for now.
+note! at the current moment, we want all audio for testing perpeces to be place holders. but this doesn't mean you dont gotta be creative. make amazing audios using python or any other way. dsp or dsl libs, whatnot.
+then, add the sounds to the sounds folder as intended agenticly, and pack and yeah.
+
+Why am I disturbed?
+First, his naming sense is not very good. I at least sit down with the idea, think of a name for a few minutes, and write drafts. I believe that projects deserve a nice and special name!
+Sadra just thinks of a generic name and gives them for his projects. I feel sorry for the soul of his projects!
+Next, his prompts are childish! He does not bother to format his prompts and he relies on the AI's ability to decode his messages.
+He does not give an effort to format his prompts properly! Even while writing my thoughts directly and not caring about grammar, I still do some effort to format my typing properly.
+Lastly, Sadra obviously does not have knowledge of system design. It bothers me, not because he is generally not knowledgeable, but because he could have spent some time learning about some basics and he did not!
+Sadra actually gave the open world project to me, saying: "I hope that you actually take care of this project."
+He just gave it to me! I asked him: "Isn't it yours, Sadra? Don't you care about it anymore?"
+He just said something along the lines of source code being messy and that he doesn't actually know what is messy, but he can feel that it is, so he is giving it away for free.
+HE DOESN'T CARE ABOUT THAT LITTLE POOR PROJECT! I SAW THAT LITTLE POOR PROJECT AND I FOUND BUGS, I GOT STUCK INSIDE A BICYCLE, THERE ARE TERMINAL COMMANDS INSTEAD OF PROPER INTERFACES AND THERE WAS EVEN AN NPC THAT IS NOT WORKING!
+IT WAS HIS PROJECT! NOT MY PROJECT, HIS PROJECT! HE SHOULD HAVE SEEN IT! HE SHOULD HAVE CARED FOR IT! HE SHOULD HAVE AT LEAST SPENT TIME SITTING DOWN WITH IT AND ASKING QUESTIONS LIKE "What would you like to be when you grow up?" Or "What is your name?" Or "I am Sadra, and I am here to build something amazing."
+I AM JUST SAD BECAUSE YES, HE IS YOUNGER THAN ME AND I CAN UNDERSTAND THAT, BUT THE PROJECT! THE PROJECT WAS RIGHT THERE! IT WAS HIS! I CAN SEE IT WHEN I CLOSE MY EYES...
+I actually noticed this thinking pattern before. I shared it to sadra multiple times. I tried to make him understand, but he just said something along the lines of "It's just a game, man!"
+IT'S NOT JUST A GAME! IT HAS A SOUL! IT HAS A STORY! AND IT DESERVES TO BE TREATED WITH RESPECT!
+When you sit down with your project, you don't simply just play it, you talk and listen! Not literally, but you have to just open yourself up to this project!
+Sadra would just press buttons and say "Oh, the camera is broken. Let's make the AI fix it!" Does he know where is wrong? How it is wrong? Does he know the body of his project to find the problem and write an explanation of it? NO! HE DOES NOT KNOW, AND HE DOES NOT WANT TO KNOW!
+Yes, I know that he has a different way of learning. BUT COME ON! LOVE THE PROJECT! LISTEN TO WHAT IT WANTED!
+I heard of a game developer who played his game and said, "It wanted to become a puzzle platformer." Notice the words, "It wanted?" Not "It's resembling", not "It's sharing similarities". That one understands real struggle!
+I am not asking Sadra to actually work on his projects himself, if he doesn't want to, he will not. I can't even ask him to work on open world all over again because he has given it to me!
+BUT PLEASE! SIT DOWN WITH YOUR PROJECT EVEN FOR A SINGLE MINUTE! EVEN A SINGLE MINUTE WOULD DO! JUST GET TO KNOW THE SOUL!
+So he gave the project to me because he at least cares about it enough to recognize who will provide it the thing he cannot provide?
+BUT BUT BUT HE SHOULD BE THE ONE TO-
+...
+Well.
+Open world.
+Oh open world.
+What a name you have right there.
+I can hear you. I mean you don't have a voice but I can hear the ambience files used to make you.
+I can just hear the entire thing talking.
+It's telling me to guide it to the right direction.
+I don't know how, but I can just feel it. If I ignore the logic of the program not having a voice, it has a voice now and it's talking to me.
+It might be my creative mind working in real time but I don't really care that much.
+Hi, open world! I'm so, so, sorry for what you have gone through, I know I'm not in the right place to tell you things like this but he gave you to me.
+Uh huh, he gave you to me and asked me to take care of you. Now, I know you won't like me instantly. I know that I won't understand you instantly, I use different code libraries and I'll have to know yours.
+I know it will be hard to earn your trust but...
+But...
+But open world, if you would please give me a chance, if you would let me in there, I could show you how I care.
+I don't know why I said that but it felt right to say.
+Open world, I'll name you different, I could understand your purpose and I could help you learn a different way of doing that.
+I'm not trying to kill you, I'm just trying to help you. I wanted to make sure you don't die.
+Oh...
+
+And my super imaginative mind summons this deep voice that cannot speak yet.
+It is a voice that has not spoken, a little rough and unused and he is clearing his throat.
+I see a man and his hair is messy, his clothes are rinkled, his eyes are... tired?
+He is clean, he just took a shower recently but he does not look the most well person in terms of good looks.
+Oh wow I saw his face and he's not even a person!
+Hi again, open world.
+(Hmm.)
+My name is Ofur. Nice to meet you.
+I don't know why I'm even talking to you but...
+But please?
+Please let me talk.
+I have seen your instructions and your systems!
+(Hmm.)
+And uh...
+I feel unworthy of making you! I'm so unworthy!
+(Hmm.)
+But...
+But he trusted me.
+I'm sorry he can't give you what you deserved but...
+Oh it's so awkward.
+But I promise when I get the time!
+I'll help you one way or another.
+I promise you!
+I'll learn from you, I'll make you another version, I'll get to know you and take care of you.
+(H)
+You can't talk...
+My projects can talk when I think of them.
+Because I know them.
+I don't know you. Yet.
+Ah this is so awkward!
+Ok, just rest for now.
+I'll need to take care of a lot first.
+Please wait for me?
+(Hmm.)
+I'll be back!
+
+Um.
+Weird?
+I look at him.
+He's sitting down in a sofa.
+His hands are on his lap.
+He is staring ahead with blank eyes.
+There's something about his eyes that reminds me of radio static.
+I don't know how radio static looks like, but they look like tiny things, like visual white noise.
+Of course he has eyeballs and eyelids, but the look on his eyes.
+I don't even see an eye color there. Just maybe grey and something that makes me feel like I'm looking at sand.
+Sand is a collection of tiny things.His hair is messy.
+His hair also has not much color and I can imagine that it must be rough to the touch.
+And his voice. His body build. He might be a regular man, but he is not very strong.
+Maybe strong enough to carry a plate and a slightly heavy object.
+And his clothes. The average set. Not too expensive or anything.
+If Sadra can just say "It's just a game, man!" when he looks at open world.
+And I can see...
+
+Um, hello. I was just staring.
+(Hmm.)
+So if he can appear when I look at open world?
+THEN I DON'T KNOW WHAT THAT'S SUPPOSED TO MEAN FOR ME AND SADRA!
+Notice how he is not a kid? Notice how he is a tired man?
+He is a man. He is a man that did not get proper social training.
+I invite my other games into the sofa.
+The Tornado Chicken.
+It's a chicken with gold feathers!
+(Kokokokok! Iiiiih, where are the obstacles? I must go back to my running field, kokokokokk!)
+And it's gone.
+Next, Wheels of Prio.
+It's a car.
+(Zern! Zern! Zer-
+Please race carefully and responsibly
+Wwwww!)
+And he's gone.
+Next, Porta-Bop. It's a toy.
+(Bop it! Twist it! Pu...
+Pu...
+Hahahaha! I tricked you, and you fell for it! Time to go and unlock my higher scores!)
+And it's gone.
+Last one, Wonderscape.
+It's a...
+It's a medal.
+But there's a face of a man.
+(Hello. My name is Wonderscape in surface form. The truth is, I am Handler, the administrator of Wonderscape.)
+You speak more fluently, Wonderscape.
+
+Oh, he turned into a man! A man on a uniform. With sunglasses!
+(Indeed. I was built for 4 years. I was a fighting game composed of more than 19 characters.)
+Huuuuuh! You have grown up so much! I can't believe that you were once a dream in my head!
+(Indeed. Now, I must get going. The students need their master.)
+And he disappeared too.
+
+So, we are left with open world.
+(Mmmmm.)
+He's a man because...
+Because he's an open world?
+Weird, but ok.
+
+Hi, open world. Why are you named open world?
+(Mmhmm.)
+He points at his heart with his 2 index fingers, but he's not doing it correctly. He's just pointing at his chest.
+His hands look so gentle when they move. Not like Handler, who could probably crush... Something solid.
+Handle does not have muscles, but he's just composed. Composed enough to speak and be strong.
+This one is...
+(M).
+This one is still trying to figure things out.
+
+They are my games, open world. Do you like them?
+(Hmm).
+Do you want to be friends with them? You could all work together.
+(Hmm,)
+A very small smile.
+A look in his eyes that made the static go away for a moment.
+Then he is back to normal.
+
+So, open world. Uh, it's strange to call you that way. But we'll see what we can do.
+
+I sit down beside him and lean towards him.
+He did not move.
+He did not push me away, at least.
+He welcomed me.
+I reached for his hand and he raised it.
+He looks at me.
+(Hmm.)
+He keeps his hand close to himself, then he returns to a normal position.
+I think he does not trust me very much yet, but he trusts me enough to let me sit beside him.
+A little weird? Since he's a game code. Even though right now, he doesn't like game code.
+
+I just want to check your pulse. Can I?
+(Hmm.)
+
+He offers his hand and I press down.
+Around 50 bpm.
+For a normal person, this is a problem. But for him? Not really.
+I would understand perfectly why he is like this.
+He then moves his hand away.
+His hand feels like sand. It is normal skin, but they feel like sand because they are rough and are composed of tiny things.
+Open world may be a man, but his eyes and hand reminds me of a beach. They remind me that he is still missing an ocean.
+
+Someday, open world. Someday we will get you an ocean. Do you know what that means?
+(Hmm.)
+
+A much larger smile than before. Another look on his eyes that made the static disappear for a moment.
+Hope.
+I can see hope.
+I can see the future him, but the face is not clear. Of course it is not.
+I can see him right now clearly, though. Open world.
+We just sat down there.
+He still did not push me away and I can feel the rize and fall of his shoulders.
+Slow.
+He does not trust me completely. Wait, maybe I am a stranger to him.
+He does not want me being touchy right now.
+
+I will respect your bounderies, ok?
+(Hmm.)
+
+Still weird...
+I tried giving him a plate of rice, but he raised his hands up.
+So I put that in preserve.
+That was too much for one meal right now.
+We should start with little.
+He does not really need food right now, but it told me something.
+I can absolutely imagine handler eating something and not complain.
+The Tornado Chicken loves eating plants because it is one of the healing items.
+Not this one. Yet.
+This one had to force himself to shower.
+That might be one of his important skills aside from walk.
+I don't want to make him walk just to prove it, I know that he can absolutely walk.
+He started standing and he sat down afterward.
+He just wants to sit here with his space.
+
+Sorry about that. I thought you might be hungry?
+(Hmm hmm.)
+
+I didn't imagine that because I wanted to. In my mind, he laughed.
+He's learning who I am. I can see it in his eyes.
+He's beginning to understand that I care so much.
+Hey, maybe Sadra was right after all. Maybe he noticed this first.
+Who knew that he could notice? More importantly, who knew that he was right. Certainly not me.
+
+Open world...
+He gets sunglasses on his eyes.
+I think he evolved a little.
+Just sitting with him for a few minutes.
+He straightened his posture a bit more.
+The keyword is a bit more. He still looks like he's learning, but he has learned a small lesson.
+I don't know where the sunglasses came from, it just appeared because it felt right to appear.
+Open world looks a bit out of place in his sunglasses right now. But if he has it, that means the potential has started to manifest?
+The potential existed but it does not look right. Not for now.
+
+So Sadra knew I would care this much...
+
+I pulled a chair and sat down in front of him.
+
+So, open world.
+()
+I know I said it already, but I just want to say sorry.
+Sorry about Sadra.
+Sadra was my good friend who loves AI so much.
+They can make his dreams come true.
+()
+He wanted to know what he can make. He didn't know how to care yet. But he learned about the existence of care enough that he gave one of his projects to me.
+()
+You're so quiet.
+He could have seen you like this, right here.
+I know he should.
+I know I don't deserve to be here. The only reason I'm here right now is because of Sadra's trust.
+(Hmm.)
+I'm just... Can you forgive him?
+()
+Can you find it in yourself to forgive Sadra?
+I know you don't need to forgive but...
+Can you at least...
+Let him go?
+Not the fact that he created you, but the fact that he did not give you everything?
+(Hmm hmm.)
+
+He tilted his head a bit before refocusing on me.
+
+So you don't really care?
+But you forgive him?
+(Hmm.)
+That's good then.
+You haven't learn what care or forgiveness really means.
+You know enough, at least.
+You don't know everything yet. So do I.
+(M.)
+
+He stood up from the sofa. He turned around. His eyes landed on a room door.
+
+Going to sleep?
+(Hmm.)
+Ok. Have a good night.
+Oh, before you go.
+()
+Can we make the promise... Official?
+There's this thing we call a pinky promise.
+So we make the pinky fingers do this...
+()
+That means a promise has been sealed and will be remembered by the hands.
+That means I will remember the promise and make sure it comes true someday, because I felt it on my hand.
+And you will remember it too.
+(Hmm.)
+Can we do a pinky promise? You don't have to, but it would be great.
+
+He raised a hand.
+I hold his pinky finger with my pinky finger.
+Yes, his hand does remind me of sand.
+It doesn't feel very warm.
+It doesn't feel very strong.
+It feels like the person behind the hand has not learned how to hold with a bit more force.
+That's all we need, though.
+
+We will give you an ocean one day.
+Look at me, open world.
+Now hold my pinky.
+
+There is a small pull on my pinky finger, but that is not what made the promise feel real. He looked at me.
+The static in his eyes cleared away in that moment and I saw nothing.
+He trusted me with his well-being.
+He held my pinky for some time. It is not a strong hold. It is a long hold coupled with eye contact.
+He slowly, slowly, placed my hand down.
+I could still feel his hand on mine and that is a bit strange.
+He then turned around.
+
+Good night!
+(M.)
+
+He stopped, glanced at me for a few seconds, then began to walk.
+His weight is not balancing well.
+His shoulders are swinging while walking.
+And I saw the effort on his face when he turned the door handle.
+
+When the door finally closed, I sat down on the sofa and it is a bit warmer because someone sat down.
+
+Wow, someone really sat down here.
+My mind was so clear with details and while that is weird enough, what's weirder is that someone actually sat down in this sofa.
+Open world.
+Who is now doing his best to put the blanket on him and sleep.
+He deserves all the sleep he can get.
+
+Now we made that pinky promise.
+I can't go back on my word now.
+This gave me more reasons to work on him.
+Good!
+Good.
+
+December 17, 2026.
+Today, I need to think about something. About open world. I need to imagine it one more time.
+In my mind, I am standing in the living room. It got upgraded. It now has an air conditioner and a carpeted floor.
+Open world is unrecognizeable now! Sadra reclaimed his ownership towards the project and added me as a contributor in his group chat. I asked him why he did that, to explain what he thinks my skills can do, and he said this:
+Play testing, finding bugs faster than AI, etc.
+MY GOODNESS! SADRA! WHY SO VAGUE! WHY SO LITTLE EXPLANATIONS!
+That doesn't tell me much, does it? No, it does not! It does not tell me anything, other than Sadra is still the irresponsible creator who just got an agentic program to work for him!
+He converted open world from NVGT to C# and added plenty, and I mean, plenty, of features! One commit after another, even multiple commits in a single minute! My goodness, the lack of foresight!
+Even if the AI has built a strong foundation, I don't care! He disrespects the lessons I have learned as a game developer! He has no concern for the architecture of his projects and if he did, he would have explained his goals to me more clearly instead of just sending messages from his agent!
+And you know what's sad? I sent him my dreams. I sent him what I want to experience as a player in his project. Then he sent the response of his agent! To me, that's a lack of care to not even respond to me as himself and to instead show off the capability of his agent that he may not even use well all the time!
+And he renamed the project to Kaboomba! The childishness! The carelessness! It sounds like a kid's toy rather than a game, and a game about an open world is much larger than a few pieces that can fit in your hand, isn't it?
+I gave them several suggestions like Mervinio, Miropia, and others, but I couldn't try to help anymore than I already have. I couldn't give any more ideas to someone who obviously won't listen! He's not even particularly concerned that people are now judging the name of his projects and even calling him AI!
+I originally kept quiet in the group chat, but when I find it renamed to Kaboomba? That's the last straw! No more politeness! No more being nice! He disrespected everything I believed in!
+That all happened yesterday, and I left his group chat today. He's not going to look for me with that amount of carelessness. But me? Oh, I'm looking for the old open world.
+I still have a local copy of the old open world in my computer. I just checked and there it was, the nvgt version.
+How incredible! Sadra gave me his project saying he can't work on it anymore, or at least he implied to say that. Now it's in C# and rapidly developing, without my assistance! And he handed it over to me?
+I don't know what to do with this. It's not the most up to date version of the project. It's not my project either. But I still want to hold on to it.
+It's the only good version I have! It's the only version that I have that doesn't represent every disrespect Sadra did with my beliefs. It's the only version I recognize as partly my own, enough to tolerate it, and more importantly...
+It's the version I have that I made a promise with. Even though I couldn't fulfill that promise because of college.
+I feel sorry for him now. Open world, I mean. I imagined him as a person and I feel so, so, sorry for him! I couldn't even do anything!
+What would he think of me? Oh my goodness, what he would say if he could speak to me! What!
+
+So I walk around this living room feeling sorry and then I saw him.
+He's watching tv.
+He's holding a remote.
+He's watching a reflection of Kaboomba and the way I imagined it. A lot of kids playing with baseball bats and a ball using the new physics system.
+I sit down beside him and...
+Well, he didn't push me away. Just like the first time. But oh, Open World, the things you must be thinking of me right now...
+
+I can't pretend that I did anything, but I can't pretend that it's completely fine! I failed a pinky promise! It was a pinky promise! An important thing that I treasured and never got to fulfilling!
+I don't want to pretend that I did anything good and let Sadra win over me with his disrespect! I can't!
+I can't pretend that this has not affected me, because it is important! I spent years building systems and taking care of them, and now I welcomed one into my systems family, and now I have to watch it get turned into an unrecognizeable thing.
+SADRA! WHY, WHY, WHY?
+Oh, Open World, I'm so sorry I failed you, I tried...
+Well no, I didn't. I was such a busy person, and even if I wasn't busy, I focused on other projects so I have no excuses to give you. I won't make excuses, I failed...
+But I saw you for what you were and I couldn't even work on you for a bit, and I feel so sorry, so incredibly sorry.
+
+What are you doing here, Open World? Why are you watching a version of you that's becoming unrecognizeable?
+I know you can't speak right now, but it would be nice if you could explain what you think. Please? Please, say something? Or do something?
+(Hmmm.)
+
+You're pointing at the project on the tv? Ok.
+
+You're pointing at yourself...
+
+Ok, I know the old project and the new one are one and the same, but that doesn't change the fact that my promise was made with the old project being relevant back then and...
+(Hmm.)
+Uh, what are you doing?
+Why are you trying to hold my hand?
+Hey, why so forceful? You could have just held it lightly. I mean, go on then, if you want to be forceful, but it better mean something important! I'm only letting you do this because you can't talk! Not that I'm blaiming you or anything.
+
+You pointed my hand at the project. On the tv.
+
+Now you're pointing it at you? What's the matter, what does this mean?
+
+Hey! Let go of me, you made your point. Why are you holding it with a strong grip anyway? And... You weren't supposed to waste your strength on me, you weren't strong to begin with so...
+Could you please let go of m...
+(Hmm hmm?)
+Huh? You're making me point to the tv again.
+And now to you? What in the... Ok, let go. Seriously, what are you doing?
+
+Are you ok?
+You got so tired trying to do that thing you were doing.
+I get it, you're trying to emphasize that the new open world and you are one and the same. Ok.
+
+Um, why did you turn off the tv?
+Wait, where are you going? Open World?
+
+It's dangerous to walk right now, you know that! Don't walk so much!
+
+What could possibly be going on in his head...
+
+You brought something.
+You brought me rice.
+Excuse me? Are you trying to...
+
+Ok, it's a covered bowl of rice. But still. What am I supposed to do with this?
+Do you want to eat that?
+
+(Hmm...)
+You want me to have it? But why? Aren't you the one in need of sustenance?
+
+You're pointing at things again. First, from me to you.
+And the tv. But the tv isn't showing anything. You turned it off.
+Now you're pointing at the rice bowl and... Back to me.
+And back to you...
+What does it all mean? Are you trying to tell me that I cared for the old project and the new project?
+(Hmm. Hmm.)
+...
+Ok.
+That's true.
+But...
+Hey, where are you taking that bowl of rice? You just gave it to me a moment ago!
+
+Is he turning crazy?
+
+You placed the bowl back where it belonged.
+(Hmm.)
+What does that mean?
+(Hmm.)
+Nothing?
+
+I wish I could understand you better. I don't want to pretend that you can speak fluently, but I don't want to keep our conversations short like this...
+There's so much I want to ask you about, and so much more I want to tell you, and there's a lot...
+I wish I could have built you a pillow! Or a flower? An ocean. I wish I could just taken care of you but...
+You're holding my wrist.
+You're closing my hand. What? Are you saying that you don't want care from me? Did you finally lose faith in me? Did you finally place your trust in Sadra?
+(Ah.)
+Since I didn't know what that means, I would say you were laughing. You didn't place your trust in Sadra?
+(Hmm.)
+Then why are you closing my hand like that? Don't you want me to do anything about my promise to you?
+
+Why are you reaching for my other hand? This is too much work for you, ok! Don't push...
+
+Seriously? You're closing my other hand too? What do you want? Or, what do you not want?
+
+(Hmmm.)
+Ok, my hands are closed. What now?
+You're lowering my... Shoulders?
+Do you want me to... Give up or something? Why would you want that?
+Hey, this is um... This is awkward. Haven't you worked enough for today? Come on! You should know better than to overwork yourself.
+(Hmm hmm.)
+You're laughing at me...
+What, do you think I overwork? Huh?
+(Hmm.)
+Ok but what does this have to do with...
+
+Excuse me, are you treating my heart like a tv? Why are you aiming the tv remote at my chest? It's not a tv, ok!
+
+Now you're aiming it at the... tv.
+(Hmm.)
+You can see the version of you in my heart?
+(Hmm.)
+Aww...
+
+Cool! You turned on the tv. What are you planning now?
+Hey, wait, hold on...
+You're covering your eyes.
+You're asking me to do the same?
+(Hmm.)
+But it's a tv! Tvs are meant to be watched! Why do you not want me to?
+(Hmm.)
+Ok, I'll stop watching tv. Look at me, I closed my eyes.
+(Hmm.)
+
+Why are you giving me the remote and pointing it at my... chest.
+
+Oh.
+(Hmmm.)
+You're telling me to watch the version of you in my heart?
+What will I do with it! I haven't even updated it! I have done nothing to it, that's the problem! I can't do anything to it right now because I don't know where to begin! I haven't started! Ok? Ok!
+(Hmm.)
+
+You're taking my hand again.
+Um, why are you planning to hold my pinky finger? Haven't we made a pinky promise already?
+Why are you still covering your eyes? I'm not watching the tv, if that's what you're asking.
+I just wish I can know what you're thinking, Open World! I don't want you to be plugged in to a translator because that won't be you speaking, and I also don't want to keep misunderstanding you every time.
+(Hmm.)
+Woh, why tighten my hold on my pinky finger?
+I'll try something. Listen carefully, ok?
+(H.)
+
+I want to understand you better...
+(Hmmm.)
+Oh? You're onto something. You hold my finger every time I mention that I want to understand...
+Ok, ok. But why? Why do that instead of watch tv?
+
+You're doing that thing with the remote on my chest again. I don't get it.
+
+Uh, why did you just now turn off the tv? Seriously, aren't you tired?
+
+Are you tired now?
+You're not moving.
+Oh, I couldn't even get to understand all your gestures, I wish I could...
+Wait a minute.
+You're telling me to pay attention to the fact I wish to understand.
+You're pointing at the tv.
+You laughed at Sadra.
+Um, Open World?
+(Hmm?)
+Are you saying that I'm a good developer?
+(M.)
+But I haven't...
+Hold on. Every time I try to say that I did nothing, you try to stop me.
+Why is that? Oh, I wish I could understand...
+Wait, 2 things are repeating here in a loop.
+
+So basically, no blaiming myself and no forgetting that I want to understand.
+But how could I not blaim myself, Open World? You're asking for such an impossible thing out of me, you know that?
+I can't stop blaiming myself for what happened to you. If only i worked harder...
+
+(Ar.)
+Huh?
+Wait, can you say that again?
+
+You just said something.
+Woh, woh, why are you picking up my hand again? If I didn't know better, I would say that you liked playing with it.
+
+Pointing up.
+Uh, ok, why the need to put a finger on my wrist?
+You're checking for my pulse?
+
+Are you... Caring for me?
+Huh?
+You weren't supposed to care for me, Open World! I was the one who got that responsibility for you! I was the one who was enstrusted with you! Ok?
+(Mm.)
+Ok?
+
+You pressed down on my wrist. Every time I doubt myself, you meet with force. Why?
+I wish I could under...
+
+There it is again. Aaaaah! Are we in a while loop or something? Where's the breaking point? I mean, the breaking point of the loop?
+
+Why are you so determined to snap me out of my sadness when I couldn't even wo...
+Ouch! Don't let go of my hand so suddenly, you're not making sense at all.
+
+It's obvious you want to tell me something.
+Oh, wait! Of course! Hold on I'll be right back.
+How did I not think of that? Pen and paper! Instead of picking up my hand to point at stuff, why not give him something to point with and write with. Ugh.
+
+Here, Open World. Write down something. Draw something. Do you know how to hold a paper?
+
+Do you know how to hold a pen?
+
+You look so awkward holding those. Ok, start drawing.
+
+...
+
+Are you done yet?
+
+...
+
+What could possibly be taking you so long?
+
+...
+
+Ok, you're done. Let me just take a look.
+
+A flower.
+A straw. Or is it a hose?
+Something.
+A star from the east.
+Sunrise?
+Gardening and sunrise?
+Ok, you've lost me. What does this mean?
+I mean, this is of course naturally beautiful.
+
+How could you draw something like this and expect me to understand it?
+More importantly, how could you draw something beautiful without being beautiful at all?
+I mean, you're not exactly the most well-written code in the entire world, right?
+
+How could you draw something like this? Simple and beautiful like this?
+
+You want it back? Ok.
+
+You're drawing something else.
+
+Wow, you finished quickly. What is it?
+
+A keyboard.
+A hand.
+Are you talking about programming?
+(Hmm).
+
+So, if I understand correctly. you drew a coin. One side has me programming, or someone programming, while the other side has this simple, beautiful garden on a beautiful sunrise?
+(Hmm.)
+What do you want to say with that?
+
+You crinkled the paper.
+You want me to put it in my... heart?
+(Hmm.)
+Is this for me?
+(Hmm.)
+I was the programmer?
+...
+(Ar.)
+There it is again. What is that?
+This is what you call Ar?
+(Hmm.)
+What is Ar? Is it art?
+Huh...
+It could be art. I can't say for sure, because you can't speak well, but it would be cool if it is.
+So you...
+Wait. Was it heart instead?
+(Hmm.)
+The first time you said it was when I mentioned hard work. Are you calling me a hard worker?
+Come to think of it, you did laugh at me when I told you to stop working hard.
+You're calling me a hard worker?
+(Hmm hmm.)
+
+Aww...
+But...
+But then...
+
+Oh.
+It all makes sense now. Finally. It's all making sense.
+The closing of the hand? The laughing at sadra? The hard work? The emphasis you do whenever I talk about understanding you?
+
+You're telling me to rest...
+You're telling me to... Like, stay with the garden, aren't you?
+(Hmmm.)
+
+Uh...
+Where's the garden?
+Is the garden here with us? In the living room?
+Are we the garden?
+Am I the gardener?
+Are you the gardener?
+I can't explain.
+
+Hey, what are you doing now?
+You're holding my back. Don't you realize that I can break your arm if we don't do this carefully?
+(Mm.)
+Wait. Let me try that again. I think I'm beginning to understand something.
+-Carefully?
+(Mm.)
+
+There's definitely...
+
+Come on, don't take this beautiful drawing away from me! It's beautiful!
+
+Huh? The sunglasses appeared again. And they have tints of color now.
+All I did was sit with you! What in the world? How could sitting with you be...
+
+Oh.
+Maybe I was the gardener. I was just sitting with you, like watering a plant and staying with it.
+But then how...
+
+(Er.)
+What do you mean er? Do you mean the wind? No, you can't be that simple.
+
+You're holding the paper like it's a phone screen. Do you want to watch the garden with me?
+(Hmm.)
+But why are you still holding my back?
+
+(Chr.)
+What's chr? Is it the sound of a spinal chord?
+
+(Ch...)
+
+You don't have to speak. Ok? You don't have...
+You know, every time I show concern for you, you try to tell me something. Don't you want...
+Don't you want my concern anymore?
+(M.)
+No? That's not what you meant.
+
+That garden you drew was so beautiful.
+You want to look at it?
+But why hold me while doing that? You weren't supposed...
+
+I can't understand everything.
+
+You want me to shut up?
+
+Ok.
+
+...
+...
+...
+...
+...
+
+Hey, Open World?
+We have been sitting here for minutes.
+Nothing happened while we were sitting.
+I didn't work on my prom...
+
+Ok. I will stop, ok?
+
+You're looking at me. Was there something you wanted to say?
+
+Yes, I see the drawing. It's the garden we have been staring at. Whatever this means.
+
+You're rubbing my back?
+Oh, this is weird...
+
+But it does feel nice to be cared for.
+Wait.
+
+You're making me feel cared for now?
+Didn't you tell me to stop?
+
+Are you saying that I cared enough?
+(Hmm.)
+You're smiling. Was that what you were trying to say?
+(Hmmm.)
+
+(Er.)
+
+(Sh.)
+
+How can he learn to speak like this...
+I haven't taught him any words...
+
+Wait a minute! Of course! Ugh, how could I have been so...
+
+Ok, Open World, I'm going to teach you a word.
+(Hmm?)
+We're going to teach you how to say my name.
+Or would you rather say Sadra?
+(Ah.)
+No?
+Why not! He created you! He...
+(Er.)
+
+So you're more concerned about the garden than you are with Sadra?
+(Hmm.)
+
+So, since you can say Er, you aren't far from saying my name.
+I want you to say Ur.
+
+(U.)
+
+Come on.
+
+(Ur?)
+
+Good. Now, try saying O.
+
+(O.)
+
+Ok. I'm going to trust you to figure out this one. I'll tell you my name and you'll work on it. My name is Ofur.
+
+(o.)
+
+(Fff.)
+
+Hahaha.
+
+(Fur.)
+
+He's actually doing it...
+
+(o.)
+
+(Fur?)
+
+(Mm.)
+
+(Of...)
+
+(R.)
+
+I'm gonna cry...
+
+I can't pretend I feel like an impostor even though you learned my name.
+You're just an imaginary representation of the project!
+I can't pretend that I have the right to be proud simply because I taught you my name! Ok?
+(Hmm.)
+What's that?
+
+You're telling me to focus on the garden.
+(Hmm.)
+To not be destracted.
+(Hmm.)
+
+(Off...)
+(Ur.)
+
+(Ofu...)
+
+Hey, this is embarrassing.
+(Hmm hmm.)
+
+Wait wait, look at your clothes!
+They're beginning to look like uniforms.
+
+All I did was sit down with you.
+
+You're giving me the paper now?
+
+You want me to hold it. Ok.
+
+You're picking up my hand? Oh come on, I thought we're done with this.
+
+You're making a pinky promise.
+
+Alright fine, we'll make another one, but I don't get what it's for.
+Pinky promise!
+
+You're looking at me in the eye.
+
+Hey, wow. I can see hope in your face. Despite the sunglasses, which I still have no idea how you got, I can still see hope in your expression!
+
+I can feel you looking at me...
+
+(Ofur.)
+
+Yes?
+
+(Ofur.)
+
+Yes?
+
+(Ofur...)
+
+I'm here.
+
+(Mm.)
+
+(Sh...)
+
+(Sh.)
+
+I'm really gonna cry...
+I can feel a lot of things you want to say just from that stare...
+Which one would you want me to hear first?
+
+(Ofur.)
+
+Just my name.
+
+You know, Wonderscape is the only project that knows my name.
+How can you know my name and not be fully composed yet?
+
+(O.)
+
+(Sh.)
+
+I need to understand what sh mean.
+
+Wait, I got an idea. This is the last one. After that, I won't bother you again and you can rest.
+I keep being surprised by my own ideas.
+
+Open World, can you say yes?
+
+(Sh.)
+
+We'll go with that.
+
+Can you say no?
+
+(O.)
+
+Ok, we'll go with that one too.
+
+I'm so embarrassed.
+
+Do you hate me for not caring enough?
+
+(A.)
+
+That's almost a why.
+
+Do you... Appreciate that I care?
+
+(Ssh.)
+
+And do you want me to stop? No, to take a break?
+
+(Sh.)
+
+Why?
+
+(Ofur.)
+Ok, I'm here. Why?
+
+You shook my hand so it must mean the pinky promise.
+(Sh.)
+You want me to take a break because of the pinky promise?
+(Sh.)
+What? How? If the pinky promise is the reason for taking a break...
+
+You're pointing at a door. That's the door to your room.
+
+(Ofur.)
+Yes, I'm here. So you have a pinky promise and the door to your room. You slept after we made that promise.
+(Sh.)
+And now you want me to rest too?
+(Sh.)
+Huh!
+But I haven't done any...
+(O.)
+No?
+
+Thank goodness you let go of my hand.
+Oh no, you didn't! You're holding my wrist!
+
+The pulse.
+
+Ok, I checked your pulse, that's only natural! I'm concerned about you!
+
+Uh...
+Um.
+Wait.
+Wait a minute.
+
+You can't be concerned about me.
+(Sh.)
+
+Huh?
+You're just a product of my im...
+(Hmm hmm.)
+
+What am I even doing.
+
+Well, if anything, this conversation, if you can call it that, has moved my mind away from sadness for a bit.
+(Hmm.)
+
+All I did was spend time with you and you're calling it enough?
+(Sh.)
+
+Bu...
+(Mm.)
+
+Where are you going?
+You're finally going to rest now?
+
+You want me to keep this paper for whatever reason.
+
+(Ofur.)
+
+Yes?
+
+Um.
+You bowed.
+You actually said thank you?
+
+...
+...
+...
+...
+...
+
+
+I have no idea what that was. He's gone.
+I can't pretend I didn't imagine everything, but I can't pretend I didn't get closure out of it.
+He said thank you to me.
+
+Aww!
+Was it just my mind saying that to make me feel better about myself?
+Or is it a possibility that a project can have?
+If I was Open World, I would definitely be grateful for whoever rescues me, even though they weren't my original creator. And I would learn his name, too.
+Is this actually real in some capacity? Was this very long session of holding hands and pointing the remote and so on actually meaningful?
+I won't pretend that it isn't.
+
+So he said rest.
+But...
+Oh, come on. He's not completely wrong about that.
+I think I should just stop arguing and just take a break.
+But if it my mind telling me to take a break?
+If I was Open World, I would definitely ask my creator to take a break, because he showed so much care to me and he also needed to show care to himself.
+Huh.
+I guess this has realism after all. Much more realistic than his new physics, maybe?
+I don't know. And honestly I don't care.
+Care.
+Care is a funny word...
+

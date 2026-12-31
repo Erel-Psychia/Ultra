@@ -1,0 +1,137 @@
+November 11, 2025.
+Dear Circle, here is my journey to understand how you work.
+
+1. Thinking method.
+I am a programmer. I am creating games. My future games will need better physics and rotation.
+Right now, my gravity is basic, and my rotation only supports 4 directions. I will need to improve them in the future.
+I would like to learn mathematics, science, and physics. It is important for me to know the meaning of their vocabulary, equations, and concepts.
+I cannot just use a solution without understanding how it works. I want to know each part of the solution.
+But as a totally blind person without access to reading materials, who also does not have time and patience to learn them all, the only approach is to imagine.
+If I want to make games for the blind that apply real world physics, I will need to understand them fully first.
+I hope that my approach will change in the future, but for now, imagining is the only solution available. And so far, it is working.
+I am not good at understanding complex vocabularies. Ever since at a young age, my mind have always been good with wordless understanding.
+I understood tempo while playing with the piano before I have ever heard of the word. I have understood notes, chords, and music flow, before I have ever heard of their official terms.
+In my own words, music is composed of sounds that work together to make a song. They have speed we call tempo, arrangements we call chords, and story we call genre.
+I have understood measurements while building my puzzle constructions. This wall on the left must be that squares high and that squares long, while this wall on the right must have equal measurements, same for the north and south walls to make a rectangle.
+I have not heard of coordinates like x, y, and z. But I know that that this piece must be in that location and connected to this other piece, that to make a door, the rectangle must not be connected entirely on the wall, and to make a slide, the first point must have a different height than the second point.
+Words do not bring knowledge to me. The experience of doing things, the information gained from observing things, they can bring more knowledge than any words can.
+But I have to adapt to learning from words. After playing with a computer, I wanted to make it do things for me. I want it to make my dreams come true, make my music, make my games, make my programs.
+I have to learn computer programming. The words that compilers turn into binary for computers to understand. Thanks to my experience with puzzle making, I was able to combine specific words to make specific instructions. Calculate these numbers to get that result, and use that result for other calculations to get the reward for an achievement.
+Physics and the world is not the only thing I wish to understand. I also want to understand what existence means.
+There are many spiritual teachings out there, and learning as much as I can from the internet helped me form my own understanding of the wise world. It is not perfect, but wisdom says that life is a journey of constant mastery.
+Wisdom also says that nothing is really impossible for one who believes. I believe I can learn trigonometry. I believe I can learn physics. It just cannot happen yet.
+When I hear someone talk about frame per second, delta time, theta, sine and cosine, or other equations, I get lost in their explanations. The only thing I can understand is they are helpful when calculating physics properties.
+So, if I cannot understand official knowledge, I wondered if I can build tools using my own imagined knowledge, based on my observations and understanding.
+I did that, and they worked. I had to name my magic number for gravity, name my rotation, and define everything I have created.
+I also enjoy working with something I know well. There are open source physics libraries out there, but I don't know the concepts they are using and how they work. The thought of working with something I have created and know well is good, even if it means building those systems for a while.
+I really hope that I will get to know those mathematical and scientific concepts soon. I love knowledge. It is just not available at the moment, so I have to use imagination. It is also a form of knowledge.
+
+2. Hello, Circle.
+They say that in 365 days plus some small time, a rotation in the sky will be completed, moving the earth a full circle.
+It inspired the measurement we call degrees. People used stars, compass, and now calculators to determine how far they are from the absolute north.
+But since I cannot use sine and cosine, I have to make my own rotation system. At first, I only have 4 numbers. 0 for north, 1 for east, -2 for south, and -1 for west.
+It is so simple, but so effective. For now, it will be good to include in my games. They do not need to be complex to be fun.
+But what if players will have an online game and they need more specific rotations, like northeast, northwest, and 3 degrees away from north?
+In my experience, computers are great at calculating numbers supported by 2. For example, 1, 2, 4, 8, or 1, 0.5, 0.25, 0.125.
+Computer programming languages also has a type of number called 8 bit integer. It can store a number ranging from -128 to 127.
+I do not need 360 degrees. That data type is the only thing I needed. And so, I have created the Quantified Rotation System. Quantified, because it takes advantage of the power of 2.
+
+3. How do I spin in the circle.
+Introducing the Quantified rotation system.
+In this system, where the 360 degrees angle is replaced by a 128 points compass, rotation works differently, without using sine and cosine.
+The purpose of this system is not to provide realistic rotation, but to make a simpler rotation system with less angles.
+By taking advantage of the limits found in the int8 datatype, the rotation becomes a number between -128 to 127. This is the original rotation value.
+0 is north, 64 is east, -128 is south, and -64 is west.
+The original rotation value is aided by the turn step value, which is 0.015625. When multiplied by 128, it becomes 2.
+Calculating the rotated version of a given coordinates requires some steps.
+First, obtain the absolute of the rotation, making the number go from 128, to 0, to 127, and back to 128.
+Then, multiply the turn step value by the absolute of the rotation, creating the circle.
+This circle becomes important when influencing the coordinates to be rotated. By combiing 1 and the negative of the circle together, the number gains the ability to specify how much of the coordinates will be kekp, by multiplying it from 1 to -1.
+2 coordinate multipliers are needed. The first one is the y coordinate multiplier, where it becomes -1 when the absolute of the rotation is 128, which is south. If the rotation is 0, the multiplier is 1.
+The multiplier for x requires a different approach. For y, the bottom of the circle is at -128 and the top is at 127. For x, the bottom is -64 and the top is 63.
+In rotation, the west or east direction moves x to y, and y to x. The circle for the x coordinate multiplier must be 0 when the rotation is north and south.
+To achieve this, -64 and 63 must be transformed into -128 to 127, then into a circle, and finally, the x coordinate multiplier.
+This is done by adding 64 to the original rotation. This is the elevated rotation, ranging from -64 to 191.
+If the elevated rotation is greater than 127, add -256. The bottom of the rotation now becomes -128, and the top 127, and is correctly aligned. For the elevated rotation, -128 is west, and 0 is east.
+Then, multiply the turn step value by the absolute of the elevated rotation to obtain its circle. Finally, combine 1 and the negative of the circle to obtain the x coordinate multiplier.
+The rest is done by calculating new x and y values with these 2 circles correctly.
+To obtain the new x coordinate, x is multiplied by the y coordinate multiplier to obtain it's amount on the north south side, before adding the y multiplied by the x coordinate multiplier to obtain it's amount on the west east side.
+To obtain the new y coordinate, y is multiplied by the y coordinate multiplier to obtain it's amount on the north south side, before adding the x multiplied by the x coordinate multiplier to obtain it's amount on the west east side.
+As the rotation spins, the amount of x and y on the new coordinates will change according to the results of the x and y multipliers. Proper operations ensure that they spin along the rotation correctly.
+
+4. Feedback.
+I know a programmer who is really good at mathematics. I showed him my system, and he pointed something out to me.
+My system has a flaw. My multiplier, when applied to coordinates, does not rotate properly. They work for north, east, south and west directions, but not for angles in between.
+He said that real sine and cosine does not use linear multipliers, like my system does. It means that the multipliers in sine and cosine is not 0, 0.1, 0.2, until 1. They have a curve, or at least, that is what I understood from his explanations.
+I tried to learn more about sine and cosine. There is a person who made their own function to calculate those. I found terms like taylor series, a look up table with pre-recorded answers for calculation related questions. It is full of equations, it even uses interpolation, and they just cannot be understood!
+I used my test program for my own rotation system to try and understand why it is not perfect. I set the points 5 steps right from the center, and 10 steps forward from the center.
+
+Facing north, 0. 5, 10, 0.
+16. 6.25, 8.75, 0
+Facing northeast, 32. 7.5, 7.5, 0.
+48. 8.75, 6.25, 0.
+Facing east, 64. 10, 5, 0.
+80. 6.25, 1.25, 0.
+Facing southeast, 96. 2.5, -2.5, 0.
+112. -1.25, -6.25, 0.
+Facing south, -128. -5, -10, 0.
+-112. -6.25, -8.75, 0.
+Facing southwest, -96. -7.5, -7.5, 0.
+-80. -8.75, -6.25, 0.
+Facing west, -64. -10, -5, 0.
+-48. -6.25, -1.25, 0.
+Facing northwest, -32. -2.5, 2.5, 0.
+-16. 1.25, 6.25, 0.
+Facing north, 0. 5, 10, 0.
+
+Well, on north it is 5 10, on east it is 10 5, on northeast and northwest they become 7.5 7.5.
+Is it not natural to happen? The point of view is turning. The coordinates should change while the angle is spinning.
+But rotation is said to be a circle. No matter which way you turn, the distance from the center must not change. I have to compare my system against the real sine and cosine functions.
+Is 5 10 from north still 7.5 7.5 after turning 45 degrees right?
+
+5. Rotation experiments.
+I fixed an error on my rotation system where my angle for north, 0, becomes 180 when converted to degrees!
+Then, I proceeded to obtain the sine and cosine of 0 degrees to get the multipliers for the x and y coordinates. The sine is 0, and the cosine is 1.
+But while spinning the degrees, the sine and cosine becomes negative. Are they not supposed to go from 1 to -1 and back? Something is wrong!
+My lack of understanding has presented itself again. So, I have to try and figure out what is wrong.
+I searched the internet for how to get a rotated version of the given coordinates based on the given angle. And I found some interesting articles.
+The first one is about the cartesian coordinate system. There are 3 lines that meet at a point called the origin, and the coordinates are numbers specifying the distance of a line from that origin. X is a distance from the left or right side of the origin. Y is the distance from the high or low side, while z is the distance from the north or south side.
+Wait a minute! I have already understood that, even without knowing the official terms. I call the origin the center!
+The second one is the polar coordinate system. The only thing I was able to understand is location is specified by the letter r and the theeta symbol. It is related to the cartesian coordinate system, because there, s is r cosine theeta and y is r sine theeta?
+No way! I did not get any of those. All i know is theeta is important for rotation, and I still need to find out how to properly obtain the sine and cosine of a given angle.
+Wait a minute. The programming language I am using says that sine and cosine must receive an angle in radions, but I am using degrees. How large is radions? Is it 360, or 180?
+I searched for answers. Radions are said to be 180 degrees, because they are half of a circle. And converting from degrees to radions and back involves the constant called pi.
+What is pi? It is said to be the ratio of a circle's circumference. It is an irrational number and does not repeat.
+I do not know what this all means, but if it means I can calculate the sine and cosine of my coordinates and compare them against my rotation system, then I will use them. I just wish that I know what they all mean.
+So, I have a function to convert my rotation, the number from -128 to 127, into degrees. And to convert that into radions, I have to make it go degrees times pi devided by 180.
+Even though I do not know what those numbers are doing, I will now spin my rotation again and get their sine and cosine.
+0 degrees. Sine 0, cosine 1.
+22.5 degrees. Sine 0.382683455944061, cosine 0.923879504203796.
+45 degrees. Sine 0.70710676908493, cosine 0.70710676908493.
+67.5 degrees. Sine 0.923879504203796, cosine 0.382683426141739.
+90 degrees. Sine 1, cosine -4.37113882867379e-08.
+
+Wait a minute. Did something go wrong again! I promise, if sine is 1, cosine should be 0. It's either I am missing something, or something really did go wrong!
+I think I will not continue this until I have some more energy. I will stick to my basic 4 point rotation for now. That is much better than trying to absorb the alchemy of complex trigonometry, and dealing with things going wrong all the time.
+Sorry, circle. You will have to wait.
+
+6. Nature of circle.
+Hi! I have an update. I think I understand now.
+Last night, I used gemini to get a custom explanation of sine and cosine. Those internet articles are not explaining things to me in a way that is clear enough, so I needed a custom explanation.
+Gemini said, imagine a point rotating around a circle that has a radius of 1, 0 is the center. The point is on 0 degrees, on coordinates 1 0. It turns out that 0 degrees is east? Wow!
+It said that on north and south, the changes in x is greater than the changes in y. On west and east, the changes in y is greater than the changes in x. The changes influence the amount of change on the other side. They go back and forth, and they meet at some in between point, northwest, northeast, southwest, southeast.
+I think it sounded right, but I did not know how. I just somehow knew, deep down, that a circle is supposed to work that way, and that my rotation is not a circle.
+I needed to understand the reason behind that, so I imagined a lot last night. In my mind, I placed a barbecue stick on top of a table. For the stick, it is facing north. The bottom starts at 0 0, the top ends at 0 1.
+I rotated that circle so that it ends at 0.5 0.5. I added a second barbecue stick that starts at 1 0, and ends at 0.5 0.5.
+I don't know why, but they look like the top of a triangle. I moved the sticks so that their bottom starts at 0 1 and 1 1, while their tops ends at 1.5.
+Then, I added 2 more sticks. The first one starts at 0.5 0.5, and ends at 0 1. The second also starts at 0.5 0.5, and ends at 1 1.
+Oh no! For some reason, they look like a bent square! If this is the result of my 128 point rotation system, then it surely made a wrong wrong shape!
+So I asked the barbecue sticks to become a circle. And for a magical reason, it just happened. Everything has an equal distance from one another, to make a loop that goes back to where it started with every travel of my finger!
+I placed a finger on the top of the circle, the north side. I move my finger. On the west east line, my finger moves, but on the north south line, it mostly stayed still. Until it began to approach the northeast corner.
+I think that is it! The amount of correctness to the north south line influences how much the finger moves on the west east line. As they approach the in between points, like northwest, northeast, southwest and southeast, the amount of movement for both sides will invert!
+I feel a little sad for needing gemini to understand this. But don't we all need an extra camera, when our eyes cannot see the whole picture? I just have to practice my mind more, so that it will have more skills in solving this problem.
+Now I have created a prototype for another way to rotate. First, take the rotation value from 0 to 128. Then, multiply the turn step by that value to get the circle, ranging from 0 to 2. Combine 1 plus the negative of the circle to get, not a multiplier, but a leg.
+The leg moves from -1 to 1. We now need to get the absolute of the leg to obtain the grade. The grade determines how much correct an x or y coordinate is to their respective lines, either north south, or west east.
+Somehow, I need to combine the leg and the grade for the x and y coordinate correctly. Then, I need to combine the results of the x and y multiplied by those coordinates correctly, to obtain the new x and new y? Oh no! A troublesome task for me! I can't do that yet. But I think this understanding of the circle nature is good enough. For now!
+My intuition says that something is still missing.
+

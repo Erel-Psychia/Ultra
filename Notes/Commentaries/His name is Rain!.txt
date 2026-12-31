@@ -1,0 +1,33 @@
+November 24, 2026.
+Erel.
+
+Back when I was still beginning to study game development, I had the instinct to build everything! Floors and walls, for example. I wanted to grab all the floors and walls I could, then arrange them into a world.
+I silenced that instinct. I told myself that building floors and walls would not build what matters. So, I eventually made an endless runner, a racing game, a bop-it game, and a number mixing game.
+Now, I am building a fighting game. It has everything! Physics are used by bodies, weapons, projectiles, and magic spells.
+I envisioned myself expanding that physics system. It could one day support a body made of flesh, stone, metal, wood, and more. If I build that well enough, I could use that same system for my area maps.
+Suddenly, I wished that I followed that instinct instead of ignoring it. Maybe then, I would not only have a strong physical world, but I would also have materials to put in it, and those materials could have different properties. I could have enjoyed driving a metal car through a gravel-filled road, walk with my shoes on the garage, and relax on the ceramic tiles of the living room.
+I admire general midi. They did not know everything, but they prepared for everything. No matter what instrument you happen to need or want, general midi has it, and a couple extra.
+I wish I have built that floor and wall collection. But if I did, I would not have gotten the time to build 4 games. Is a world alive when there is nothing in it?
+Now, since my fighting game is demanding too much from me, I think I need to reduce it's content. Once I do, adding the next features should be as easy as strengthening the foundation. It is easier to build when nothing is in the way.
+
+I want to build the physics equivalent of midi! The instruments are the materials, while velocity, vibrato, and other parameters are the forces. Commands like note on, note off, and program change are the commands within my physics protocol!
+For now, this system shall be called physics midi! Perfect! My musical and dream worlds are colliding together!
+Speaking of dreams, I remember dreaming about a collection of soundtracks for a house. A living room, a dining area, a restaurant nearby. Maybe my dream was telling me that making physics midi is the right way!
+This reminds me. Every time I play with a general midi toy piano or program, I get transported to another world! It is like each instrument has a story to tell me!
+Do you know the instrument called sfx rain? Hearing the gs wavetable version of it has always made me feel relaxed. After I learned what it was called, I not only figured out how it can be relaxing, but also made me experience an entire story!
+It brought me to a house with a carpet floor, painted walls, and plenty of wooden couches. Someone made an effort to make me feel at home while waiting for the departure of the rain. I feel immensely grateful for his kindness.
+It has been a long walk and commute outside, going through different places in search of my destination. All the while, rain pored down from the sky, bringing wetness to my skin and clothes along with cold winds that made me shiver. I kept traveling despite the water clinging to my socks and the impossible task of carrying my shoulder bag all the way.
+I don't know if I have been traveling for hours, or the exact time I vraught out my umbrela. It did not help me much. It could not cover my entire clothes and the water droplets being carried by the wind.
+While I was alone in one part of the street, holding my shaking umbrella, someone approached me. He talked to me, but I can't get a good look at him. He told me where I am going.
+When I told him my destination, he says that it is still far away. He asked if I have somewhere I can stay to wait out This rain. I answered with no.
+I listened to his voice to help me understand it, despite the noise of the rain. For some reason, when he said the word rain, it felt like the word carried immense power. My instinct told me that this man is the manifestation of rain itself.
+He told me that I can stay in his house to wait for the rain to calm down. I told him that there is no need, but he insisted. He told me that I could get sick and lost if I keep traveling the way I am.
+Feeling shy, I followed behind him. We passed by a few streets and buildings. We eventually arrived at a gate.
+He opened the gate and led me inside the house. He placed my bag in the living room while I remove my shoes and dry my feet. Eventually, I went in.
+I changed into a fresh set of clothes. I could smell tea coming from the kitchen. It made me wonder why a spirit of rain would be so accommodating instead of being proud of his element at work.
+
+Oh no! I went off topic! Sfx rain is not the only instrument with a story, but it is one of my favorites! I just like the thought of being sheltered from the rain on a natural afternoon.
+Do you know steel odrum? When I first heard of it, I imagined popcorn. The popping quality of it reminds me of popcorn!
+I remember playing high notes in the steel odrum, and it sounds like a good friend, ready to have fun! I played low notes, and it sounds like a big guardian, gently keeping you safe! Raising the notes a little makes it sound like both!
+And the samishen? Playing with it is so relaxing, it clears My mind of all thoughts! It feels like nothing in the world can hurt me!
+But of course, we must not forget about the piano! For some reason, playing with it right after exposing myself to other, final instruments makes me think of the afterlife. A life after a long time adventuring, so long that you could mistake yourself as dead!

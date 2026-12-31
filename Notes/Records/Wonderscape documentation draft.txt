@@ -1,0 +1,99 @@
+Wonderscape. Documentation.
+Note. This game is in the beta phase. This help menu, and the entire game, may update in the future. Thank you.
+1. Menu navigation.
+Arrow keys. Move to the previous or next item.
+Home and end. Move to the first or last item.
+Page up or down. Turn music volume up or down.
+Space. Repeat the currently selected item.
+Shift + space. Spell the currently selected item.
+Type letters. Scroll to the item starting with the typed letters.
+2. Game information.
+After choosing play, a menu will open with several options. They are the following.
+Practice mode allows the player to hit a wooden target and memorize the skills of their chosen character.
+Battle mode allows the player to fight against a chosen opponent, using their chosen character.
+More options become available when the game is configured to have more than 1 player or enemy.
+2.1. General mechanics.
+There are 3 modes of playing the game. Depending on the mode chosen, half of the controls would perform different actions.
+Press v to enter travel mode. In this mode, the player can walk, turn around, sit down, and stand up.
+Press b to enter battle mode. Here, the player can attack or block with the left and right hand or weapons.
+Lastly, press c to enter special mode. This is used for casting spells using the left or right hand.
+2.2. Global movement commands. These commands will not change.
+T. Jump backward.
+Y. Jump normally.
+U. Jump forward.
+G. Dodge.
+2.3. Travel commands.
+A, w, d and s. Walk left, forward, right, or backward.
+Left or right arrow. Turn left or right.
+Up arrow. Stand up, if the character is sitting.
+Down arrow. Sit down, if the character is standing.
+Q and e. Attack with the left or right leg, used for basic defense.
+2.4. Battle commands.
+A, w, and d. Low, mid, or high attack, using the left hand or weapon.
+Left, up, and right arrow. Low, mid, or high attack, using the right hand or weapon.
+S. Block or reload, left hand weapon.
+Down arrow. Block or reload, right hand weapon.
+Q. Toggle weapon usage on left hand.
+E. Toggle weapon usage on right hand.
+2.5. Special commands.
+A, w, d, s, and arrow keys. Navigate the spell tree. When a spell is chosen and not yet activated, specify an action using a chosen direction.
+2.6. Other commands and mechanics.
+These commands are used to check information and will also not change.
+2.6.1. Tracking.
+Press control plus tab to cycle through tracking categories. Press control + shift + tab to cycle backwards.
+Press tab to cycle through the items in the chosen category. Press shift + tab to cycle backwards.
+Press enter to track the target. When no target is chosen, enter will stop tracking.
+While tracking, press enter again to hear how far the target is from the player.
+2.6.2. Reporting character stats.
+Holding down shift before pressing any of the keys below will report the stats for the character being tracked.
+The character has a health bar. Pressing 1 will check how much health is remaining. When it reaches 0, the character is defeated.
+Normal actions will consume physical stamina. Pressing 2 will check how much physical stamina is remaining.
+Special actions, such as casting a spell or using magical weapons, will reduce magical stamina. Pressing 3 will check how much mental stamina is remaining.
+2.6.3. More commands.
+The character has a commitment level. This will determine how much effort they put into walking and attacking.
+Pressing f will increase the character's level of commitment, while pressing shift plus f will decrease it.
+Press r to charge the character's magical power. If charging, pressing r will cancel.
+Press escape to pause the game. Press alt plus f4 to forcefully close and erase any unsaved information.
+3. Combat guide and notes.
+3.1. Enemy behavior.
+The wooden target in practice mode will not dodge attacks, but not be destroyed easily.
+Otherwise, the enemy will track the player first, before attacking.
+While the enemy is attacking, it will randomly decide to move around. The player must study the enemy movements and attack patterns.
+Occasionally, the enemy will decide to use a weapon or cast a spell.
+3.2. Magic system explained.
+The magic system allows a character to have more than 40 spells. To organize them, it uses a spell tree.
+The spell tree has 4 main directions, used for navigating the spell tree or choosing a cast method. The directions are west, north, east, and south.
+Before a spell can be cast, magical power must be charged first by pressing R. The strength of a spell will depend on the magical power used. The player will be warned if they attempt to navigate the spell tree without charging magical power, or if no spell tree is found.
+Once magical power has been charged to the desired level, the tree can be navigated until a spell is found. Some characters has spells at the first level of their spell tree, while others have spell branches.
+If a spell is chosen but is not activated, a casting method is required. Each 4 directions corresponds to a specific casting method.
+West or east. Cast the spell using the left or right hand as a medium. The spell can then be fired using the chosen hand in battle mode.
+South. Cast the spell using both hands as a medium. This will allow the player to use the spell twice.
+W. Autocast. This allows the player to not use a hand, while the spell is used multiple times. Autocast is weaker than normal casting.
+3.3. Spell casting explained.
+Example 1. Playing as a character who can only cast fire ball.
+To cast the spell with the left hand, do the following.
+R. Charge mental power.
+C. Enter special mode.
+A or left arrow. Navigate west on the spell tree, where the spell for fire ball is located. The spell is chosen, but not activated.
+A, w, d, s, or arrow keys. Choose a casting method.
+B. Enter battle mode.
+A, w, d, s, or arrow keys. Use the spell. If autocast is chosen, doing this will perform a normal attack or block.
+Example 2. A character with more magic branches and spells.
+R. Charge mental power.
+C. Enter special mode.
+S. Navigate east to find, for example, the water branch.
+D. Navigate again to find the support spells branch.
+W. Navigate north to find the spell rain. This spell may or may not ask for a casting method.
+3.3. Victory screen.
+The victory screen appears after a battle is over. It shows how many players or enemies have been killed during the battle, and how many remains afterward.
+The victory screen also shows the type of victory achieved, and the number of time an ally or enemy fell on the ground during the battle.
+There are 4 types of victories, and their description changes based on the number of characters from the winning side. They are the following.
+An easy victory happens when every ally or opponent is alive and has full health.
+A hard victory happens when the number of allies or opponents are less than the total number of allies or opponent. This only appears when the winning side has a total of more than 1 characters.
+A perfect victory happens when every ally or opponent is alive, but some of them does not have full health. This only appears when the winning side has a total of more than 1 characters.
+A standard victory happens when the conditions above are not met by the winning side.
+3.4. Configuring the game.
+In the main menu, the game options allows the player to view their playing stats, read the in game library, and modify game settings. The options are the following.
+View player and character profiles. Used to read about the victory counts and stats for both the player and the characters.
+General battle settings, announcement settings and team battle settings. Used for turning battle announcements on or off, changing the number of players and enemies, customizing teams, and more.
+Thank you for reading, and have fun!

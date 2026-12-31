@@ -1,0 +1,15 @@
+December 8, 2026.
+Erel.
+
+I listened to several animes where powers are like skills. The advantage of those stories is that there are no screens to navigate and find skills in. Simply knowing the name of the skill is enough to activate them.
+I am making a fighting game, Wonderscape. It will turn 4 years old in 7 days. I am thinking about how traditional fighting games make their combos. From my experience with naruto games, combos are just button sequences.
+Wonderscape used to have a magic system, but I turned it off so I can focus on hand to hand combat for now. I want to make it feel good before the fourth year anniversary. The magic system has a spell tree.
+The arrow keys will navigate to branches 1 to 4, which can be a spell container or a spell itself. For example, for an elemental mage, the branches could represent earth, fire, water and wind. Each spell branch may contain up to 4 spells, which can be navigated with using the arrow keys.
+Once a spell is chosen, an extra press of the arrow key might be necessary. It depends on the nature of the spell. Weapon spells needs a hand to wield them with, for example.
+I am wondering if I can use the same approach for hand to hand combos. If I do, it will save me the time I could have used for coming up with a new combo management system. Plus, I can have an excuse for warriors and mages to have different move sets with similar interfaces.
+A warrior's main weapon is either the fist or the sword, and every skill in the branches are physical. A mage's main weapon is the wand, the staff, the spellbook, or just the hands. Hybrid characters could switch between different skill trees by choosing a stance, and the skill tree associated with the stance will be activated.
+This solution addresses several problems. For example, a warrior with different fighting styles can use a series of skills to enter a stance. The stance will replace the skill tree used.
+A mage who can copy the magic of another mage can put the copied spell tree on a spare branch. Choosing it will activate the spell tree with a time limit. When a time limit is reached, the old spell tree will automatically be restored.
+Since a spell or skill on a branch is a handle, the same skill can exist accross multiple stances. The opposite is also true, where a secondary stance does not allow the ability to switch back to the first stance. This creates opportunities for commit-based stances, so switching over to it means that the decision is set.
+With skills or spells being handles, a technique or spell affecting a skill will be reflected on every tree it is present on. For example, the usage limit of the skill can be modified, as well as the cool down timer and the mastery level. This way, the tree system will be flexible.
+Then again, it is just a fighting game. I may not need to plan everything in advance. I just need something that works today.

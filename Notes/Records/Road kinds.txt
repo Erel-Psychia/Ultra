@@ -1,0 +1,9 @@
+• ST for Street
+• BLVD for Boulevard
+• PKWY for Parkway
+• LN for Lane
+• DR for Drive
+• RD for Road
+• N for North, E for East, S for South, W for West and so on
+• APT for Apartment
+• STE for Suite

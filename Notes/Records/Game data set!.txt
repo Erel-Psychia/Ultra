@@ -1,0 +1,395 @@
+practice_target 1 (0)
+0 100 0 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+>
+
+article 10 (2)
+0 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  frost magic_branch
+  <
+    ice_shards projectile_spell
+    snow_ball normal_spell
+    ice_block normal_spell
+    ice_wave normal_spell
+  >
+  nature magic_branch
+  <
+    frost blessing
+  >
+>
+
+cheer 100 (2)
+0 100 100 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg arms iron_pole
+<
+  adventure_cannon weapon_spell
+  nature blessing
+  heal targetting_spell
+>
+
+cookie 15 (3)
+100 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+1 2 1
+fist fist leg leg french_fries_sword french_fries_sword
+<
+  flame magic_branch
+  <
+    flame blessing
+    fire_ball normal_spell
+    fire_waves normal_spell
+    flame_string normal_spell
+  >
+  lightning magic_branch
+  <
+    lightning blessing
+    lightning_bolt normal_spell
+    thunder_clap projectile_spell
+    lightning_curse projectile_spell
+  >
+  nature magic_branch
+  <
+    true_fire weapon_spell
+    true_lightning normal_spell
+  >
+  shadow summoning_spell
+>
+
+crystal 7 (2)
+100 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  eye_laser projectile_spell
+  scream targetting_spell
+>
+
+fatal 9 (2)
+0 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  wind_blade normal_spell
+>
+
+flower 5 (6)
+100 100 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+1 2 1
+fist fist leg leg arms sword
+<
+  energy magic_branch
+  <
+    energy blessing
+    energy_ball normal_spell
+    energy_waves normal_spell
+  >
+  frost magic_branch
+  <
+    frost blessing
+    ice_shards normal_spell
+    ice_block normal_spell
+    ice_wave normal_spell
+  >
+>
+
+forge 6 (2)
+100 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg arms sword
+<
+  mental_throws projectile_spell
+  mental_hold projectile_spell
+>
+
+glory 3 (2)
+0 0 100 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg arms wooden_bow
+<
+  energy blessing
+  flame blessing
+  light blessing
+  lightning blessing
+>
+
+glyph 4 (2)
+100 100 0 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg arms wooden_staff
+<
+  wind_gust normal_spell
+>
+
+light 1 (2)
+0 100 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+1 2 1
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  earth magic_branch
+  <
+    leaf_rain normal_spell
+    plant_rope projectile_spell
+  >
+  water magic_branch
+  <
+    water_sprays projectile_spell
+    water_blast normal_spell
+    water_wave normal_spell
+    tidal_blade normal_spell
+  >
+>
+
+mediator 35 (11)
+0 100 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+1 2 1
+fist fist leg leg arms red_axe
+<
+  energy magic_branch
+  <
+    energy_ball normal_spell
+    energy_waves normal_spell
+    energy blessing
+    heal targetting_spell
+  >
+  flame magic_branch
+  <
+    fire_ball projectile_spell
+    fire_waves projectile_spell
+    flame blessing
+    rune_of_explosion targetting_spell
+  >
+  frost magic_branch
+  <
+    ice_shards projectile_spell
+    ice_wave projectile_spell
+    frost blessing
+  >
+  lightning magic_branch
+  <
+    lightning_bolt projectile_spell
+    lightning_curse normal_spell
+    lightning blessing
+  >
+>
+
+order 5 (2)
+100 0 100 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg whip arms
+<
+  energy blessing
+  declaration projectile_spell
+>
+
+replica 11 (2)
+100 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  energy magic_branch
+  <
+    energy_ball normal_spell
+    energy_waves normal_spell
+  >
+  magic magic_branch
+  <
+    mental_throws projectile_spell
+    mental_hold projectile_spell
+  >
+  nature magic_branch
+  <
+    lightning_bolt normal_spell
+    clone targetting_spell
+  >
+>
+
+sage 8 (2)
+0 0 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 1 2
+fist fist leg leg arms wooden_staff
+<
+  palm_laser projectile_spell
+  energy_waves projectile_spell
+  heal targetting_spell
+>
+
+silent 15 (2)
+100 100 0 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg arms pistol
+<
+  energy blessing
+  heal targetting_spell
+>
+
+space 13 (2)
+100 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  nature magic_branch
+  <
+    wind_gust projectile_spell
+    cold_wind projectile_spell
+  >
+>
+
+stone 2 (2)
+0 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg arms iron_pole
+<
+  earth magic_branch
+  <
+    leaf_rain normal_spell
+    pebble normal_spell
+    pebble_cloud targetting_spell
+    plant_rope projectile_spell
+  >
+  water magic_branch
+  <
+    water_sprays normal_spell
+    water_blast normal_spell
+    water_wave normal_spell
+    tidal_blade normal_spell
+  >
+>
+
+traveler 14 (2)
+100 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg wooden_staff sword
+<
+  nature magic_branch
+  <
+    flame blessing
+    fire_ball normal_spell
+    lightning blessing
+    lightning_bolt normal_spell
+  >
+  dark magic_branch
+  <
+    dark blessing
+    shadow projectile_spell
+  >
+  nature magic_branch
+  <
+    earth blessing
+    leaf_rain normal_spell
+    pebble normal_spell
+    plant_rope projectile_spell
+  >
+  water magic_branch
+  <
+    water blessing
+    water_sprays normal_spell
+    water_blast normal_spell
+    water_wave normal_spell
+    tidal_blade normal_spell
+  >
+>
+
+trial 20 (2)
+0 100 100 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg arms iron_staff
+<
+  energy magic_branch
+  <
+    energy blessing
+    energy_ball normal_spell
+    energy_waves normal_spell
+    energy_sword weapon_spell
+  >
+  law magic_branch
+  <
+    heal targetting_spell
+  >
+>
+
+random 0 (2)
+0 0 0 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+0 0 0
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+>
+
+shadow 15 (2)
+0 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 2
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  dark blessing
+  shadow projectile_spell
+  heal targetting_spell
+  servant summoning_spell
+>
+
+servant 15 (2)
+0 0 0 100
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+2 2 1
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+  dark blessing
+  shadow projectile_spell
+>
+
+unknown_character_value 0 (2)
+0 0 0 0
+0 0 0 0
+(0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0)
+0 0 0
+fist fist leg leg unknown_weapon_value unknown_weapon_value
+<
+>

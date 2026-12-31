@@ -1,0 +1,327 @@
+Part 1.
+I am a blind computer programmer. When I was young, I played fighting games. At first, I tried to copy them, because it was fun! Over time, I realized that the blind community does not have a very good audio game about fighting. So, I decided to change it!
+I already have released 3 games, and releasing them was not an easy task. I have to code, fight against nervousness, and fix bugs, but it worked! Now, I have a group chat full of players.
+My programming journey started back in 2017, but what I was doing was not really programming. If you know about vdj script, it is a language that lets you connect controller keys to actions. That is mixing software, but I made a second mode called X. X is just a variable, and when it is turned on, the entire program becomes a pretend fighting game!
+I used my own voice, because I did not have voice actors. I also used downloaded sounds and sounds from other places, like fl studio. I also composed music for the pretend fighting game. The music was not really good, but it did not matter to me! All that mattered was playing!
+Since it all became possible due to the variable X, all my voice acting files became titled X Pack. Soon enough, the entire pretend game became titled X Pack! That pretend game quickly became an enjoyable hobby alongside mixing.
+Then, in 2019, I encountered a folder called GNUSpeech. It was about a console application for generating speech using an open-source speech synthesizer. What stood out to me was that the folder had 3 important files.
+Gnuspeech.exe, Gnuspeech_front-end.bgt, and Gnuspeech_front-end.exe. I would imagine front-end to mean the user interface, because the interface is in front of the program. When I used the program, it did have a user interface! So, that means the bgt file must be the source code!
+When I opened the file, it did contain the source code! I searched for Bgt, and guess what? It was an audio game engine! All my dreams got presented to me, and I downloaded the program immediately!
+Right after installing Bgt, I went through the entire language tutorial to absorb every knowledge I could! My head was hurting, but it was all worth it! Once I got to the game programming in practice series, my head was already connecting the pieces together.
+When I was much younger, I would play with lego pieces and connect them in different ways to solve a problem. Make a door? Just make a rectangle that is not connected all the way, so it can spin around the wall. Make a slide? Make the other legs of a table longer. I did all of that, and much more. Those were fun times!
+So, connecting puzzle pieces in the tutorial was easier. But making the game was not! I made and discarded so many code files before year 2024, when game development truly started.
+Back in my experimenting days, I made a bad user interface where every option must be entered by the user and validated by the program. It is bad because sometimes, the screen reader would not enter the input field! Most of my players will be blind, and this will hurt their experience!
+I even bridged Bgt and Auto-Hotkey, so that Auto-Hotkey will act as the interface and Bgt as the game. The only thread connecting them together is a shared file, where Bgt would read commands written by Auto-Hotkey. What a clunky solution!
+Eventually, I started building a physics engine. Yes, a physics engine! But not a realistic physics engine. I am not the most academic person, and that is actually one of my (sometimes) weaknesses. I say sometimes, because it can be a strength too.
+People memorize words from books, but I memorize the meaning behind the words. Examples are momentum and velocity. They both involve movement that persists after an object is set in motion, like a fidget spinner slowing down after you spin it, a coin spinning on a table after you let go of it, or a block of plastic falling towards the floor.
+For me, that is basic understanding applied with basic code. My gravity system was just "height_z - = (momentum_z - gravity_constant)", and the gravity constant was just an even number, something resembling 0.0078125. It may not be realistic, but at least the object falls faster as time passes!
+What about terminal velocity? The lack of it is Not a concern for a short world, nothing can fly up to the moon because there was no moon yet.
+That is basically what happened before I published my first game. I built open worlds before discarding them, because the foundation felt unstable. I built a racing game and discarded it, because it did not feel right. Basically, nothing feels right.
+I do have one project, a fighting game. Phase player! It has voiced characters, and I voiced them. It has combos and you activate one by pressing a button. It has win and lose conditions. It even has a continue screen.
+I got inspired by Tekken. It has a continue screen where losing starts a countdown. Once it reaches 0, the game is over. It even has boss fights!
+I discarded that too, because it felt normal. Just press buttons. I don't feel like I'm fighting, I feel like I'm just pretending to fight, even though the game was so much better than X Pack. I needed something better.
+Then comes the next game, Wonderscape. I actually got inspired by the matrix. There was one night when I asked myself, "If I want an imaginary friend, who will it be?" The answer came. A matrix agent.
+Sometimes, I don't want judgement. I just want a listening ear. I would imagine the matrix agent so often. I would hold conversations with him, have adventures with him, and even spar with him. Those were fun times.
+Aside from that, the matrix movies also peaked my interest. I did some research about them, listened to the matrix movies, and decided that "I want to make a world where I can fight him!" This time, I have decided to do better than last time.
+So, I made bullets, punches, and even magic spells. Whenever I imagine the matrix agent, I would have magical powers in the story. I named the game Wonderscape because of 2 words.
+A mindscape is your inner world while meditating. Wonderland is another name for that inner world, but it is used in tulpamancy. According to my research, tulpamancers would allow their tulpas to influence their wonderland.
+Combining those names gave me the new name, Wonderscape! Over time, it continued to grow, until the foundation was not stable. This time, the source code was not discarded!
+I learned from my past mistakes. I yused to build something good, only to discard it later. Sometimes, old ideas can be helpful in future problems too, so I kept the source code of Wonderscape in another folder. After a while, I started a new wonderscape remaster.
+Bgt was abandoned then, and a new project, nvgt, that is open source, was created. I learned how to use nvgt and all its new features. Everything stayed the same until july 21, 2024!
+Back in that day, I was just having fun with a friend nicknamed "The Tornado Chicken". Out of nowhere, another friend suggested that the nickname would be a good idea for a game. We started exchanging ideas, and before long, I found myself thinking. "I have the skills. I can make it possible."
+The game was a 2d endless runner game. You play as a chicken, and you must avoid dying from obstacles. Simple but fun! The simplicity made it possible for me to code it quickly. It was my first published game! I still could not believe that I published a game!
+On january 1, 2025, I decided that the first thing I would to do was make a racing game to honor the old racing game I have built, to put the spirit of that game to rest, and to prove to myself that I can build an old idea, I did some research about cars and started building. A few months later, Wheels of Prio was published!
+Then, around august of 2025, I was playing with an old Bop-It toy. While unlocking the master level of the toy, I was thinking to myself. "I have the skills. I can make it." The fact that Bop-It was easier to make compared to my other 2 games motivated me even further!
+There was just one problem. Bop-It audio games already exists in the blind community, so I would have to make something new and stand out. With that in mind, I studied the history of Bop-It toys, the history of Simon games, and even the history of Atari's Touch-Me game that inspired the Simon game in the first place. All of that gathered knowledge helped me make my own take on the Bop-It game!
+3 games have been published! They kept receiving updates, and Wonderscape got another remaster. It was not published yet, but all of that experience made me good enough to make a stable foundation for the game! I have to let go of old habits, and one of them involves making the source code readable.
+That was one of the reasons why I discarded my old code. It became like radio static that I could not understand. But now, Wonderscape was better than every old version of itself! I plan to make it even better, so that the blind community will know that something like it is possible!
+
+Part 2.
+June 5, 2026.
+I am blind. I love fighting games, and I want to understand what makes a fighting game the way it is. The blind community could use a bit of fighting spirit.
+So, I made one. It is not enough to talk about it. We must know the history behind it.
+
+On the last month of year 2022, I made Wonderscape. The foundation became unstable, so I remade it from scratch right before 2023 came.
+Near the end of 2022 until the first half of year 2023, the second remaster of Wonderscape became great. It gained magic spells, and a lot of them. It came to a point where the foundation cannot hold what is on top of it.
+The game must be made from scratch again on the second half of year 2023. The third remaster focused on world building, but the fighting side was forgotten.
+2 years later, near the end of 2025, I worked on the fourth remaster. I am still working on it until now, year 2026.
+
+Why is the history important?
+After making the fourth remaster of Wonderscape, I promised myself that the combat should come before magic.
+Magic is good to have. There are countless spells that can be added, but a battle is not complete with hand to hand combat.
+What is left after mental stamina? Nothing but physical stamina.
+So, if the players can no longer have fun with magic spells, how can they have fun with what they have, if the system managing those things are not very good?
+The combat system must be better than the one found in the second remaster.
+
+On the second remaster.
+1, you can perform low, mid and high attacks.
+2, you can perform low, mid and high kicks.
+3, enemy blocks weaker attacks and dodges stronger attacks.
+4, attack power can be changed by adjusting commitment level.
+5, low commitment equals weak but fast attack, high commitment equals strong but slow attack.
+
+6, the stronger an attack, the more characters have to rest after performing them or being hit by them.
+7, stamina is reduced after every action.
+8, balance is reduced after every hit that is greater than natural defense.
+9, no balance equals fall, enough balance equals the ability to stand.
+10, sharp weapons like swords will cause wounds, and they constantly drain health until they artificially heal, because if the game is realistic, they would kill the character on one hit.
+11, magic drains mental stamina.
+12, attack temperature like fire ball and ice wave would drain mental power or slow characters down.
+
+On the fourth remaster.
+1, the first 11 items describing the second remaster, the last one needs refinement.
+2, enemies will randomly decide to move around, making the player have to follow them.
+3, better stats management for defense, speed, stamina, health and balance.
+4, grappling a character is now possible, and pushing characters away after a grapple is also possible.
+5, resting and dodging is a little bit longer, adding some extra rhythm to the fight.
+6, getting hit by attacks will now cancel any attacks in progress.
+
+Battle scene.
+Stand, draw swords, enter blocking stance.
+Block attacks from the enemy.
+Strike, enemy dodges.
+Block but cannot because the character is resting.
+Get hit and get a wound.
+Be scared.
+Dodge to avoid getting hit.
+Block with the swords and wait, then attack.
+Successful attack, wounding the enemy.
+Celebrate.
+Successful attacks, until the enemy counters out of nowhere.
+Dodge to avoid getting hit, then block.
+Attack, and the enemy attacks, canceling the action and getting hit.
+Dodge again, then block...
+---
+Victory.
+
+Something is missing. I must fix it.
+
+Future plans.
+1, add flow, so that the more a character fights, the more easier they attack, just like how the body is warming up and unlocking greater techniques.
+2, add leverage so that swinging the enemy around after a block is possible, using the enemy's momentum against them.
+3, add combos so that faster attacks can be performed in exchange for more stamina consumption and resting time.
+
+There are magic spells and the system is much better than the second remaster.
+
+On the second remaster.
+Press f4 to charge mental power.
+Choose a magic key.
+Channel on left or right hand.
+
+On the fourth remaster.
+Press r to charge mental power.
+Choose a magic key for left or right hand.
+Choose again until a spell is found.
+
+What makes it better is that every spell is square-shaped.
+How so?
+
+A character can have up to 4 elements. For example, earth, fire, water, wind.
+Inside the element are attack forms. There can be up to 4 of them. For example, ball, beam, blast, wave.
+If not attack forms, inside of the element, there might be purposes. For example, attack, defense, support, others.
+Inside those purposes, there could be the element forms, or another set of purposes.
+It is even possible for an element form to contain up to 4 optional actions. For example, normal ball, expanding ball, scattering ball, or bouncing ball.
+Casting spell is done by choosing a ritual from the root, into one of the four branches, into one of the four branches, into one of the four branches, and repeat, until the end of one branch is found.
+It is even possible for a character to have complete spells on the first 4 branches of the square.
+This allows a character to have potentially infinite number of spells.
+
+What a beautiful system. How proudly it stands over the second remaster. But something is clearly missing.
+Strike, block, dodge, move, strike, block, dodge, move.
+That is not enough to make a real battle. If the enemy is alive, they would want to do something else. than those 4 actions.
+Maybe they would do a horizontal attack, like the hook punch or an arcing sword attack.
+I can add that using an extra button with just enough time.
+If there are side attacks, there has to be side blocks, or at least, the dodge has to avoid side attacks since side blocks adds complexity.
+
+Why am I avoiding too much complexity?
+Unlike the second remaster that is only for computers, the fourth remaster is compatible with mobile devices.
+I must make all the controls fit in a rectangle screen. The controls should not be too few, but also not too much.
+
+Back to the main problem, the fighting is not complete.
+I know that I am missing something. When I ask myself what it is, I keep thinking the thought "My enemy would do something more."
+But what that something more is, I cannot clearly imagine.
+If I am in a fight, I know that I will definitely do something more than attack and block.
+Like suddenly dash back out of nowhere.
+I have not taught my opponents how to suddenly move. That is a useful idea.
+The side attacks are also useful, but there has to be an uppercut and overhand too, same for the swords.
+All 3 dimensions must be traveled by all weapons so that it would feel like a real battlefield.
+And all those controls must fit into the rectangle screen a phone.
+
+Next is ground fighting, where the fight will bring both people into the ground and they have to position themselves so that the other one will not escape.
+I have not played wrestling games, but it would be interesting to make one.
+
+I have read articles about the tekken game recently.
+It is actually the reason why I liked fighting games.
+It is the second fighting game I have played but the first to make me interested.
+The first fighting game I have played is called naruto ultimate ninja heroes for psp. I was still young when I played it, and could not perfectly imagine what I am hearing.
+I also do not know how they look like, but I understood what is going on, based on the sounds alone.
+
+1.
+Music stops, character screams, they drop and they stay still.
+Someone wins.
+
+2.
+Character's voice becomes louder, music changes, attack changes noise.
+Someone performed ultimate attack and changed stats temporarily.
+
+3.
+Press this button, metal sound plays, characters on the other side is hit.
+Weapon launching.
+
+4.
+Press another button, character screams like they are lifting up something.
+Chakra charge, but when I first heard it, it is battle charge for my mind.
+
+5.
+Press one more button, character makes a noise and something plays, like a wind rustling.
+Certainly a jump.
+
+6.
+Press the other button, there is a short wind and the character making noise, followed by a body getting hit.
+That is a punch.
+
+7.
+Press one button and hear a metal sound, changing the weapon used by the launcher.
+It is a weapon switch.
+
+When I heard of tekken 3, it was much faster and there are no chakra attacks, so I have more time to focus on what is going on.
+Hit, hit, hit.
+I did research and before I knew it, I learned so much about fighting.
+
+Then 2018 came. I learned programming. I want to make my ideas into playable games.
+I have to try many times before I could build a game that I can be proud of. It is not a fighting game. I have built other games and learned so much from the experience.
+Now, it is the year 2026. I have recently read tekken to see how it is doing.
+
+Tekken 8 has a heat system.
+Tekken 7 has a power crush system.
+Tekken 5 has a crush system.
+
+Why are they doing that?
+They think that fighting is composed of rules that you can just follow.
+They assign values on attacks and apply them on characters.
+They do not give the characters those values.
+
+An attack with knockback.
+An attack with very long stun.
+An attack that can ignore blocking.
+
+They turn attacks into sentences. Speak and it will be so.
+They are not treating attacks like words that can form a sentence. Speak properly, and it will be so.
+
+Copying tekken will not be satisfying, even though doing so honors the game that inspired me.
+Copying naruto will be possible, just because it has many weapons that can be used smartly.
+Naruto has chakra and health, but everything from losing balance to combos are too solid.
+Most fighting games use rules like that. They do not change. In real fighting, everything cannot stay the same.
+Everything can change and the best we can do is adjust to them. To find the changes, we must feel them.
+
+Lets not forget about street fighter and the meters for different attacks. They use meters and that is fine.
+But even so, they put attacks into boxes, and that is not fine. In real battles, you cannot press a button and your body will do something automatically.
+Everything must be guided by your decisions and not the rules of the game. You must fight for yourself, and not let the game fight for you.
+
+Most of what they do are not satisfying to follow.
+I have to go to a different road.
+The blind community has to know that there is another way to fight, and I want to experience that way too.
+
+Most fighting games build rules because it is relaxing to follow them.
+They use that method of solving to target a specific problem.
+My problem is that "I want a battle that feels like a battle".
+The problem of tekken and the likes is that they want a battle that feels like memorizing a list.
+But that is boring. What if the way to victory has multiple roads, and it is your challenge to find one that you can walk on?
+That is more fun, because that is more challenging. In your way, everything is constantly changing.
+The victory is not a total chance that you can obtain by following some rules. The victory, for me, is something you must seek.
+You cannot seek it by memorizing what happens when you press a button. You must watch the entire battle and the flows that happens in it.
+I don't also want to make my players memorize a hundred moves and their properties when they can just memorize a handful and control those handful in their own ways.
+Memorizing a hundred moves is not something that everyone can do.
+Memorizing the flow is easy, and picking up a fighting game that relies on flow is easy.
+Fighting should be flexible. One character can be used differently by two players.
+Underestimating becomes real, and that is what I want.
+I want a real battlefield that would make players feel "Oh, wow, I can't believe I lost" or "Oh, take that, I won against the odds."
+That is more important than the number of things one can memorize, because memory does not matter if there is no wisdom to use it properly.
+
+Now, to control the flow. The flow must have a container to make it somewhat predictable.
+It is why rivers has streams. The players must know where the river of the battle is going, and walls are good for containing it.
+It is important to not fight by only following some rules, but that does not mean that there are no more rules left.
+
+The things I can do to improve Wonderscape further.
+Canceling button.
+Everything would change if the enemy decides to suddenly do nothing in the middle of something.
+That alone would cause an earthquake in the entire battle arena!
+How exciting.
+Suddenly, you can't 100 percent trust what they are going to do anymore.
+But we need more than a simple cancel button.
+A tackle button.
+In a pure physical fight, this will be useful.
+In fact, it looks so easy in my mind, I can do it in real life if I really wanted.
+Just push somebody, even without a grapple. It is possible, so this needs to happen in Wonderscape too.
+Did I forget about the eyes? I should not have forgotten. Or the face. Or the head.
+So many body parts ready for hitting. So many ways to change the battle. So little controls to make them all fit.
+For now, at least. If I find something to change that, maybe I can make a solution. But that is for later.
+I must process this realization for now. Fighting on a tablet is so much easier than on a phone. But I have to make it accessible on the phone too.
+I want to ride on a car while fighting on the phone, because why not? One can dream, and one can make a way. And I will do my best to make sure that others can walk on that way too.
+
+Part 3.
+August 10; 2026.
+Progress report for Wonderscape, my dream game.
+I have done it! I have defeated the second remaster! I have proven to myself, along with the second remaster, that starting a fourth remaster was not a mistake! And most importantly, I have fulfilled my unspoken promise that I gave myself and my beta testers. I said that one day, the game will rise again, better than ever.
+Now, look how much better it has become! The physics system is now stable, the entire combat system is improved, the characters are smarter, newer features has been added, and most importantly, the game is future ready!
+Those are just the summarized reasons why the fourth remaster is so much better. But if I break it down, the summary becomes a beautiful list! Writing them all down makes the victory even sweeter!
+First, the physics. Back in the second remaster, I use a 2-dimensional array of item handles for the entire arena of the game! For the tiles, I would use a 2-dimensional array of tiles. I always thought that a longer loading time was better compared to making a 1-dimensional array of often colliding items.
+The results speak for themselves! The 1000 by 1000 arena would take seconds to load, even though it has almost nothing. Compare that to the new and improved 1-dimensional array of characters, projectiles, and walls. Even setting the arena's size to 2500 by 2500 does not slow it down that much!
+At the time, I was fully convinced that a 2-dimensional array is a perfectly good solution. I did not know how much faster 1-dimensional arrays can be, and how the 2-dimensional array would break the system!
+Characters being erased, only to be accessed by another function, causing an error? Check! Characters being at the wrong square? Check! There was even a time when projectiles used to be part of that 2-dimensional array, and of course, it would turn characters into projectiles after hitting them!
+Now, all I need to do is ensure that characters, projectiles, and walls are properly being cleaned up. It is so much easier! Did I mention that I have not added any walls yet? The physics system is just waiting for walls, and it will know what to do!
+That is not all. Because the game is ready, I can add the ultimate spatial partitioning system and trust that the game will handle it. Get ready for octtrees! Soon enough, I will be making houses and buildings without worry, and the physics system will take care of them all! That will be a lot of fun!
+Next is the combat system improvements. First, hand to hand. Back in the second remaster, there was no grappling, no proper attack cancelation, and every attack would always have the same speed no matter what your commitment level is. But now, attacks with more commitment will become slower, and restricting a character's movement is now possible!
+Of course, the improvements will not be complete without tweaking the stats. That is where the new mastery system comes in! This is not available in the second remaster, because stats are not divided, and characters are treated as simple opponents.
+In the fourth remaster, there are 4 stats. Physical, balance, mental, and magical. Each stat has current and maximum values, as well as a mastery level.
+Physical determines a character's general stamina, which measures their endurance, and immediate stamina, which is used for executing heavy attacks and risky actions. Balance determines a character's ability to stay upright, along with their ability to withstand physical blows.
+Mental, which is currently not in use, determines a character's ability to focus on their surroundings and think. Magical determines a character's magic power, and how much of it is being charged for a spell.
+What does the mastery system do? Each character in the game can have different masteries distributed across all 4 stats. There are 2 rules in the mastery system. 1, masteries must be a number from 0 to 100. 2, the system must normalize every mastery so that their total sum equals 100.
+Very good! This means that assigning 100 to physical mastery would give it 100, while assigning 100 to all masteries would result in those numbers becoming 25 instead. No character can be overpowered, and each has their own specialty! That is what I call uniqueness!
+Now, for the other half of combat, the magic system. This is where the improvement literally became magical! Back in the second remaster, you can only have up to 8 spells per character. Even after extending the system, you could only have up to 99 spells. That will not be a normal problem, if not for the interface!
+Casting a spell would require you to charge your magic power, which is normal, followed by pressing the keys f1 through f8. In a much older version of the second remaster, you would have to type 1 through 99 instead. You have to potentially memorize 99 spells, and nobody wants to do that!
+Not only is it a waste of brainpower, but spells have different categories. Throwing them all into a list without organizing them first is like making a queue of people in a restaurant, when you could just give them tables and sort them by table number.
+With that knowledge, I made tables for spells in the fourth remaster, or rather, spell pages. It is very simple. You will start with a main page, and that may contain up to 4 sub-pages, often refered to as branches. Those pages could then contain up to 4 sub-pages of their own. In short, I made a spell tree!
+This may be more complex than a simple long list, but the room for organization is worth the complexity! Imagine an elemental mage who can use all the 4 elements. Instead of having to memorize a long list of spells, you can just choose one branch from the spell tree. Earth, fire, water, and air!
+Suddenly, a spell tree is much easier to memorize! The maximum number of spells can range from 4, to 16, to 64, to 256 and beyond! That is not all. Each spell can fall into one of several categories!
+A spell can be a weapon holder, which will ask you to choose a hand to use the spell with. You can even choose both hands or autocast! Autocast is basically using your mind as a hand, but the downside is more magic power cost and weaker spells. Useful for when your hands are full.
+A spell can also be a projectile holder. It automatically uses your mind, causing an attack to fly out from in front of you! A spell can even be a summon holder, which will cause a magic field to appear. Once that field is fully charged, a character will be summoned! Who the character is will depend on the spell.
+Lastly, a spell can be a character holder, which will give the caster or a target a condition. This condition can fall into one of 3 categories. Blessings, curses, and effects.
+Not only does the second remaster lack a spell tree and the ability to summon other characters, it also does not have condition categories! Back in the second remaster, there was a spell that would let a character make clones of themselves. That is different from summoning, because in that system, making clones was easier. That is only true in the beginning!
+The clones would often turn against each other, and the worse part is that they never disappear! Now, the new and improved clone spell would give each clone a condition known as construct! This will let them know that they are a temporary existence and must disappear after some time. The more magic power you use to make a clone, the longer they can stay! Awesome!
+With this condition category system built, I could make a spell that can erase all blessings or curses from a target! No more complicated checking! I can even make a condition that would pretend to be a blessing by falling into that category, when in actuality, it is a curse! That would make for an interesting challenge!
+Speaking of challenge, the new and improved intelligence of the automatic characters made the game more fun and challenging! Back in the second remaster, an automatic character would simply track the target, attack, and react until the target is defeated. I know that the intelligence of automatic characters are not very good, but at least they are not so simple minded!
+In the fourth remaster, automatic characters would start by patiently waiting. Then, they would follow their target. If they bump against someone, they will change directions. That alone makes them a lot smarter!
+While attacking their target, the automatic characters would occasionally take a step towards a random direction, forcing you to turn or change positions. While turning, you could then be attacked! That's a character who knows basic strategy!
+Back in the second remaster, characters would have knowledge of every spell they can use, and would choose one depending on what just happened. If health is low, heal. If recently attacked, use a force field. If thrown away, float safely towards the ground. If time can be frozen, do so when the target casts a spell.
+It felt like fighting a robot! The newer characters may not know their skills just yet, but they know something even more important. Retreating! At first, they would randomly choose attack patterns and spells, and in the end, once their health is low and chances of winning is close to none, they will turn around and run away!
+A character who relies on a strategy that can be broken has a lower chance to survive compared to a character who knows how to run away and hide. Chasing after them is always satisfying, especially after the surprise that comes with watching them suddenly disappear, thinking that they can run from me! Automatic characters from the second remaster has no sense of preservation!
+With an intelligence like that, it is only a matter of time before they become capable of memorizing player patterns and making their own plans of action! I just needed to make a character action protocol. Every character will broadcast what they are doing to the world, and other characters will be able to pick up the signal! Based on that information, their memories of past events, and their predictions of the future, they will be able to plan accordingly! How exciting!
+Imagine being able to broadcast commands to a squad of characters! Mages would fire spells at once, warriors would surround their targets, and before long, the enemy intelligence will get confused by a lot of events taking place! I cannot wait!
+So, the hand to hand combat, along with the magic systems, are both improving. Is that all? Of course not! Features that are not present in the second remaster also deserves recognition. I still cannot believe that they exist now!
+First major feature is android support! That is understandable, considering that I used a different game engine to build the second remaster. That is just the main reason! The other reason of it being a major feature is that the game system I have built is cross platform! I can play the game in the room or in the car!
+The second big feature is team battles. I have been talking about this, but team battles are much more than just putting characters into the arena. You can customize player and enemy teams! Want a group of fire mages to fight against wind mages? Check! Want a battle between masters and students? Check! Want the champion to try and defeat an army of adventurers? Check!
+Third, the character management system has improved significantly! This introduces several new features, and one of them is victory types! Unlike the second remaster, where there is only one victory or defeat screen, the fourth remaster can display 4 victory or defeat screens based on how the battle ended!
+If the winning side did not lose any health and member, that is an easy victory! If the winning side did suffer damage but have not lost any member, that is a perfect victory! If the winning side have lost members, that is a hard victory! If the winning side only has 1 member, and that character has taken damage, that is a standard victory!
+Perfect and hard victories are only shown when the battle that took place has more than 2 characters. Not only that, the victory screen also displays the duration of the battle, the total number of characters killed from both sides, and the number of characters remaining on both sides.
+Fourth, there are now character profiles in the game! Character profiles are records of a character's victory counts. This includes their easy, hard, perfect, and standard victories, along with their recorded victories against individual characters.
+Of course, players has their own profile as well! If the player won 5 easy victories and 7 standard victories through different characters, the statistics manager would update the profiles of both the characters and the player. Suddenly, looking at your battle history is not an impossible task! Imagine playing the game for weeks, enduring countless challenges, and one day opening your profile. It would be fun to read your victory count for every character!
+With enough improvements, character profiles can display more of their uniqueness, like their masteries, equipments, and spell trees! Then you can take their profile into consideration when building your team! You could even make teams with opposing profiles fight against each other, like a team of characters with high victory counts against a team of characters with low victory counts. That will be a lot of fun!
+And the fifth and last big feature. A stable saving system that never crashes! The second remaster's save system is not working correctly, which is why game configuration can get lost or misread. Now, with the save system rewritten, profiles and teams are now safely stored, ready for use in the next game! The experience has become smooth!
+Will there be more features? Absolutely! Will problems be fixed? Of course! By fixing those problems, the game will have more features, because the features I came up with are the exact solution to those problems.
+First, too many characters! Being stable not only means being able to add as much characters as I want, it also means that managing them will become more difficult as time passes. Imagine a hundred characters in one menu! Fortunately, the game world has several cities. While they are not built in the game yet, the system is being prepared to handle them. The cities will not just organize characters by origin, it will also fix the second problem!
+Second, no progression system! All you can do is fight and record your victories, but it does not have to be that way forever! Once the cities are done and the characters have been organized, unlocking cities will become possible! Just defeat the first city, get a new team slot, and receive a reward in the process! That will also solve the third problem.
+Third, winning is easy! Team battles are instantly available the moment you start the game. By turning into a reward that you unlock after defeating city 1, the sense of progression will increase! This also allows me to lock a feature that, while not present in the second remaster, can also break the game's balance. Strong mode!
+Strong mode should only be available after you defeat the boss of the last city. In this mode, every character becomes level 100! That should not be a big problem, now that the characters can have their own masteries. Of course, the progression system solves another problem!
+Fourth, no tutorials! Watching beta testers play the game and lose is always a sad experience. I will not always be around to guide them, so the game must have masters that can offer lessons to the player. I cannot wait to learn from a master! It will be so much fun!
+The last problem that I must one day fix. Missing features. All problems above must first be solved before the last one! The characters might be able to plan, the magic system might allow for world-breaking spells, and the victory profiles may get a thousand wins, but if every battle does not feel important, no feature will matter in the end. Those are all the problems for now!
+The game has come such a long way. I can still remember the first months of this fourth remaster. I was not so sure if I could make it this far! But now, here I am, writing my accomplishments and future plans. How has the game not needed another remaster? The answer is very simple and important. It has to do with the game being future ready!
+Of course, the game is future ready because the systems are stable, but that is not the only reason. Part of being future ready is learning from mistakes and being careful not to repeat them. There has been a lot of mistakes in the second remaster that I have to get rid of!
+First, I made the code readable! Back then, I was confident that writing ctr instead of characters would be fine, since shorter code is much smaller on the disk. I did not know that writing short code would delay my thought process, because I have to translate ctr to character, and character to ctr. Imagine doing that for the rest of the game! And when you do leave it for a while, the entire game suddenly becomes a foreign language!
+That is why I deleted the first, second, and third remasters. Their languages stopped making sense to me! Now, with a readable code, I find it easier to think about my systems and how to modify them! The brainpower that was supposed to be for translation can now be used for decision making!
+Second, I made characters recognize their leaders properly! Back in the second remaster, leaders are integers pointing to an index in the character array. That character array is 1-dimensional, and the same character also exists in the 2-dimensional array of the game world! Since characters get added and removed, both on the characters array and the game world, integers suddenly became the cause of errors reporting that the index pointer is out of bounds!
+Now, the leader is just a character handle, which will be emptied once the leader dies. Suddenly, characters are following the right leader and attacking the right enemies! No more index pointers going out of bounds!
+The last and most important action that made the fourth remaster possible is the same plan used by the newer characters in the first seconds of a battle. Patience! I did not act like the characters back in the second remaster. Instead of rushing towards the magic system, I waited until the physics, hand to hand combat, and character alliances are working together smoothly! Like the newer characters, whenever I bump against obstacles and challenges, I find a way to go around them without losing sight of my target! Most importantly, when something does not work, I follow the footsteps of the newer characters and do a tactical retreat!
+In the battlefield, once you chase a retreating character and defeat them, they will never get to fight you again. What about in real life? The reason why the newer characters felt less like robots is that they have understood something valuable. Know when the battle stops being worth winning!
+In the future, I could add battle rounds, where fights can happen multiple times, and the winning side with more victories will win! This would require me to add a new type of victory. I will call it earned victory! It does not matter if the winning side has 1 or more players. A victory is earned when it is worked hard for!
+With that, I have finally finished my entry on how I have become victorious against the second remaster! To ensure that this victory will not blind me to the possibility of defeat, here is my message for my future self. Become smart to code smart! If you want characters to learn something good, it is often a good idea to learn it first. I have learned patience, finding alternatives, and retreating along the way. Without realizing it, I have passed those lessons on to the new characters! So, if there is a skill that you wanted to teach them, make sure to have it as well! It might be useful.
+

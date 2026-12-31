@@ -1,0 +1,248 @@
+Year 2026.
+Erel.
+
+December 3.
+8:20 AM.
+Oh big no! Time is moving forward. I need to hurry!
+My game, Wonderscape, was made back in december 15, 2022. It's next anniversary is in 11 days, and I want to make it worthy of that milestone! I need to improve it so I can show it off.
+I really wanted to make it playable before then. Now that the final term for college has ended, I am free to use my remaining time to work on other goals. I survived college, and I will survive this!
+I loved the goal so much that I told myself that I will treat it with all my seriousness. I will fight against any urges to be lazy and struggle through solving problems! Even if it means doing hard work and making hard decisions.
+I even disabled the magic system yesterday! That was a hard choice to make, especially since magic has become my reason for updating the game! But that reason is also the problem.
+The magic system is getting in the way of development. I can't focus on fixing the enemy intelligence, improving the sound design, and strengthening the foundation of the system, not while constantly being distracted by the thought of adding new spells! I need to hunt down the problems of the game, one by one, so the grand spells will have to wait until december 15!
+Yes, I may not succeed, but I must try, so that I will regret nothing! With that, I woke up early, took a shower, and prepared. My hunting starts today!
+
+I quickly made a test script. I intended it to have less menus in the way, so I can get straight to the fights. But then, I realized that testing multi-character battles will become impossible without the ability to choose the number of players and opponents, as well as choosing a specific character to fight for each slot.
+So, I opened the main game instead to start a battle. It was surprisingly easy! The battle arena is just 3 menus away, starting from the main menu, to the actions menu, and finally, to the characters menu.
+There was music, there was punching, and there was the victory screen. Going through all that should not slow down development speed. I realized that I did not need the script at all, so I deleted it and waved goodbye.
+
+The magic system is my first problem. So, what's problem 2? Enemy constantly falls!
+What's wrong with you? Do you not have enough balance? Do I need to experiment with balance stats just to see what your problem is?
+Fortunately for me, I can simply add a new character and call it A! That way, it will be the first character to appear, perfect for testing purposes. Since the menus in the game uses a constant for maximum characters, and that constant is an enum, I do not have to worry about destroying the interface at all!
+Welcome to the roster, A. May your time here serve us all by helping us better ourselves! Who knows, maybe you will manage to make me like you and add you as an official roster, but that would need me to come up with a name better than A.
+That does not matter right now! On your feet, on your legs, and show me the stats responsible for your poor balance. Be ready for sudden surges of power, as well as sudden losses of it!
+
+9:35 AM.
+A has been deleted! I should have known that my language translation system would not recognize A as a proper character and would not print his name properly. How unfortunate!
+Since my language translation system use keys to find a translation, I made character keys to consist of the word character, followed by their signiture. A character signiture is a number identifying them.
+A may have become the first character, but in my translations, the first character is Article. Looks like A has no space to fit in! How unfortunate.
+The opposite solution does not work, either. Moving A to the end of the charactre list would not let him appear as a selectable character. A small percentage of the list is reserved for summoned characters.
+Aww! Normally, a menu will be able to find every character in a list, but mine does not allow summoned characters to be listed. Why is that?
+Simple! The characters enum has 2 points called Unknown Character and Unknown Creature. The character selection menu is only allowed to show characters before the first point, while summoning spells can choose up to characters below the second point.
+Even if I add A before the Unknown Character point, the translation system would change his name to Random. The character signiture of unknown character is also used to signify to the game that a random character must be chosen. Like I said, how unfortunate!
+So, A is simply not going to help me at this point. Speaking of character signiture issues, even though the magic system is disabled, I was confident that I know the game enough to solve another problem. A magic related one!
+That is why, I improved the character creation functions. Yesterday, back when the magic system was still enabled, I accidentally cloned the practice target. I thought I was cloning myself!
+I am glad that accident happened, because it was informative. Instead of cloning the target practice normally, I discovered a problem! It is related to how the game handles a character signiture of 0.
+Since practice target has an ID of 0, passing 0 to the character creation function would let me choose a character. It is used for making allies and opponents appear in the arena. Unfortunately, I must now close 10 menus just to make 10 clones, which is also unfortunate!
+The reason why a practice target can appear instead of it being a random character to practice against is a special condition in the character selection menu. That special condition was not used by the cloning spell! Additionally, I knew that I would summon more characters later on, so it is better to separate menu-based character selection from event-based character selection.
+Thankfully, the new character creation functions should prevent this from happening again. But since there is no magic system right now, there is no way to find out! That is perfectly fine for me.
+I have also scrolled past my disabled magic system and relocated a section of it responsible for providing blessings and curses to a different file. I also added functions for complex alliance checking. In the future, I want items and objects used or summoned by characters to point back to them, and the alliance system should be able to detect that the items or objects are part of the alliance!
+Now, I should be able to get back to figuring out why the balance of characters are failing. But of course, there is another problem preventing me from doing that! I have accidentally destroyed my character spawning system, so characters will spawn without being detected!
+Additionally, since both the training and battle modes are designed to end once the arena is empty, this means I would always get a message saying no one was left alive in the arena every time I go to train! And since the player is allowed to control the main character for a short time before the victory screen appears, they can still do a victory dance even though technically, no one was left alive in the arena!
+How unfortunate. I must have made a mistake while updating my character creation functions. Looks like it is time to continue my hunting!
+
+9:54 am.
+So, I finally fixed the character creation functions. I fought with the first character, Article, against a mirror copy of himself, Article. They are both level 1.
+I got punched. I counter-attacked. The enemy fell.
+Why does it feel so satisfying? Nothing is particularly special about what I did. I just changed the level to 1 and removed all masteries.
+I restored the character to level 10 and braught back the magic mastery, which is useless right now. It was still satisfying. I realized that the reason why is because I cannot press the charge mana button, and I can only rely on physical attacks.
+Finally! I also turned off the music and only focused on the combat to find what else is missing. When I made the test script an hour ago, I was focused on problem solving speed rather than problem solving itself!
+Now, by clearing my mind and looking for what was bad, I also opened myself up to see what was good! There is a lot of good! For example, it is so good to be taken down by a fist again!
+No more fire balls. No more blessings or curses. Just me, myself, and I.
+I spent some time exchanging punches, playing with the dodge, and even standing still just to get punched. Right now, as I am writing this paragraph, I am listening to Article hit me, walk around, and somehow, believe that he is getting attacked, causing him to dodge? That last one can be a problem.
+Actually, maybe it is my character who was dodging. Did he learn to react by himself? I will need to add a monitor to check that.
+Only automatic characters are allowed to react. The main character was supposed to be controlled by the player. Yes, this is definitely a problem, my third problem so far!
+In any case, there is another problem, of course. I just noticed it while writing this and listening to the game play itself. The stamina loss is gone.
+The enemy has not fallen to the ground because of tiredness. Additionally, the enemy had not tried to defeat me yet, just patiently attacking me with light punches. Another problem!
+Looks like my problem hunting is working! The more I sit down with the problem, the more I understand its nature. And here I thought I will need to ask for help or argue with AI.
+A while ago, I realized that AI will not be able to help me, however fast it may be. People will not be able to do the same, since they do not know everything about the game like I do. I knew that no matter what, the only person who can make a difference is myself!
+Not to mention that the responses of AI are starting to become repetative to me. Compliment my decisions, question my decisions, write some pseudocode, pretend that the problem exists in another form, and finally, ask a question that will either help me understand the problem or distract me with another idea. Ugh!
+Having that kind of response for some time now is starting to feel annoying. I need solutions, not instructions! And it turns out that I needed to be a solution hunter to finally find what I was looking for.
+But seriously, who was dodging? If Article thinks he is attacking himself, then he must have drunken some alcohol, which is strange. Last time I checked, there is no inventory system, drunk force, or even an alcohol item.
+No matter! I will fix this. Time to continue hunting!
+
+10:08 am.
+Since when did I remove the inability for players to have an instinct? They were not supposed to dodge automatically! That might be useful later to add into a spell, but spells will have to wait until near christmas.
+Does that mean, all this time since whenever until today, my character has been dodging and blocking attacks without me knowing! Yes, the instinct can also block attacks. Is that the reason why I heard blocks a week ago and a while back?
+Ugh! I am just glad that the instinct for player-controlled characters are gone now. Come back later when you have room!
+So, my conclusion. Characters has different balance masteries. I might update the balance stat a bit, but this is not a very big issue to be concerned about.
+Yes, I was concerned about it a few hours ago, because it did not feel satisfying yet! Now that I can punch and get punched, it feels like the fall is not a random word. It is part of the conversation!
+The important issue is that characters are not capable of growing impatient or more serious. Another important issue is sometimes, characters would dance randomly while walking towards me. They should have a confident stride!
+I will worry about that later. My simple pathfinding is surprisingly more complex than the idea of adding the ability to grow more serious in battle. I can either spend this day fixing that, or I can spend the day adding new features that will strengthen the foundation.
+I have chosen to focus on what I can do easily! Pick easy now, pick hard later. That way, I will have energy remaining for when the pathfinding challenge eventually comes!
+Now then, about the seriousness problem. Since my stats are capable of being drained and recovered, I should be able to leverage that ability for seriousness as well. Perfect!
+Looks like it is time to add a new character stat called flow. I have been thinking about this stat since june! Which reminds me, june is the time when magic started to be built in the game!
+So, that was the reason why good combat features like grappling and commitment levels stopped appearing? It was all because of the bright, greedy, simple magic! If I hadn't added magic, would I have been able to add the flow stat, the mastery system, and even the battle rounds?
+Ugh! I can't believe this. Oh well, better late than never, as they say.
+
+7:25 pm.
+Wow! Time passed so quickly. I not only worked on Wonderscape, but also chatted with a friend, ate lunch, ate dinner, and worked some more.
+Time can sure fly when you're having fun. I never knew that simple hand to hand combat with an entire army can be so magical! They sound so funny and amazing!
+So many footsteps. So many impacts. So many notifications of people being defeated, even though all they're doing is hunting and punching each other down!
+The hand to hand combat was so good! I got convinced to turn on the magic system again for a moment, and found what is taking away the excitement. Characters use magic spells often, reaching a point when it becomes a common event that stops feeling ordinary.
+I do not like that, so I experimented. I made it so that charging magical power has a chance of failure. It solved the problem, but now, I must disable magic again to keep myself from getting distracted!
+And of course, I discovered some more problems! Like edge cases that I have not noticed before, both inside and outside the magic system. Out of all those problems, there was one that appeared and was never seen in the game before, as far as I can remember.
+Whenever I lose while tracking an enemy, the entire game crashes! It took a while to search for the cause of the crash. Now that I have a clue, I know where to go next.
+Unfortunately, there is another, equally important problem that I am experiencing. I am feeling sleepy! Maybe beginning this day early and spending most of my time thinking was not the best idea.
+Day 1 of hunting completed! I guess I will allow myself to celebrate it. There are 11 days more.
+I have solved more problems than I could have imagined, so I have reasons to believe in myself! The tasks ahead are not impossible to complete. But before that, time to celebrate and rest!
+
+9:03 pm.
+Wait! I fixed the crash! I just can't stop thinking about it and I finally got it to leave!
+The easiest way to summarize the cause of that problem is this. The systems are looking for characters that no longer exists! I just had to stop that from happening, and the crash is history!
+At last, I can call this day satisfying. The hunting is officially over! I can sleep easy tonight.
+
+December 4.
+11:36 am.
+I am back! This morning, I was thinking about a video I found a while ago. It was about someone making a very fast sword, and he talked about the art of quick draw.
+He said that a master can draw a sword and swing it in just 12 frames. Since most games run on 60 frames per second, that should mean a master can attack someone in just 200 milliseconds. Incredible!
+Swinging my hand took 250 milliseconds, and that is without holding anything! Additionally, my muscles felt a tiny bit tired. For someone to keep practicing that technique for 26 years must mean that the person has a lot of determination!
+Yes, the video did mention that someone can be a master of the technique for about 26 years. The inventor did not have time for that, so he made the fastest sword. I did not have time for that either, so I asked an important question.
+What does it mean to perform a quick draw? That should caust a lot of stamina to perform. Why do people need it in the first place?
+What would normally drawing a weapon feel like? I realized that it must include adjusting your grip, getting used to the weight, and mentally preparing yourself. That takes time, time I did not add when characters in Wonderscape draw their weapon.
+Looks like today is feature day! Make drawing weapons feel important. That means I must find more sounds for the sword, the iron staff, the wooden staff, the iron pole, the french fries sword...
+Oh no! I am hungry! It is not a good idea to think about the french fries sword right now!
+Anyway, that is my current objective right now. I need to organize my weapons folder and make room for new sounds. While doing that, I decided to rename sword to dagger.
+The sword sounded small, and I know a larger one, so dagger it is! I made movement sounds for the new sword. I was going to look for a sword hit, but I accidentally opened a combat sound library.
+Since I was there, I listened to every sound. Now that I am done, my mind is filled with questions about fighting. I feel like reevaluating everything I have learned about combat so far.
+That combat sound library has more expressive attacks than Wonderscape currently does. I found out what the game is missing. Combos!
+I knew that I have to add combos since june. June again! Magic truly is the problem here.
+What does it mean to make combos function? Do I need to record button sequences? I once played a game that does that, but I have to reject this approach.
+The player's mind must not be filled with memorized button sequences when playing Wonderscape. Fighting is not something you memorize. It is something you do.
+Sure, you have to memorize the right buttons for doing an action, but I would like for Wonderscape to be flexible. If there will be combos, they will result from a series of actions that compliment each other, not some events resulting from a button sequence!
+So, we have important weapon draws and flexible attack combos. How hard could it be? Hard when I am feeling hungry and the kitchen has not finished cooking yet!
+No matter. I can at least wait for lunch while looking for the hit sound of the sword. Better late than never!
+
+7:29 pm.
+Hello again! Dinner just passed by, and I am here, feeling sleepy. Again.
+I added the new sword and made the necessary adjustments. Now, characters can have daggers and swords! That was all I could do for today.
+I got distracted by playing another game, and could not bring myself to implement anything new, like the weapon draw. Before I knew it, dinner is approaching. It is honestly sad.
+I told myself yesterday and the days before that I would work hard before the 4th years anniversary of the game. How can I make this promise come true when I can't even work on a single weapon draw? Will I fail?
+I don't think I will. Maybe it is just me feeling sleepy. I could add a basic version of the new feature, but I don't want to play careless.
+I have learned in my years of programming that you don't just add something new without doing it carefully. That is why I cannot bring myself to do anything. Updating the weapon draw feels like an important task.
+Wait. Now that I think about it, I can probably get away with a few basic sounds and a simple number. It doesn't have to be the final version of the new weapon draw system!
+That's it! Sitting down with the problem revealed the solution once again! And so, just like how I did last night, time for another, last-minute coding. I can do it!
+
+7:57 pm.
+I don't think I can keep working for much longer. I did manage to make extra sounds for the dagger. That is it for now.
+Before I go, I would like to write some reminders for myself tomorrow. Yesterday, my friend played Wonderscape. He opened the library menu and came back to it a couple of times.
+He was looking for an actual book. The library was supposed to be there, just to help me list every object that are included in the game. Useful for when I just want to read them in different languages.
+But he has a point there. Not only does the game need a good library, but also a translation for the help section in all the languages. So, one of the tasks I must work hard on is the completion of the library and help menus.
+I have decided. Soon, the library will not be empty, the help menu will be the same, and all weapons will have the ability to be drawn! That is a quest.
+
+December 7.
+8:50 am.
+Hello! It is an amazing monday! The start of a new week, the day when workplaces open, and my starting point for a new approach to celebrating the next anniversary of Wonderscape.
+2 days ago, before I could even work on the game, my mother told me that I need to practice playing the piano. Because on the next day, I will perform at a christmas party! So, wishing to do my best, I practiced and had fun doing it.
+I also got curious and searched for an anime about playing piano. I found one titled Forest of Piano. I listened to all 2 seasons and it was so much fun!
+I realized that there are times when a certain goal is too far to reach immediately. It is better to reach a much smaller goal that would bring me closer to reaching the larger one. With that, I changed my plans for the near future!
+Instead of making a better combat system, I decided to make the foundation where better combat can stand upon. Things like a battle rounds system to allow a match to be repeated multiple times, a card deck system to ensure that a character is only chosen once, and a replay dialog asking the player if they want to repeat he last match they had.
+There are more, such as a time limit system that will automatically end the match and advance to the next round, or display a continue screen once all rounds are completed. I also need to add cities and transfer characters into them, as well as make my progression system. They sound so simple, but finishing them would mean so much for the game!
+8 days left. I need to work on all of these items in just 8 days. Even though the task is not challenging as a good combat system, it is still making me nervous!
+I feel like a pianist in a concert, climbing up the stage, feeling the cold air on my skin and hearing the audience applauding me. It is either do good or do bad! I really want to do my best, even if the only judge I have is myself.
+The first thing I want to work on is something that would fix the most annoying thing in the game. Even without battle rounds and time limits, repeated characters in a match sounds annoying! Time to create the card deck system and put an end to this annoyance!
+
+1:50 pm.
+Hello! I did not work on the card deck system, because I realized that it needed more work than I originally thought. So, I worked on something else, and the results are simply amazing!
+I did it! I added the battle rounds and time limit system! I even updated all the english languages to support translating those!
+Of course, the battle rounds has problems right now. A beta tester even discovered that they can cancel a battle, and the characters they chose would remain in the arena! It was funny at first, but when their computer slowed down because they wanted 100 allies and opponents in the arena, I realized I needed to fix it.
+So, I did fix it. Not only that, but I finally managed to organize the game's settings page! Options for battle and announcement configurations are now separated.
+I also realized that I cannot just run away from a feature, especially when a beta tester is involved. So, I added a magic switch option that is off by default! I will let someone play with it while I go work on what matters.
+Additionally, I managed to fix the issue with the stats! The stat reporting keys for characters and targets are not working, and it turns out that the stat reporting function is not doing anything! How unfortunate!
+With that, I fixed the stat reporting function and added 5 stats that can be reported. Of course, I fixed another problem with the target tracking that causes allies to be skipped! It seems like my problem hunting is working once again!
+Finally! The game is starting to feel a bit more stable. I just need to fix the battle rounds issue, and the anniversary will become better!
+
+6:55 pm.
+Finally! I fixed the battle rounds system! I can fight someone multiple times now, which is really, really great!
+I also made it so that you can fight more than the total rounds required if there was a draw during the battle. The player or enemy must now win the number of rounds set, and only then will the battle end! The fighting mechanics may not be very great, but the round system is!
+The tracking system is fixed yet again! There was a mistake with the tracking reports, because instead of speaking the number of allies, it speaks the number of enemies! When tracking the enemies, the number of allies is spoken instead!
+I wondered if I should make the practice mode isolated from the battle rounds sytem, but it is nice to challenge myself by defeating the practice target multiple times in succession! Doing that in a time limit of 1 minute is even more challenging! Everything is working!
+Of course, there was yet another problem involving the flow system. The flow is not charging and the characters are actually not becoming stronger! How unfair!
+
+December 9.
+5:30 pm.
+I did not get anything done yesterday, unfortunately. Just thinking about the city system made me freeze in fear! But last night, I felt disappointed in my lack of progress, so I picked my mind up today and made myself work on it.
+I spent around 30 minutes trying to come up with city names. It is one of the reasons why I froze yesterday. My old city names felt like they sound too strange.
+Just the thought of trying to help players pronounce them makes me want to roll my eyes! Fortunately, character names are english words, so I can use the same approach to all the cities. Suddenly, the named cities are ready to be added!
+I felt both excited and unsure. Excited, because I am actually making my city system! I felt like I must write with my hands carefully, or else I will mess it up.
+Unsure, because I know one thing. In my programming years, adding a new system will always have consequences. That is another reason why I could not bring myself to do anything yesterday.
+But it ends now! At first, I focused on adding the system, and made sure that the game compiles. Fixing it will be done later.
+It felt satisfying! After adding some new translation entries for city names and settings, I can finally test the game and check for problems I must fix later. How wonderful!
+There are now 2 ways to choose a character. One is to choose characters that come from your present city, and the other one is to choose characters that can access your present city, but not the next city after that. This means the more cities you unlock, the more characters are in your roster!
+Since the total cities unlocked will increase over time, I decided to use it as a progress measurement point! Some settings in the configuration menu will now be hidden by default. They will only appear once enough cities has been unlocked!
+I will add the ability to progress later. Now that the city system has been made, it is time to hunt for problems! And indeed, a problem appeared, one that makes logical sense the more I think about it!
+While the character list can only display characters from the current city, the random option when choosing a character can pick one coming from any city! This means, even though I have only started the game with city 1 unlocked along with the default character roster, I can effectively play as anyone from anywhere! How unfortunate!
+Additionally, my plan is to fight a random character from the present city, and once all of them has been defeated, I will have to fight the city champion to unlock the next city. The easiest way to describe why I cannot do this immediately is this. The game was not designed with multiple battle sequences in mind!
+The rounds system needed me to run battles in a loop. This one is not just a simple loop anymore, but a loop where more variables change aside from the current number of rounds. I will need to rebuild the system again if I want to finish it!
+I only have 6 days left. If I want to support this kind of battle, I need to work hard! I need to stop being frozen no matter what!
+Wait a minute. This is giving me flashbacks! Before Wonderscape, I worked on a fighting game called phase player.
+I don't know why I called it phase player. My idea was to take sounds from existing fighting games and divide them into phases. I was not really confident in my design decisions back then, but I was having fun.
+It may not have a complicated physics system, and it has bugs. But it has what I am looking for right now! A rounds system and a sequence of battles that always ends in the chapmions being last!
+Yes, there are 3 champions in the game, and one of them even has a transformation! For all its problems, phase player really was a good learning experience! And now, somehow, I need to bring them to Wonderscape!
+But something tells me I will not have enough mental power to do it all. Fine! Rest for now, then work again tomorrow.
+
+December 10.
+1:40 pm.
+The hunt continues! I fixed a problem with the battle timer, causing time limits to be reached multiple times instead of just once. I also fixed the flow stat, and should now increase as battle goes on!
+I added a new mode called adventure! It is like a story mode, and the ability to unlock new cities go here. This means I must soon deal with making a way for both story mode and battle mode to work in a game system that originally did not expect this kind of playing style!
+
+December 11.
+12:28 pm.
+Something unfortunate happened to me yesterday. I got sick. I did my best to work despite it, but right now, even though I got used to it, I still cannot find enough energy to keep going.
+Is this the end? Was my problem hunting cut short? Will my victory be incomplete because I could not work on the adventure mode of Wonderscape?
+The goal is clear. The ideas that can help me get there are also clear. But should I give up on it, or work on it?
+The complexity of the steps are making me freeze, again. How long will I let this happen? I froze in front of the cities, and now, I am frozen in front of adventure itself.
+I told myself that I will not run, that I will give the game a worthy celebration. I have 4 days left before the game's 4th year anniversary. Unwavering determination is more important than ever.
+
+6:30 pm.
+What a miracle! All I did was write my thoughts down until my mind became empty, then the wind suddenly felt nice and cool. I worked, worked, and worked some more.
+After an hour or so, I finally made a broken story mode! Yes, a broken story mode! It was still much better than having no functional story mode at all!
+The size of the map is now dependant on the current city. More advanced cities are larger! Did I forget to mention that I finally have a card deck sytem?
+Finally! The same character cannot appear in a battle again! It was a dream come true!
+So, does that mean I can rest now? I did use much of my brain power. I just want to let this be a victory, no pressure!
+I still have 4 days left to fix the problems in the broken story mode system. For now, I just want to take a deep breath and free myself of all thoughts. Because finally, I am near the finish line!
+Looks like today is not the end yet. There is still one mile left for me to travel, and I intend to travel it fully rested! Yahoo!
+
+December 13.
+6:58 pm.
+
+Yesterday morning, I updated the game on another laptop, only to realize that my copy of the game there was missing one include! How unfair! Then, we left for a vacation and I couldn't update.
+Today, after we came back home, I updated the game on my first laptop. I finally figured out what's causing the story mode system to be broken! After that, I also updated the battle rounds system.
+Previously, you can set the number of rounds required to advance as random, but I removed the random option. It wouldn't make sense for the requirements to be randomized. Imagine the mental effort required to not only win against a hard opponent once, but you then have to read the requirements that can change at any time!
+At least with a static requirement, you know that you must defeat the opponent that number of times, and you can prepare your mind for it in advance. No surprises except accidental combos generated by the AI! Cool.
+Speaking of combos, I listened to a beta tester play with a very old version of Wonderscape from 2023. He liked the intelligence of the characters there. The mages, especially, and the way they prefer magic so much.
+My knowledge of intelligence back then was incomplete, but at least I knew to stay consistant with behaviors! There is nothing like knowing your opponent's simple-mindedness and jumping right before they fire a spell at you. Based on how he constantly uses the same strategy, my beta tester certainly agrees!
+Looks like character intelligence is one of the things I will need to improve along with combos. And speaking of combos yet again, I was thinking about it while shopping. I realized something important.
+I heard the standard arrangement of animations in standard fighting games. Preparations, attack, and recovery. I did not notice how important those are, until I imagined a cool scenario!
+Character shouts, and the voice gets an echo effect. Large whoosh plays, and a fist is swung! Followed by a brief moment where the character couldn't do anything.
+Logically, I know that an attack always has cooldowns, but that echoing shout made the preparation part get stuck in my mind. I couldn't stop thinking about it! And with that, I realized one more thing.
+I can work on the story mode system before december 15. My players have been waiting for a long time, so I will need to publish something. And sometimes, the most important decision I can do is to stop.
+I don't think I can finish Wonderscape this year. Sure, I can finish the story mode system, but giving it to players in this condition will either make or break their trust in me. I could of course warn them that the game is in the beta stage and they should not expect much from it.
+Or I can leave the game for a while and work on something close to my level. Like I said before, there are times when a goal is too far to reach immediately. Wonderscape is just getting bigger and bigger, the more I stare at it.
+I need to work on something small enough for me to upload immediately, so that my players can do something. If I upload Wonderscape now and leave it later, players will demand updates. I have other projects I haven't touched in a while, and the demand for updates just stopped, which never stopped making me feel guilty every time I think about it.
+Isn't it funny? On december 3, I started this problem hunt, thinking that I will fix the game and make it ready for release. Now, I am facing the biggest problem of all, thanks to my relentless effort!
+I guess I should be glad! After all, my hunting was not useless and was actually fruitful! Thanks to my unwavering determination, which I did my best to keep from wavering, I finished my story mode and battle rounds systems. They were more than I could have ever hoped to accomplish!
+But unfortunately, there are just problems that are too big to beat. Combat system? Too big. Enemy intelligence? Too grand.
+So, as much as it pains me to admit it, I must simply leave the project alone for a while. Let it be victorious! Let it exist without the pressure of needing to improve.
+I haven't spent time with my project as a game in a long time. The last time was when I was still frozen, of course, back when the game was still in its second remaster. Which reminds me, I need to write down what a remaster means for Wonderscape.
+When the game was made back in 2022, that was the first remaster. I then noticed how complex the game was becoming, so I rebuilt it from scratch, and that became the second remaster. Over time, I got carried away by adding countless spells and had to abandon the project for a few months.
+The version of Wonderscape from 2023 that my beta tester was having fun with? That was the second remaster. Even though it was full of bugs, it has a loyal mage that will keep hitting you no matter what!
+Why do my old projects always do this? First, phase player has a complete story mode and battle rounds system. Next, Wonderscape remaster 2 has good character intelligence, and both of them are old versions of a modern idea I have right now!
+I guess greatness comes in different times, and I don't have to force it to come right away. Which is why I have decided to stop working on Wonderscape after december 15. I just want it to be a game and not even think of being updated!
+Maybe, by spending time with Wonderscape, by getting to know its spirit, I will find what I'm looking for. Instead of telling the project what I want, I need to hear what it wants. Maybe, the goal is not for me to make it good, but for us to make it good together!
+Ah, incredible. Looks like Wonderscape is not the only one having problems! I have my own problems too, which is why I need to celebrate the success of this problem hunting!
+Oh future self, I know what you will be dealing with now. I thought you would be dealing with Wonderscape, but it turns out I was wrong! You will be dealing with you!
+Always remember that your project has a voice. No matter what it may be, no matter how small it is, every project has a spirit that you can talk to. Do not play dictator and listen to it!
+We always think that the best way to make a game is to plan out what we wanted, but sometimes, not knowing what we want can result in a great game. I have an example to prove it! My first ever game, Tornado Chicken, was inspired by a friend's nickname on an online server.
+All I did was listen to people give me ideas, and I turned them into a 2d endless-runner game. Without that simple, easy-to-make game, I wouldn't have made my publisher account! I wouldn't have met my loyal player base, and I wouldn't be pressured to work on my projects because of them.
+So, yes, there are games that need a plan, but there are also games that need a listening ear. Wonderscape needed both, but now, a listening ear is more important! Something tells me that it has lots of things to say...
+
+December 15.
+1:34 pm.
+
+Wow! It's here! The anniversary has arrived!
+Another miracle happened today. I fixed most of the problems with the story mode system and even found some more bugs lying elsewhere! Looks like problem hunting will never end just because a game grew older!
+But now, my mind is occupied with other ideas. It's practically me to forget about Wonderscape and have an adventure somewhere else! Who am I to deny it?
+Am I doing this just to be lazy? Am I running away from my problems instead of fixing them? I don't think so.
+Like I said yesterday, I spent more than enough time trying to fix Wonderscape. Now, I feel it is only right to take a break and come back some other time, stronger and wiser than ever! That should help the project more than it would if I just force myself to work on it right away.
+So, happy anniversary! What an unexpected journey these last 12 days has been! I am so, so, proud!
+

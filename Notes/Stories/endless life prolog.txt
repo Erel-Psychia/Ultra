@@ -1,0 +1,17 @@
+endless life is the programs name
+the psyra logo playes, scipeble with ck keys.
+then, menu opens, it has 4 options. start the game, test speakers, options, and exit game.
+player can always press control + c, to copy last sed thing in the game, with screen reader or sapi
+player can always switch in bitwene screenreader and sapi with f11
+player can always change the entire master volume with control home and ende, musics with home and end in the game and page up and down in menu
+mooving in menu options is just up down arrow keys, and enter to choose, but random strings for random options, they are listed billo
+in all game edit box's the control + h will find a text and replace it
+control c will copy the text that is sillected
+control a will sillect all
+control f will serch for a text in them and will transport the player in there, 1 letter befor the serched text
+f3 will disable becons for  living stuf
+shift f3 will disable becons for objekts, I mean items
+they will also enable them if disabled
+control f3 will disable or enable becons for mooving items
+f1 will tell you how much objekts are corrently in the game
+shift f1 will, well, if you are an admin, or something like that, it will open command dialog

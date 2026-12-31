@@ -1,0 +1,5 @@
+There is a game called The Killer. It is claimed to be an improved version of a previous game called The Killer. Unfortunately, it is still in the beta phase and has countless bugs.
+This document is a list of things I like, and do not like about The Killer. I intend to use this list as a place to complain and a reference to avoid wrong decisions during my game development journey.
+
+1, the inventory system is very customizeable.
+2, the game is a mixing pot. There are item names from other games such as Survive The Wild, Red Spot, Crimson Splash, and more.

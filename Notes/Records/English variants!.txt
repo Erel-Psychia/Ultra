@@ -1,0 +1,107 @@
+English variants for the game Wonderscape.
+
+Original.
+Hilsafarre.
+Rigshag.
+Iralshar.
+
+Game settings. View profiles, general battle settings, team battle settings, reset settings, return to main menu.
+What are you not happy with? Read grades, fighting adjustments, cooperation adjustments, wipe out your progress, go home.
+Alter the laws of the one called game. Observe the written histories, alter the common laws, alter the laws of collaboration, restore the origin.
+Play with clay! Crinkle the office papers, complain to the general, start a group meeting, purge, never mind.
+
+Profiles. Player, return to the main menu.
+Grades. You, retry.
+?
+?
+
+Profile for %n. Level %a, %b physical mastery, %c balance mastery, %d mental mastery, and %e magical mastery.
+The history of %n. %a bars, %b forging, %c pendulum, %d fortetude, %e mystic.
+?
+?
+
+Player profile. Victories against %n, %c.
+Records. %n %c.
+?
+?
+
+General battle settings. Number of players %a, number of opponents %b, announce the magic branch chosen by the player when casting spells on / off, announce the names of defeated characters on / off, health progress sound on / off, announce weapon and spell names used by characters on / off, strong mode on / off, return to the previous menu.
+Fighting adjustments. %a friends, %b foes, noisy branches / quiet branches, confident resting / secret resting, hospital near / hospital far, public / private wielding, stars are shining / no stars, satisfied.
+?
+?
+
+Team battle settings. Player team, enemy team, return to the previous menu.
+Cooperation adjustments. Friends, foes, satisfied.
+?
+?
+
+Are you sure you want to reset? Yes, no.
+Do you love your progress? No, yes.
+Specify the consequences. Replace the written history with the origin, preserve the written history.
+History shall be destroyed! Yahoo! Aww!
+
+%a easy victories, %b hard victories, %c perfect victories and %d standard victories.
+%a effortless celebrations, %b difficult celebrations, %c flawless celebrations, %d boring celebrations.
+?
+?
+
+The entire help menu. Long text.
+Just do the dance.
+?
+?
+
+The entire credits menu. Long text.
+Whatever.
+?
+?
+
+Choose an action. Practice, battle, random battle, return to main menu.
+So? Training, fighting, fighting aimlessly, run.
+Towards where? Improve the skills and awareness, create an opposition, create an opposition where no one is chosen, turn around.
+What is our next plan? Become the best version of ourselves, prove our power, powerful lottery, take a break.
+
+Ally / enemy %n has been defeated.
+Friend / foe %n resting.
+?
+?
+
+Victory, defeat, draw.
+Laugh, cry, interesting.
+Honor, misstep, progress.
+The history shall be proud! The history shall be disappointed! The history has been updated!
+
+Choose a sound. Health, stamina, magic, ally fall, enemy fall, ally defeated, enemy defeated, tracking beacon.
+Which melody? Green, brown, blue, fallen friend, fallen foe, resting friend, resting foe, sign.
+Listen to which spoken form? Well being, physics force, authorized force, fallen person of the same side, fallen person of the opposite side, missing person of the same side, missing person of the opposite side, shade.
+Choose an action to hear the sound of. Healthy pulse, physical pulse, magical bubbles, points decreased after an ally falls, points increased after an enemy falls, points decreased after losing an ally, points increased after losing an enemy.
+
+No weapon, no magic, no power.
+Unweapon, unmagic, unpower.
+?
+?
+
+%a up / down, %b right / left, %c forward / backward.
+%a %b %c.
+?
+?
+
+Choose character / opponent. Practice target, article, cheer, cookie, crystal, fatal, flower, forge, glory, glyph, light, mediator, order, replica, sage, silent, space, stone, traveler, trial, unknown character, shadow, servant.
+Friend / foe. Doll, philosopher, child, bread, shard, critical, mystery, blacksmith, pride, symbolism, sunrise, scribe, ruler, mimic, cultivator, belltell, adventure, cobble, gale, daylight, aimless, umbra, helper.
+?
+?
+
+Darkness, earth, energy, fire, frost, light, lightning, mental, nature, sound, space, time, water, wind, law.
+Emptiness, ground, life, heat, glacier, luminosity, thunder, magus, gift, melody, areal, temporal, liquid, gas, concept.
+?
+?
+
+Make clone, pebble cloud, sonic scream, target heal, temporary construct.
+Mimicry, stonefall, yell, recovery, momentary.
+?
+?
+
+Blessing of %n, curse of %n, call for %n.
+Provide %n, evil %n, secure %n.
+?
+?
+

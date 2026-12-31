@@ -1,0 +1,243 @@
+December 22, 2026.
+Erel.
+
+Part 1.
+I heard about minesweeper, and I got inspired. I want to try and make a game about it. There is just one problem.
+I have no idea how to play minesweeper!
+I cannot even imagine playing it properly! I cannot even imagine the basic rules I would need to make a minesweeper board, and I want to. But the rules I just read flew past me and I do not know why!
+
+Ok, do not panic. I can handle it. I can take it one step at a time.
+Let's start with what we know.
+
+The first dimensions of the board are 9 tiles wide and 9 tiles long.
+A tile on the board can be closed, safe, flagged or dangerous.
+Closed tiles can be opened or flagged. Safe tiles do nothing. Flagged tiles can be unflagged. Dangerous tiles end the game.
+
+Weird. I thought it would be difficult to define what minesweeper is. A board game where you use clues to avoid the mines.
+That is not the problem! The problem is the rules! Thinking about them makes my head freeze!
+
+There is one rule I have read, tried to understand, and could not. Here is how I would describe it.
+At any tile, the neighboring mines must not be surrounded by mines.
+
+The words are easy to imagine, but not the code! How will I write it?
+
+<
+
+enum squares
+{
+square_close,
+square_safe,
+square_flag,
+square_mine
+}
+
+const int max_mines=10;
+int[][] board;
+
+bool do_not_fill()
+{
+return random(0, 50)==0;
+}
+
+int get_mines(const int x, const int y)
+{
+//Later
+}
+
+void create_board()
+{
+board.resize(9);
+for(int count=0; count<9; count++)
+{
+int mines=0;
+board[count].resize(9);
+for(int fill=0; fill<9; fill++)
+{
+if(do_not_fill())
+continue;
+//Later but I want it now!
+}
+}
+}
+
+>
+
+This is giving me a headache!
+It may sound strange, but...
+I want to defeat this headache and give myself a merry christmas present!
+
+Now, I need to learn the history of minesweeper, and if there are any games that came before it that were similar.
+
+Part 2.
+Oh my goodness! The system is simple! It has been simple the whole time!
+Look at this tiny square and how simple it is!
+
+M . .
+. 2 M
+. . .
+
+From the 2, there is a mine on the northwest side and one on the east side. How simple! How easy! How incredible!
+Does that mean I can build mines anywhere? Yes, I can! I can do it no problem!
+The rule I wrote about mines being absent on some tiles is false! Finally! No more complexities!
+
+Part 3.
+I made a few improvements to my not-so-good code. Nothing like a humbling experience on the first try!
+
+<
+
+int max_mines=10;
+int max_x=9;
+int max_y=9;
+
+class square
+{
+bool explosive=false;
+bool flagged=false;
+bool opened=false;
+}
+
+square[][] board;
+
+bool do_not_fill()
+{
+return random(0, 50)==0;
+}
+
+void create_board()
+{
+board.resize(max_x);
+for(int x=0; x<max_x; x++)
+board[x].resize(max_y);
+int mines=0;
+while(mines<max_mines)
+{
+int x=random(0, max_x-1);
+int y=random(0, max_y-1);
+if(board[x][y].explosive==true)
+continue;
+board[x][y].explosive=true;
+mines++;
+}
+}
+
+void reset_board()
+{
+board.resize(0);
+}
+
+>
+
+Really? Is that it? I thought it would be more difficult than this!
+
+Part 4.
+I can't believe I'm writing a minesweeper outside the game! If I do this well, I can put this inside a game and test everything I have learned! How exciting! How amazing! How awesome!
+We still have one big piece missing. That is the magic of the mines!
+
+<
+
+int get_mines(const int x, const int y)
+{
+int count=0;
+int south=y-1;
+int west=x-1;
+int north=y+1;
+int east=x+1;
+if(south<0)
+south=0;
+if(west<0)
+west=0;
+if(north>max_y)
+north=max_y;
+if(east>max_x)
+east=max_x;
+for(int a=west; a<=east; a++)
+{
+for(int b=south; b<=north; b++)
+{
+if(a==x&&b==y)
+continue;
+if(board[a][b].explosive==true)
+count++;
+}
+}
+return count;
+}
+
+>
+
+Part 5.
+I just found a better way of writing that! But it is evening now, so I better go and celebrate! I have earned that!
+I can't believe I'm going to give myself minesweeper for christmas. What if I make it christmas-themed? That will be a spectacle! A miracle! Unbelievable!
+Well, here is how I accidentally made a minesweeper game without believing in myself at first. What a wonderful story! Time to celebrate by putting myself to sleep!
+
+December 23, 2026.
+Part 6.
+The journey continues! I started working on a game titled Game. Yes, it is called Game, because I don't want to call it minesweeper! That name is already taken!
+So, while I go and come up with a better name other than Game, I prepared the foundation where the board can stand on.
+Because I know how bad I am at playing minesweeper, I added a life system. I started with 1 life and plan to increase it using an upgrade system later.
+When I opened the game for the first time, I got warned by my system that the language files are missing. So, I made an empty language files and added them!
+When I opened the game for the second time, my system warned me that the logo sound is missing. So, I made the logo sound with my signiture music on it, along with a sound that signifies that it is a minesweeper game!
+That sound had to be remade a few times so that it won't sound like my other games. Then, it became too beautiful that I want to see if I can add it inside the game without my signiture music!
+And just like that, Game now has a signiture sound. Variations of it are used for different types of squares and actions for the game.
+There is one for a mine, one for toggling the flag switch, and one for opening a safe tile. A much shorter and edited version also got used. Variations of it includes a closed tile, a safe tile, and a flagged tile.
+I fixed some bugs reguarding the board causing the cursor to point out of the board and crash the game. When all it done, I opened Game and played my first-ever minesweeper.
+There it is! I got it! The feeling of uncovering the clues and finding the squares that are safe!
+With that done, I added features that made the game easier to play. The game can now count the number of tiles cleared and flagged. It can now save an empty progress report, which will be useful for later!
+
+Part 7.
+I updated Game a few more times. While doing that, I also learned a useful technique in minesweeper called Chording. It is the ability to open all neighboring tiles without a flag, and if any one of those tiles contain a mine, then a life is taken.
+Chording will not work if the number of near by mines on the current square does not match the number of near by flagged squares. It rewards deductive reasoning and makes the player feel smart!
+Since chording sounds complicated right now, I decided to leave Game alone for a moment. I went back to the history of minesweeper and finally got to reading it.
+It all started with a game in a book written by someone who knows a lot about computers and games. The game is named Cube. It is a 3x3 cube, and the objective is to navigate safely while avoiding 5 hidden mines.
+The player is given an end-point that must be reached. The player is only allowed to travel along 1 dimension of movement. Encountering a mine will end the game.
+Some time later, another game called mined-out appeared. Unlike the normal minesweeper, only 4 mines are revealed, and they do not include mines placed diagonally. Another game called Relentless Logic followed. It is like minesweeper, but there is an end-point, and the player must go to it safely.
+Then, finally, minesweeper came. It added mines that are positioned diagonally, the chording technique, and the ability to flag dangerous squares. Because it was made on windows, it became popular in offices and went legendary!
+And that is the history of minesweeper. Reading all of that, I finally got what I needed. I got more than what I needed, in fact...
+
+Muwwahahahah! I have been gathering ingredients all along!
+This is not the first time I did this. I once made a bop-it game called Porta-Bop.
+It started one night when I played my bop-it toy again. I suddenly realized that I now have the programming skills. I went to work on a new game the next day, because I wanted to play my bop-it toy on my phone! But that felt like an ordinary goal to me.
+So, I decided to spend some time reading the entire history of bop-it! I even read related games such as the simon game, atari's touch me game, and all bop-it variants I could learn about.
+Then, I combined everything I learned and made those features unlockable! I even added a few features of my own, just to make things more interesting. And now, here I am, holding minesweeper on top of my palm, ready to build on its simple foundation.
+In Cube, the world is 3d and you need to go somewhere. In Mined-Out, you get 4 mines instead of 8 as clues. In Relentless Logic, you also need to go somewhere, but the world is 2d.
+In Minesweeper, you get 8 mines as clues, the ability to flag, and the ability to chord. Because I am a beginner at minesweeper, I hated the idea of not playing well and being punished for it, so I added a life system. And now, the thought of adding the optional challenge of going somewhere and the possibility of having a 3-dimensional world?
+Suddenly, everything clicked together like a puzzle set. I think I know a good name for this, and it did not arrive until now.
+Logic Sweeper!
+
+How wonderful! How lively! How timely!
+This name feels the most right to me. No other name can possibly do! Logic is the word that explains it all.
+A world of logic that you sweep to clear it. I don't think anyone in my community has seen anything like that! I could be wrong, but there's no way to find out, other than try!
+
+Did you know that Porta-Bop just started as B, and then it became Bop-It Grand, and suddenly, the words Portable and Bop-It combined because I wanted to play the game on the phone?
+Logic Sweeper started out as just Game. Game! I didn't want to call it minesweeper, because I was waiting for it to become something else, pull the carpet from under my feet, and surprise me. And it did!
+By combining what I have now with the possibilities of the future, everything finally made sense to me. Logic sweeper is like minesweeper, with a few more layers on top!
+
+December 24.
+Part 8.
+Back to the christmas present, I go! I refreshed myself on the minesweeper levels. There are beginner, intermediate, and expert levels. The higher the level, the larger and longer the board becomes, and the more dangerous. I added all of them, which is good!
+I both added and updated a few more sounds. There are now sounds used for measuring the number of cleared and flagged tiles, sounds for measuring the remaining lives the player has, a sound for losing the game, and a sound for fortune. I will talk about that in a moment.
+I also added the ability to win the game! That's right, win the game!
+I couldn't add the ability to win the game at first, because I couldn't see myself winning the game. But then, for the first time, I finished the 9 by 9 board! Yahoo!
+Then, I realized that beginners doesn't have to suffer through the difficulties I did to win. Since the minesweeper history includes Cube, which is a 3 by 3 cube, I decided to take inspiration from it and make a 3 by 3 board!
+Introducing the simple level, the one that comes before beginner. I practiced my newly-developing minesweeper skills there. Thanks to the new sounds, losing now feels impactful! You will feel it when you lose it!
+While scrolling through the code and making the new sounds play, I went to the fortune. It is a reward for discovering a mine on your first try! Since the game will protect you from losing on your first try, you will normally not know if you discovered a mine on your first try or not.
+But I wanted the player to know that, so I added a sound for it! To make it more fun, a fortune will reward you with 1 extra point! Now, luck is rewarded!
+I still have plenty more hours before christmas. I need to add the chording now. I'm scared! I don't know how to add it properly without breaking the game.
+Wait. Maybe I should not think about it right now. No one says that minesweeper has to be difficult to make! The point of this game is to give myself a present and do it merrily!
+Next, I need to get the life system working. Thankfully, the store I made a few months ago is ready! I can make it so extra lives will become more expensive the more you buy them, so you will be forced to play the game if you want to keep your progress from being destroyed by the mines.
+Clarification. Purchasing a life will increase your maximum life count. You will start with 1 life, then purchase an extra once enough points are available. From then on, your maximum life count will be 2, and every time you play the game, you will have 2 chances to win it.
+How interesting! How amazing! How gratifying!
+
+Part 9.
+It is evening. Dinner is being cooked. The radio is playing. People are having fun.
+AND I'M NOT FINISHED WITH CHORDING YET!
+I only have about few hours before I lose the grand opportunity to upload this project to my publisher page. I need to write a help menu too and make it compatible with android! I need to finish the basic levels and the progression system!
+I can upload this tomorrow, but doing it now is much better! Only 5 hours left, and anything can interrupt me. I better give it my all!
+
+December 27, 2026.
+Part 10.
+Oh! I went to have a vacation this christmas, so I could not update the project immediately. That is fine! I came back, fixed a few problems, and finally, added a music for the game! Yahoo!
+The chording was done too! The help and credit menus are also finished. Everything that a game need are there! How wonderful! How amazing!
+I already prepared the 4 versions of the game for the 4 supported platforms. It will now be uploaded on itch-io for all to play! The auto-updater is now ready to notify everyone if anything changes in the game! Yahoo!
+I just need to describe the game and do it well. Doing it well is very important!
+

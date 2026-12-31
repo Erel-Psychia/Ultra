@@ -1,0 +1,472 @@
+The Library.
+
+About the Library.
+On september 15, 2021, while still struggling with game ideas, I have realized what I really want to create. A game with no story, just a world to enjoy.
+I am supposed to be making my imagination come true, but my desire for good sounds and a story plot is preventing my imagination from flowing freely. Now that I know what I want, I will start building this game world, and think about adding a story plot later. Besides, a game with no story is much more fun!
+Wait, what should I name this game world? I cannot think of a good name, so for now lets just call it, Just Create, sinse that's what I'm doing. This name may change later, but on september 16, 2021, Just Create is the first name that came to mind.
+As this game continued to be developed, I have realised that a game with no story may be fun, but a game with a story is also good. I can make a story or no story mode for this game, and it will allow you to replay previous chapters and just have fun with them. An alternative can also be done, making game sequels with different stories.
+On the month of May, year 2022, so many changes has been done to this program. Most importantly, I have realised that I may create game sequels, so I turned Just Create into a platform for the first game and it's sequels. Because of this, the program has been renamed one place game platform.
+The system was developed, remade, and developed, over and over. Then, on the month of january, year 2023, countless changes has been made once more. This is no longer a system for my games, but a system for all my programs. So, one place game platform has become, the library. A collection of codes that makes programming easier.
+This change log details the evolution of the library, from just create up to it's more recent updates.
+
+Change log.
+V0.0.0.0, september 14, 2021.
+First version. The first function I wrote is for making the computer read a text.
+
+V0.0.0.1, september 14, 2021.
+Added the ability to create simple menues. These menues use sounds instead of graphics. You can use the arrow keys to cycle through the menu, and the text reading function will be used to read the items in the menu.
+
+V0.0.0.2, september 14, 2021.
+Added the ability to stop reading text.
+Updated the menu class and made it better.
+Updated the text reading function and made it better.
+
+V0.0.1.0, september 15, 2021.
+Added the ability to create an area. The area's information can be spoken by using the info function. If the width and length of the area is 0, the word 'Unavailable' is spoken instead.
+
+V0.0.1.1, september 15, 2021.
+Added a ground level variable for the area class. The ground level can be change to get higher or deeper.
+Updated the area's info function.
+
+V0.0.2.0, september 15, 2021.
+Pasted more useful codes from an older program and updated them. These codes are primarily used for playing and manipulating sounds, but it also have some other uses.
+Also, these codes are used for a much more outdated version of the game.
+
+V0.0.2.1, september 17, 2021.
+Added a name and description variable for the area class.
+Wrote some new functions and updated some old ones. What these functions are, I can no longer remember.
+
+V0.3.0, september 18, 2021.
+Linked a data file containing the game sounds.
+The menues can now play sounds while scrolling!
+Added pre-made menues.
+
+V0.0.3.1, september 20, 2021.
+Added some more sounds, pre-made menues, and finally, the ability to create a game window. Before this version, the program is used by another program designed to create the game window for me to interact with.
+
+V0.0.3.2, september 20, 2021.
+The game can now save your settings into an encrypted file.
+When exiting the game, it will now say 'thank you for playing, just create!' Note that at the time of this feature being implemented, the program is still known as just create.
+The menues can now scroll to the first or last item by pressing home and end.
+And more updates! Which I have forgotten...
+
+V0.0.4.0, september 21, 2021.
+Updated some game sounds.
+Updated the entire game and created the following:
+Basic tutorial area;
+Pause menu;
+And the ability to create interfaces!
+
+V0.0.4.1, september 22, 2021.
+Fixed some interface errors I found while testing it. What the errors are has been forgotten.
+Updated the interface several times. You can now use page up and page down keys for scrolling list boxes and moving sliders!
+
+V0.0.4.2, october 11, 2021.
+Updated some game sounds and codes.
+Updated the area class and made it better.
+Added an automatic message class that will trigger when a character steps on them.
+Added walls, doors, rocks, and the ability to jump.
+
+V0.0.5.0, november 5, 2021.
+Updated some functions and game sounds.
+Added character stats like strength and speed.
+Removed the door and rock objects. They are unnecessary. I plan to bring them back later, but for now I will focus on some important things in the game.
+Updated the menues, tutorial, the interface class, and some game physics. What the updates are, they are forgotten.
+
+V0.0.5.1, november 13, 2021.
+Updated the interface class. You can now select text in the edit box!
+Simplified some functions to make the game eazier to develop.
+Added a premade character creation interface.
+
+V0.0.5.2, november 15, 2021.
+Added a hole class and the ability to die by falling into a hole.
+Added a player class which will contain information about the player, such as number of lives, speed, and strength.
+Fixed and improved the text selection of the interface class.
+Updated some game sounds and the existence class. The existence class can now have multiple sounds without using sound handles!
+Added the ability to generate custom sounds!
+
+V0.0.5.3, november 27, 2021.
+Removed the hole class. It is unnecessary.
+Updated some game sounds and made them better.
+Updated the interface class and made it better. The updates has been forgotten.
+Updated the player data class. The update has been forgotten.
+When you change the game settings, such as the main music volume, you will hear the changes as you move the slider up and down!
+Updated the tutorial and made it better.
+Added a secondary jump function, that will let you use half of your strength to jump. The primary jump function will jump using all your strength.
+And more updates! Which has been forgotten...
+
+V0.0.5.4, december 17, 2021.
+Reviewed the whole code and made it better.
+Updated the interface class and made it better.
+Added a turning before moving function. Since you can only move in one direction, you must turn towards it first.
+Removed the game's tutorial. I came up with a new kind of tutorial, one that will unravel the game's mechanics bit by bit as you progress!
+
+V0.0.6.0, february 5, 2022.
+Updated the turning function. You can now turn manually instead of having to turn before walking in your chosen direction.
+The sound around you will now change when you turn towards another direction.
+Extended the main map. It now contains four rooms, two bathrooms, a living room, a garage, a terrace, a quary, a road, a store, a tool's area, a mysterious dark area, and a small house. More areas will be added soon.
+Removed the bed class and the secondary jump function. They are unnecessary.
+Added a door, vehicle and motorcycle class. The doors can close automatically, and the vehicles can also move automatically. You can ride the vehicle or drive them if you are the first person to get inside it.
+
+V0.0.6.1, february 9, 2022.
+Added a soundtrack class with functions for fading musics. The old music can remain fading out while the new music fades in!
+Updated some game musics.
+Updated the vehicle class. The vehicles that pass by on the road can now restart when they crash while also turning in the opposite direction!
+
+V0.0.7.0, february 17, 2022.
+Changed the measurement units from centimeters to squares.
+Each steps will now move you one square towards the chosen direction. One square is over one feet wide or long.
+Updated the whole main map to adjust to the new measurement unit, with some better changes such as:
+Improved section names;
+Improved sizes and lengths; And
+Improved ground level.
+Added a new music in the game sound data. This new music is used when you are anywhere in your home except the laundry area, formerly known as the tools area.
+Adjusted vehicle speeds to fit the new measurement.
+
+V0.0.8.0, march 16, 2022.
+Reviewed and updated the entire code.
+Updated the menu and interface class. They don't need audio info handles anymore, because they now get their audio infos from global variables.
+Added some ambience audio handles to map class. The ambience sound can now consist of multiple sounds, that constantly change volume and pitch to make it realistic.
+
+V0.0.8.1, march 22, 2022.
+Continued to make the program better.
+Fixed an error encountered in movement prevention when blocked function.
+Fixed a playback error in easier sound functions.
+
+V0.0.9.0, april 30, 2022.
+Added a new game menu for choosing a game mode.
+Updated the walk function and the barrier class.
+Updated the map class and it's way of playing ambience audios. They will no longer change volume and pitch constantly, making the game faster.
+
+V0.0.9.1, may 6, 2022.
+Added and changed some sounds.
+Reviewed the barrier and existence classes and made them better.
+
+V0.1.0.0, may 11, 2022.
+Changed the entire game physics. I am not satisfied with my current physics program.
+Explanation below.
+It slows the game down when too many objects are loaded. In the future, I will have to load more objects than I do now, and this is going to be a big problem for the game.
+So, I have to make a new and faster game physics program. That means setting the old physics code acide and focusing my attention entirely on the new one.
+No walls, doors, vehicles, weapons, jumping, running or walking. Just a basic 2-dimensional floor that I can explore using the four arrow keys. I have to press them repeatedly in order to walk continuously.
+I will update this new physics program while I figure out a way to make it similar to my old one, while also being faster and better. By the way, the built in maps are also removed here. No rooms, no stores, no roads.
+This is one of many obstacles I must face as a game developer. I am certain that I will face more obstacles after this, but I will be persistent.
+I wrote this here to show everyone that I didn't just imagine this game and like magic, it was there. No, I worked hard and gave a lot of time just to make it.
+End of explanation.
+
+V0.1.0.1, may 11, 2022.
+You can now walk and run on this 2-dimensional floor.
+Created a new program for easier checking of commonly used keys.
+
+V0.1.0.2, may 14, 2022.
+Updated the barrier class. You can now build a wall with the specified hight!
+Updated the existence class. It can now be blocked by higher walls while moving, and it now has propper momentum!
+Added a jump function to the character class.
+Added a fresh and new command window for the game trial program.
+
+V0.1.0.3, may 16, 2022.
+Updated gravity strength, jumping hight, momentum wind and step function from the character class.
+Updated some sounds and removed unnecessary ones.
+Created an item class and added an item handle double array in the area class.
+Added a basic inventory system and a basic search item function.
+
+V0.1.0.4, may 20, 2022.
+Removed the search item function. It is unnecessary.
+Added a keyboard event recorder class for recording and replaying keyboard presses.
+Fixed an error encountered in audio update loop function.
+Updated gravity strength and character movement function. After you bump on a wall, you will no longer bump again when you attempt to move towards the same direction.
+Added a sceen class for playing game sceens.
+
+V0.1.0.5, may 23, 2022.
+Updated the audio menu class. You can now assign a keyboard shortcut for menu items! When you press the shortcut, the item will be chosen!
+For example, if the shortcut 's' has been assigned to a menu item called 'Spin', pressing s will choose spin!
+Updated some important game sounds.
+Created a new code file for placing common functions that will be used by one place games. Note that this update was made during the time when the game is called one place game platform.
+
+V0.1.1.0, may 26, 2022.
+Removed the sceen class. It is unnecessary.
+Added a basic item interaction system. You will be notified when you find a new item, using sounds playing at it's location.
+When you pick the item up, the looping sound will stop while the initial sound will remain.
+Added an environmental awareness system. You will be notified about changes in your location by sounds.
+
+V0.1.1.1, may 31, 2022.
+After some short minor updates, the environmental awareness system is now complete!
+Updated the item interaction system. Short explanation below.
+Previously, you can pick an item no matter how much higher you are.
+As long as your x and y location is matching the item's x and y location, you can pick it up.
+That is just not physically possible, so I fixed it! End of explanation.
+Added a new premade menu and updated the existing ones.
+
+V0.1.1.2, june 11, 2022.
+Completed all important premade menues and interfaces. More may be added or changed soon.
+Added an independence condition to the character class. If this condition is checked, characters can now walk on their own. For now, they can only walk aimlessly.
+Updated the menu and interface class to make them better.
+Added a wrap condition to the menu class. If this condition is true, the menu will wrap.
+Added a music volume system, which will let the user mute or unmute the music using the f7 key, turn it down with the f8 key, or turn it up with the f9 key.
+Updated some sounds and functions.
+Added a new music and some new sounds.
+
+V0.1.2.0, june 23, 2022.
+Updated the menu class and made it simpler. You can no longer move to an item by pressing the first letter of it's name.
+But an interface list item can still have this function. This function became complicated in the menu class, so it was removed.
+Updated the test speaker and other sounds for the game.
+Updated the item creation function. You can now make an item larger than 1 square!
+If you pick it up, the item will not completely disappear yet. But when you drop an item larger than 1 square from your inventory, it will also be larger than 1 square!
+Updated the character stamina functions. It is unknown when the stamina stat was added to the character class...
+
+V0.1.2.1, june 29, 2022.
+Fixed an error encountered in audio update function. Explanation below.
+When a playing audio becomes out of earshot, it will unload to save memory. If the audio is looped, it will reload again when the user moves closer to it's location.
+The problem is, the looping audio doesn't reload. I tested it by adding an item larger than 1 square in my playtesting area.
+I moved far from the item, and moved closer, but the item loop sound did not reload. I reduced the global sound out of earshot distance and heard the problem for myself.
+I updated the audio updating function and soon it was fixed! So I returned the global sound out of earshot distance to normal.
+End of explanation.
+Added a level stat for the character class! It will change the current stamina, maximum stamina, jumping height and current speed!
+Updated the momentum sound playing function for the character and object classes.
+Updated the item class. You can pick an item larger than 1 square!
+If the item is too large or heavy, you must not be able to move it, but an alternative solution is to set an item to be an environmental type item.
+Environmental type items cannot be picked up, they can only be destroyed. This function will be implemented soon.
+Made a new door class. It is still incomplete.
+Updated the existence movement function. When another existence is blocking it, it will no longer move!
+The code for this new function was a modified version of the same function from the older existence class.
+
+V0.2.0.0, august 4, 2022.
+The game have become too complex. So, once again, I have decided to start over from square 1. Previous game codes are saved in another file.
+
+V0.2.0.1, august 8, 2022.
+The back to square one plan is successful! I have already made a clean copy of my text to speech functions from my original code, along with some more functions.
+I also made a test program which will test the new features I add into my new game system.
+And today, I made a very simple yet beautiful menu class! You can only press up, down, enter, numpad enter, space and escape while inside the menu!
+The menu will also not play any sounds, just speak the items with the computer voice! Very simple yet effective!
+Sounds may be added in the future, but for now, I am happy with what I have!
+
+V0.2.0.2, August 9, 2022.
+I wrote a basic soundtrack, basic character, and basic area class.
+
+V0.2.0.3, august 10, 2022.
+The updates are going smoothly. Along with other functions, I wrote a basic, not too complex, but functional audio and sampler classes!
+I also wrote an existence class and made the character class better.
+The game now has a basic 25 by 25 area, and future updates will make it better!
+
+V0.2.0.4, august 10, 2022.
+Added a basic walking function for the character class! The area class has no walls yet, but this update is an achievement and must be celebrated!
+Updated the sound positioning functions, now they sound great!
+Added some more functions.
+
+V0.2.0.5, august 11, 2022.
+Updated some more functions and made them better.
+Created a basic version of the wall system. Each square in the area has a special number.
+If the number is below 0, that square is a wall and the player cannot walk through. This new system still has errors and must be fixed.
+
+V0.2.0.6, august 12, 2022.
+The wall system is now working propperly!
+Updated the area making function to quickly make walls.
+Added an item class that can play a sound when hit.
+The character class can now detect and focus on the nearest item. The player can examine the item by pressing enter.
+Different type of items can display different information. They are displayed in an audio menu.
+Added a door class! Future updates will make it usable.
+Added an item handle double array in the area class!
+I have forgotten when the following updates was added.
+I made a new and fresh trial program, which will load the first game map, ready for game testing. The old test program is still there.
+The character class can now run! Players may run by holding down control and any of the arrow keys!
+
+V0.2.0.7, august 13, 2022.
+Updated the item and door classes. The doors are now working propperly!
+But, I have encountered an interesting problem. Explanation below.
+Like I wrote in the previous version update, a character class, after walking, will detect the nearest item relative to it's location. For example, you may be standing at 10 9, and moved to 10 10.
+The character class will check for items at 9 9, 9 10, 9 11, 10 9, 10 11, 11 9, 11 10 and 11 11.
+Now, a door may be placed on 10 11, and the character class have detected it. The player will be able to open the door.
+Common doors in real life may swing from centre to front left or centre to front right. The door in the game may swing and move to 11 12.
+The player is still standing at 10 10, and the character class can only detect an item up to 11 11. Since the door is located at 11 12, the player will have to move one step forward to stand on 10 11.
+The character class will then check for items from 9 10 to 11 12, and it will be able to find the door. The player may try to close the door.
+It failed to swing back to it's original location, which is 10 11, because the player is standing on it. The player will then have to move back to 10 10.
+Since the character class can now only detect items up to 11 11, the door at 11 12 is now out of reach! And that is my current problem!
+I will have to make a way for players to close a door without it being out of reach and also bumping into them. End of explanation.
+
+V0.2.0.8, august 22, 2022.
+The door class now has a 0.75 second delay before completely opening and closing! It means, the player can now step away before a door closes!
+Updated the item checkin function. The character class will now always check for items nearby, making the characters more aware when an item comes and goes!
+Created a new mobile item handle array. All items with timers, including doors, will be added here.
+Made the timer from the character class globally available to all existence classes.
+So, when the game pauses, all mobile items and existences in their respective handle arrays will have their timers paused as well, avoiding any timer related errors from occuring!
+Added some door creaking sounds that will play when a door swings. The same sounds will play for any kind of doors.
+Added a new system that will enable a character class to rotate. This new system is still in development.
+
+V0.2.0.9, august 23, 2022.
+Changed the door swinging sounds to make them quieter and better.
+Different doors will now have different swinging sounds! The new swinging sounds will be used by door 1.
+Updated the rotation system. The character class can now rotate. Players can turn around by pressing alt plus left or right arrow.
+However, only the value defining the character's rotation will change. The direction of their movement and the position of various sounds around them will stay the same.
+Future updates will add these features and more, making the rotation system complete and the game better.
+
+V0.2.1.0, august 24, 2022.
+The rotation system is now working! Depending on the character's rotation, the direction of their movement will change!
+Adjusted some settings and functions for the audio positioning system. Future updates may add a player rotation detection function and adjust the audio accordingly.
+
+V0.2.1.1, august 25, 2022.
+Updated the audio positioning system. Sounds will now move according to the player's rotational direction!
+For example, a sound from the north will be heard from the west if the player is facing east!
+This new update initially has errors, but with some fixes, it is now complete!
+Added two more door kinds for a total of 3. Each door kinds will play a different open, close and swing sounds.
+Expanded the main area. The basic home area now has a second room, a bathroom, a living room and a terrace! Future updates will make it bigger!
+
+V0.2.1.2, september 20, 2022.
+Added a test speaker sound and settings menu. The settings menu is not yet complete.
+Adjusted some internal comments and code.
+
+V0.2.1.3, october 18, 2022.
+Reviewed the program code and made some minor changes.
+
+V0.2.1.4, october 19, 2022.
+Updated the menu class. You can now use home and end to jump to the first and last item in a menu.
+You can now use menues as basic sliders!
+Updated the settings menu and made it fully functional.
+Added an empty save data class for saving settings and game progress.
+
+V0.2.2.0, november 4, 2022.
+Added a basic game script reading function. The function will read the story and commands from a script file.
+Made it so there are different kinds of games, and different ones can be played, depending on what is written in the current  script file.
+Improved the menu class and how it functions.
+Improve the entire program after reviewing the entire code. It is much more cleaner looking in code than before.
+
+V0.2.2.1, november 24, 2022.
+Made the various program parts more organized and better.
+Updated the menu class. It can now play sounds when scrolling and entering!
+Added a new message displaying function that can also play a sound when opened, the message can be repeated with the arrow keys. (This function is already present before but was not mentioned until now.)
+Made the game area empty and small.
+Updated the game system and made it more organized.
+Updated the game script reading function.
+
+V0.2.2.2, december 12, 2022.
+Until further notice, the game is reset. I figured out that I want to focus on smaller games first.
+
+V----
+At this point, the once small game has become a library of codes to make development easier for me. I cannot list all their changes, but I can say that they can function well on various operating systems and are much better than before.
+The system is not perfect, and there are still improvements to be made. For example, the interface class from the old system is not present here. I plan to bring it back, but I do not need it yet.
+The library will continuously improve, and maybe, just maybe, it will become available to everyone!
+
+The Library: Change log.
+Note! This library has been written a few years ago. The change log is here to keep track of updates that will happen starting from now.
+January 30, 2025.
+The developer's error function has been updated. It will now display an encoded error data, useful for discovering the source of the error in greater detail.
+The keys library now has longer names for some functions and variables.
+The sound library's fading functions now uses a more natural fading found in the system instead of a custom fading method.
+
+February 1, 2025.
+The screen library has been updated. Keys can now be held down. The diagonal swiping gesture detection is removed because it interfears with other swipe gestures.
+
+February 6, 2025.
+The screen library is now capable of tap and hold.
+
+February 7, 2025.
+Made some fixes to the hold and press feature of the screen library.
+Made some fixes to the learn screen gestures menu.
+
+February 18, 2025.
+Updated the developer's error function. It is now a yes or no dialog, and choosing yes will copy the encoded error data to the clipboard.
+Updated the sound positioning function and made it so much better.
+
+April 2, 2025.
+Menues can now use normal, side scrolling, or mixed scrolling mode.
+
+April 8, 2025.
+Android games are now capable of switching between different screens with their own set of gestures!
+
+June 2, 2025.
+Screen orientation for android can now be changed!
+
+June 28, 2025.
+Made a new code for creating virtual user interfaces! It can make text, check box, buttons, and list of items. Each control can be directly interacted with!
+
+June 30, 2025.
+The new interface can now play sounds!
+
+July 3, 2025.
+Updated the list control. You can now specify if list index should be spoken always, once, or never.
+Example of list index being spoken always: Apple, 1 of 10. Banana, 2 of 10. Juicey orange, 10 of 10.
+Example of list index being spoken once: Apple, 1 of 10. Banana. Juicey orange.
+Added an edit box for the new interface! It can write, delete, and store text. It even has a setting for keyboard echo, to set how much of you type will be spoken. Letters, words, all, or none.
+
+July 4, 2025.
+Added the ability for the edit box to play sounds when typing or deleting.
+
+July 9, 2025.
+Added the ability for edit boxes to select text.
+
+July 10, 2025.
+Fixed some errors found in the text selection functions of the edit box.
+
+July 11, 2025.
+Rewrote the entire interface library and made it better.
+
+July 12, 2025.
+Improved the text selection functions, but there are still some errors.
+
+July 14, 2025.
+Fixed all the errors of the selection function.
+Combined all navigation and selection functions of the edit field in one function.
+Made word navigation functional and stable. Using control plus left or right arrow, users can now go to the previous or next word.
+
+July 15, 2025.
+Playing mechanical keyboard sounds while typing on the edit box is confirmed possible and very enjoyable!
+
+July 21, 2025.
+Added tabs that can hold their own set of controls. At the time of writing, scrolling to the previous or next tab is still not possible, but the tabs are confirmed to be functional and ready for more improvements.
+Added menues where the user can choose an item or press escape to exit.
+Added multi-letter navigation support for lists and menues!
+
+July 25, 2025.
+Improved multi-letter navigation, now able to handle repeating searches correctly. Inspired by the multi-letter navigation used in file explorer.
+Example of different searches being done in a list with items from 1 to 1000.
+The cursor begins at 1. The user pressed 2, bringing the cursor to 12. The user pressed 3, bringing the cursor to 123. The user will have to wait for a small window before the next navigation.
+The user jumps to the top of the list and presses 3. The user pressed 3, bringing the cursor to 30. The user pressed 3 until the cursor is at 39. The user pressed 3 for the final time, bringing the cursor to 300. It is possible to press 3 and bring the cursor to 399, before jumping back to 3.
+The user jumps to the top of the list and presses 5. The user pressed 5, bringing the cursor to 50. Finally, the user pressed 0, bringing the cursor to 550. While repeating searches is possible, every character is recorded in case a normal search is requested.
+
+July 30, 2025.
+Improved some libraries, making function and variable names longer.
+
+August 22, 2025.
+Fixed an error in the learn touch screen gestures menu and the game settings menu.
+
+August 28, 2025.
+Fixed an error in the map system that causes coordinates to be in between points. For example, 1.5, 1.5, 1.5.
+
+September 13, 2025.
+The libraries have been improved so much that new versions have to be made. The old ones are saved as back up for comparison and reference. New versions of the libraries have better names for functions and variables, as well as more flexible system structures.
+
+December 18, 2025.
+Updated to nvgt v0.90.0.
+The sound system is improved.
+
+January 18, 2026.
+The sound and touch screen systems are improved.
+
+January 21, 2026.
+Improved the sound system. This fixes an error that causes a game to crash when there are many sounds playing.
+
+January 24, 2026.
+The settings menu now has catigories and additional options!
+
+January 26, 2026.
+One code was built a few months ago. It is a keyboard manager, which can customize keyboard event handling, making it possible for a key to be held down and the repetitions to accelerate. This keyboard library is now properly integrated into the system.
+Making sliders in menues has been improved and made a lot easier.
+The menues now support word navigation.
+When word navigation is previously used, space acts as an additional character for the word. Otherwise, space repeats the currently selected item.
+
+January 30, 2026.
+An auto updater for games has been made. It is working properly.
+
+February 2, 2026.
+Games can now manually check for updates.
+
+February 4, 2026.
+Attempted to remove an error accidentally introduced in the android screen system. Thankfully, the error was not released publically in any version before it was found.
+The game settings page can now toggle checking for updates on startup and support for word navigation.
+
+February 7, 2026.
+Fixed some bugs in the settings menu.
+
+February 9, 2026.
+Finally removed all the screen problems. It turns out that the games are resetting the screen and it cannot recognize any gestures!
+Added the ability to spell menu items by pressing f2. For android, f2 can be pressed by double tapping at the bottom of the screen.
+
+More will be added soon!

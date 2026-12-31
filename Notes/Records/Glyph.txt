@@ -1,0 +1,25 @@
+This language has 12 symbols. 6 glyphs of sound, and 6 glyphs of silence.
+White glyphs belong to the sound catigory, and black glyphs belong to the silence catigory.
+A dual pencil is used for writing in this language, which are designed to be able to switch between light and dark inc.
+Below is a list of glyphs, along with their sound and silence translation.
+Left arrow. A. P.
+Up Arrow. E. T.
+Half circle. H. K.
+Right Arrow. I. L.
+Down Arrow. O. M.
+Half square. U. N.
+If a glyph is written twice in a same space, the sound will be altered. For half circles and squares, this means that they will become full circles and squares, while the arrows will simply have two lines instead of one.
+Here is a list of original letters and their translation when the glyph for it is used twice.
+A. Ar.
+E. Er.
+H. J.
+I. Ir.
+O. Or.
+U. Ur.
+P. B.
+T. D.
+K. G.
+L. R.
+M. W.
+N. S.
+For foreign language compatibility, a small triangle has been invented. When written after i or s, they become y and z.
