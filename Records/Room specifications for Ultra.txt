@@ -1,13 +1,13 @@
 Room specifications for Ultra.
 Pre-Delay: 100 milliseconds.
-Decay: 1000 milliseconds.
+Decay: 1500 milliseconds.
 Reflection density: 200.
 Early gain: 1.
-Tail gain: 0.
+Tail gain: 1.
 Damping: 1500 hz.
 Damping slope: 4.
-Wet: 25.
+Wet: 20.
 Wet high-pass: 200.
 Wet low-pass: 2000.
 Width: 1.
-Seed: 500.
+Seed: 200.
