@@ -6,7 +6,7 @@ Early gain: 1.
 Tail gain: 1.
 Damping: 1500 hz.
 Damping slope: 4.
-Wet: 20.
+Wet: 10.
 Wet high-pass: 200.
 Wet low-pass: 2000.
 Width: 1.
